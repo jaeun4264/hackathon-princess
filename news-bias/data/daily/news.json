@@ -250,6 +250,274 @@
   ],
   "issues": [
     {
+      "id": "auto-20261212-2101-1",
+      "title": "조국, 법원행정처 폐지 촉구",
+      "summary": "조국혁신당 조국 혁신정책연구원장이 조희대 대법원장 탄핵소추 이후 법원행정처 폐지 등 사법개혁을 추진해야 한다고 주장했으며, 야당은 이를 비판했다.",
+      "category": "정치",
+      "date": "2026-12-12",
+      "articleIds": [
+        "a-6b3d20b748",
+        "a-d3b6d642f3",
+        "a-0daf1a05df",
+        "a-d6bf8fb701",
+        "a-5ea5348969",
+        "a-bd4c025ef7",
+        "a-d02c073877",
+        "a-726585b2be"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 0,
+          "third": 49,
+          "mainOpp": 3,
+          "independent": 0
+        },
+        "slopeMean": -0.6,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": {
+        "common": null,
+        "diff": "국민의힘은 법원행정처 폐지에 반대하고, 조국혁신당은 찬성한다.",
+        "sources": [
+          "연합뉴스",
+          "뉴시스",
+          "뉴스1",
+          "KBS",
+          "YTN",
+          "TV조선",
+          "중앙일보",
+          "한겨레"
+        ],
+        "by": "ai"
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261212-2103-1",
+      "title": "대구과학고 대법원장 탄핵 비판 글 논란",
+      "summary": "대구과학고 총학생회 명의의 SNS 계정에 조희대 대법원장 탄핵소추를 비판하는 글이 게시됐다. 대구시교육청은 해당 글이 총학생회 차원의 공식 논의나 결정에 따른 것은 아니라는 입장을 밝혔다.",
+      "category": "정치",
+      "date": "2026-12-12",
+      "articleIds": [
+        "a-bcedd4c567",
+        "a-8701c1b9a2",
+        "a-86357e9553",
+        "a-ff6665f903",
+        "a-10c3892cc3",
+        "a-0c6fd85616",
+        "a-70b8d57256",
+        "a-f354036c5d"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.416,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261212-2104-1",
+      "title": "여야, 조희대 대법원장 탄핵 공방",
+      "summary": "국민의힘은 조희대 대법원장 탄핵소추를 '독재'로 규정하며 국제사회의 우려를 부각했고, 더불어민주당은 12·3 비상계엄에 대한 사과부터 하라고 맞받았다.",
+      "category": "정치",
+      "date": "2026-12-12",
+      "articleIds": [
+        "a-758f844e1e",
+        "a-9294c3ec97",
+        "a-c59a688d04",
+        "a-6d1663c40b",
+        "a-d3019c83b8",
+        "a-cafde434ed",
+        "a-d5b3c59073"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 22,
+          "third": 0,
+          "mainOpp": 23,
+          "independent": 0
+        },
+        "slopeMean": -0.016,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": {
+        "common": null,
+        "diff": "국민의힘은 조희대 대법원장 탄핵소추를 비판하고, 더불어민주당은 12·3 비상계엄에 대한 사과를 요구한다.",
+        "sources": [
+          "연합뉴스",
+          "KBS",
+          "조선일보",
+          "동아일보",
+          "경향신문",
+          "한국일보",
+          "국민일보"
+        ],
+        "by": "ai"
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261212-2105-1",
+      "title": "오세훈 시장, 대법원장 탄핵 반대 서명운동 동참",
+      "summary": "오세훈 서울시장이 조희대 대법원장 탄핵 반대 국민서명운동 현장을 방문해 정부와 여당의 행태를 비판하고 헌법재판소의 신속한 심리를 촉구했다.",
+      "category": "정치",
+      "date": "2026-12-12",
+      "articleIds": [
+        "a-78fbc1ad66",
+        "a-5e00fa3e62",
+        "a-c24a467e8f",
+        "a-62e9ae40d2",
+        "a-81c51b0b31",
+        "a-40c0631d6a",
+        "a-80206151a1",
+        "a-dfdcb1a49d"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 13,
+          "third": 0,
+          "mainOpp": 30,
+          "independent": 1
+        },
+        "slopeMean": -0.109,
+        "blindspot": null,
+        "institution": 1,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261212-2106-1",
+      "title": "이만희 \"한준호 中합작사 모회사, 美서 보안우려\"",
+      "summary": "국민의힘 이만희 의원은 한준호 행정안전부 장관 후보자가 외교 성과로 내세운 중국 합작사의 모회사가 미국서 안보 우려가 제기됐다고 12일 밝혔다. 이에 한 후보자 측은 논리적 비약이라며 반박했다.",
+      "category": "정치",
+      "date": "2026-12-12",
+      "articleIds": [
+        "a-2ccd4557dd",
+        "a-13a62dc7ac",
+        "a-6eb52fa2ce",
+        "a-e9bcc71c38",
+        "a-e68590fbe7",
+        "a-d2a4a6fed2",
+        "a-5e39541f0a",
+        "a-00330f2533"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 15,
+          "third": 0,
+          "mainOpp": 30,
+          "independent": 0
+        },
+        "slopeMean": -0.257,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": {
+        "common": null,
+        "diff": "국민의힘은 중국 합작사 모회사의 보안 우려를 제기하고, 정부·여당은 논리적 비약이라고 반박한다.",
+        "sources": [
+          "연합뉴스",
+          "뉴시스",
+          "뉴스1",
+          "YTN",
+          "TV조선",
+          "세계일보",
+          "한국경제",
+          "조선비즈"
+        ],
+        "by": "ai"
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261212-2107-1",
+      "title": "대법원장 탄핵안 가결 후 서울 도심 찬반 집회",
+      "summary": "대법원장 탄핵안 가결 이후 첫 주말인 오늘 서울 도심에서 탄핵 찬성과 반대를 주장하는 시민단체의 집회가 각각 열렸다.",
+      "category": "사회",
+      "date": "2026-12-12",
+      "articleIds": [
+        "a-ac4108286b",
+        "a-fe006db00e",
+        "a-a866d56050",
+        "a-f6d5c3376f",
+        "a-b739cbc104",
+        "a-c22b661202",
+        "a-6bb212338c",
+        "a-fd6c883c07"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 1,
+          "third": 3,
+          "mainOpp": 1,
+          "independent": 0
+        },
+        "slopeMean": 0.0,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
       "id": "auto-20261211-0949-1",
       "title": "조국혁신당, 한준호 행안부 장관 후보자 자진 사퇴 촉구",
       "summary": "조국혁신당은 11일 입장문을 내고 한준호 행정안전부 장관 후보자를 향해 정직성과 신뢰성 의문이 해소되지 않았다며 이재명 정부에 부담을 주지 말고 자진 사퇴하라고 촉구했다.",
@@ -226272,6 +226540,6572 @@
         "slope": -1.0,
         "slopeSmoothed": -0.75,
         "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6b3d20b748",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "yna",
+      "title": "조국 \"曺직무정지된 지금이 적기\"…與에 법원행정처 폐지 압박",
+      "summary": "범여권 정당인 조국혁신당의 조국 혁신정책연구원장은 12일 조희대 대법원장 탄핵소추에 그칠 게 아니라 법원행정처 폐지를 비롯한 사법개혁을 추진해야 한다면서 더불어민주당을 압박했다. 조 원장은 이날 페이스북에서...",
+      "url": "https://www.yna.co.kr/view/AKR20261212029500001?input=1195m",
+      "publishedAt": "2026-12-12T11:47:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 혁신정책연구원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "압박했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 5,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 5,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d3b6d642f3",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "newsis",
+      "title": "조국 \"조희대 탄핵 가결에도 환호 안 들려…민주당 실기했기 때문\"",
+      "summary": "조국 조국혁신당 혁신정책연구원장은 12일 \"조희대 대법원장 탄핵소추안 가결 이후에도 국민의 환호는... 아울러 조 원장은 \"'제왕적 대법원장' 체제와 그 손발인 법원행정처를 그대로 두면 향후 제2, 제3의 조희대가 등장할...",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906339",
+      "publishedAt": "2026-12-12T11:54:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 8,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 8,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d02c073877",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "news1",
+      "title": "조국 \"曺직무정지된 지금이 골든타임…법원행정처 폐지 일정표 내야\"",
+      "summary": "사실상 더불어민주당을 비판하고 나선 것으로 조 원장은 \"(탄핵안) 가결 이후에도 국민의 환호는 들리지 않는다. 오히려 맥이 빠졌다는 말이 나온다\"며 \"집권 민주당이 실기했기 때문\"이라고 지적하기도 했다. 그는 \"조희대...",
+      "url": "https://www.news1.kr/politics/assembly/6384722",
+      "publishedAt": "2026-12-12T14:28:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 혁신정책연구원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "아울러",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판하고 나선",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 8,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 8,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-726585b2be",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "kbs",
+      "title": "조국 “지금이 법원행정처 폐지 골든타임”…국힘 “위험한 빈집털이 주...",
+      "summary": "박 수석대변인은 오늘 국회 기자회견에서 “조 원장 주장대로 법원행정처를 폐지하게 된다면, 결국 사법행정위원회와 같이 외부 인사와 정치권을 기웃거리는 인물들이 포함될 것”이라며 “집권 세력의 정치적 주문에...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737109&ref=A",
+      "publishedAt": "2026-12-12T16:10:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박성훈 수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박 수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박 수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 5,
+          "mainOpp": 3,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 5,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d6bf8fb701",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "ytn",
+      "title": "조국 \"제2의 조희대 막으려면 법원행정처 폐지도\"",
+      "summary": "조국혁신당 조국 혁신정책연구원장은 조희대 대법원장 탄핵소추에 그칠 게 아니라 법원행정처 폐지를 비롯한 사법개혁을 추진해야 한다며 더불어민주당을 압박했습니다. 조 원장은 오늘(12일) SNS에 사람만 멈춰 세우고...",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612121333599148",
+      "publishedAt": "2026-12-12T13:33:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 혁신정책연구원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "압박했습니다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "적었습니다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "요구했습니다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "강조했습니다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "덧붙였습니다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 5,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 5,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-bd4c025ef7",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "tvchosun",
+      "title": "조국 \"조희대 직무 멈춘 지금이 골든타임…법원행정처도 폐지해야\"",
+      "summary": "조국 조국혁신당 혁신정책연구원장이 12일 더불어민주당을 향해 강력한 사법개혁 추진을 촉구했다. 조 원장은 이날 SNS를 통해 \"조희대 대법원장의 직무가 멈춘 지금이 골든타임\"이라며 \"헌재가 어떤 결론을 내든, 그날...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290043.html",
+      "publishedAt": "2026-12-12T14:11:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 혁신정책연구원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "조 대법원장의 탄핵만으로는 사법부의 구조적 문제를 해결할 수 없다는 것이…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강력한",
+          "sentenceId": "s1"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 6,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 6,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-0daf1a05df",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "joongang",
+      "title": "조국 “조희대 직무 멈춘 지금 골든타임… 사법개혁 추진해야”",
+      "summary": "조국혁신당의 조국 혁신정책연구원장이 조희대 대법원장 탄핵소추에서 나아가 법원행정처 폐지를 비롯한 사법개혁을 추진해야 한다고 주장했다. 조 원장은 12일 페이스북에서 “사람만 멈춰 세우고 구조를 그대로 두면...",
+      "url": "https://www.joongang.co.kr/article/25486969",
+      "publishedAt": "2026-12-12T12:41:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 혁신정책연구원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 5,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 5,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-5ea5348969",
+      "issueId": "auto-20261212-2101-1",
+      "outletId": "hani",
+      "title": "조국 “법원행정처 폐지해야…조희대 직무 멈춘 지금이 골든타임”",
+      "summary": "조국 조국혁신당 혁신정책연구원장이 조희대 대법원장 탄핵소추를 넘어 법원행정처 폐지 등 사법개혁을 위한 후속 조처를 추진해야 한다며 더불어민주당을 압박하고 나섰다. 조 원장은 12일 페이스북에 올린 글에서...",
+      "url": "https://www.hani.co.kr/arti/economy/it/1291711.html",
+      "publishedAt": "2026-12-12T13:58:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조국 조국혁신당 혁신정책연구원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 원장",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "압박하고 나섰다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "주장했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 7,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 7,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-10c3892cc3",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "yna",
+      "title": "대구과학고 총학 명의 대법원장 탄핵 비판글…교육청 \"학생회 입장 아냐...",
+      "summary": "이어 \"탄핵소추는 헌법이 국회에 부여한 정당한 권한으로, 헌정 질서를 수호하기 위한 최후의 수단이지... 글 게시자는 국회가 탄핵소추권의 헌법적 무게를 직시하고, 그 행사의 필요성과 정당성을 국민 앞에 소명할 것과...",
+      "url": "https://www.yna.co.kr/view/AKR20261212031651053?input=1195m",
+      "publishedAt": "2026-12-12T17:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "대구시교육청",
+          "sourceDetail": "지자체",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "게시자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "게시자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "게시자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "글 게시자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "대구시교육청 관계자",
+          "sourceDetail": "지자체",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "대구시교육청 관계자",
+          "sourceDetail": "지자체",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-bcedd4c567",
+            "a-86357e9553"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-70b8d57256",
+            "a-bcedd4c567",
+            "a-8701c1b9a2",
+            "a-0c6fd85616",
+            "a-ff6665f903",
+            "a-86357e9553",
+            "a-f354036c5d"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-70b8d57256",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "newsis",
+      "title": "'대구과학고 총학, 탄핵 규탄'…교육청 \"학생회서 올린 것 아냐\"(종합)",
+      "summary": "대한 국회 탄핵소추안 가결과 관련해 사법부의 독립과 삼권분립의 원칙을 지켜야 한다고 촉구하는 글이 올라왔다. 총학생회 계정에 올라온 성명서에는 \"2026년 12월10일 대한민국 국회는 조희대 대법원장에 대한...",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906469",
+      "publishedAt": "2026-12-12T18:15:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "대구시교육청 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "논란이 되고 있다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "파악됐다",
+          "sentenceId": "s3"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-bcedd4c567",
+            "a-86357e9553"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-bcedd4c567",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "kbs",
+      "title": "대구과학고 총학생회, 고교 단위 첫 대법원장 탄핵 관련 시국선언",
+      "summary": "시국선언문에는 \"탄핵소추는 헌법이 국회에 부여한 정당한 권한으로, 헌정 질서를 수호하기 위한 최후의 수단이지, 정치적 갈등을 해소하기 위한 일상적 수단이 되어서는 안 된다\"고 적었습니다. 또 \"삼권분립은 권력의...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737100&ref=A",
+      "publishedAt": "2026-12-12T14:32:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "대구시교육청 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "대구시교육청 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-8701c1b9a2",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "sbs",
+      "title": "대구과학고 총학생회, 고교단위 첫 대법원장 탄핵 관련 시국선언",
+      "summary": "이어 \"탄핵소추는 헌법이 국회에 부여한 정당한 권한으로, 헌정 질서를 수호하기 위한 최후의 수단이지... 학생회는 국회가 탄핵소추권의 헌법적 무게를 직시하고, 그 행사의 필요성과 정당성을 국민 앞에 소명할 것과...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889905&plink=ORI&cooper=NAVER",
+      "publishedAt": "2026-12-12T14:55:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-bcedd4c567",
+            "a-86357e9553"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-0c6fd85616",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "ytn",
+      "title": "대구과학고 총학생회 명의 대법원장 탄핵 비판 글 '논란'",
+      "summary": "이에 대해 대구시교육청은 글을 올린 계정은 2023년에 학생회 차원에서 만든 게 맞지만, 탄핵과 관련해 총학생회 차원에서 관련 내용을 논의하거나 글을 올린 적은 없는 것으로 확인됐다고 밝혔습니다. 이어 학교와...",
+      "url": "https://www.ytn.co.kr/_ln/0115_202612121732387099",
+      "publishedAt": "2026-12-12T17:32:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "대구시교육청",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "대구시교육청",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": "※ '당신의 제보가 뉴스가 됩니다'",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-bcedd4c567",
+            "a-86357e9553"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-ff6665f903",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "chosun",
+      "title": "대학가 넘어 고교서도 시국선언…대구과학고 \"권위가 진리를 결정하지...",
+      "summary": "대구과학고 총학생회는 사법부의 독립과 삼권분립의 원칙을 강조하며 국회에 탄핵소추권 행사의 정당성을... 총학생회는 \"탄핵소추는 헌법이 국회에 부여한 정당한 권한이지만 권한의 존재가 곧 그 행사의 정당성까지...",
+      "url": "https://weekly.chosun.com/news/articleView.html?idxno=60692",
+      "publishedAt": "2026-12-12T15:28:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-bcedd4c567",
+            "a-86357e9553"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-86357e9553",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "hani",
+      "title": "대구과학고서 ‘조희대 탄핵 비판’ 시국선언문…교육청 “학생회 의결...",
+      "summary": "대구과학고 총학생회 명의로 게시된 이 글에서 학생회 쪽은 “탄핵소추는 헌법이 국회에 부여한 정당한... 총학생회 쪽은 국회에 탄핵소추권 행사의 필요성과 정당성을 국민 앞에 소명할 것을 요구했다. 또한 헌법재판소를...",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1291714.html",
+      "publishedAt": "2026-12-12T15:16:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생회 쪽",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생회 쪽",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "학생회 쪽",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회 쪽",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "총학생회 쪽",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": "다만, 이 글이 총학생회의 공식 입장인지를 두고는 논란이 일고 있다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "대구교육청 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "논란이 일고 있다",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.333,
+        "slopeBasis": 1,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-f354036c5d",
+      "issueId": "auto-20261212-2103-1",
+      "outletId": "hankookilbo",
+      "title": "\"학생회서 조희대 탄핵 논의 없었다\" 고교 최초 시국선언 대구과학고 진...",
+      "summary": "해당 계정은 2023년 대구과학고 총학생회가 만든 공식 계정이 맞지만, 같은 해 12월 윤석열 정부의 2024년도 연구개발(R&D) 예산 삭감 사태를 비판하는 전국 8개 영재학교 공동행동 성명문을 게시한 뒤로는 다른 글이 올라오지...",
+      "url": "https://www.hankookilbo.com/news/article/A2026121219310004862?did=NA",
+      "publishedAt": "2026-12-12T19:40:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": "황금벌은 대구과학고가 위치한 대구 수성구 황금동을 지칭하는 것으로 보인다…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "대구과학고 총학생회",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": "더불어민주당 등 범여권이 주도한 조 대법원장 탄핵소추안 가결에 반대 목소…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-bcedd4c567",
+            "a-86357e9553"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-758f844e1e",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "yna",
+      "title": "野 \"曺탄핵에 국제위상 추락\"…與 \"외신 여론전 부끄럽지 않나\"",
+      "summary": "국민의힘이 조희대 대법원장 탄핵소추에 대한 국제사회의 우려를 앞세워 '독재' 공세를 펴자, 더불어민주당은 12일 계엄에 대해 사과도 하지 않은 정당이 해외 여론전을 벌인다며 맞받았다. 국민의힘...",
+      "url": "https://www.yna.co.kr/view/AKR20261212025500001?input=1195m",
+      "publishedAt": "2026-12-12T10:32:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "공세를 펴자",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "맞받았다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "비판한 뒤",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "꼬집었다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "반박했다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "요구했다",
+          "sentenceId": "s9"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6d1663c40b"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 3,
+          "independent": 0
+        },
+        "slope": 0.143,
+        "slopeSmoothed": 0.111,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d5b3c59073",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "kbs",
+      "title": "국힘 “대법원장 탄핵, 국제사회도 우려”…민주 “외신은 ‘윤석열 계...",
+      "summary": "국민의힘이 조희대 대법원장 탄핵 소추와 관련해 “국제사회에서도 잇따라 깊은 우려를 표명하고 있다”고 하자, 더불어민주당은 “외신은 오히려 국민의힘에게 계엄에 대한 입장을 물었다”고 맞받았습니다. 국민의힘...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737099&ref=A",
+      "publishedAt": "2026-12-12T14:27:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6d1663c40b"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 2,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-9294c3ec97",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "chosun",
+      "title": "曺 탄핵 두고 野 “국제위상 추락” 與 “외신 여론전 부끄럽지 않나”",
+      "summary": "대법원장 탄핵소추에 대한 국제사회의 우려를 앞세워 ‘독재’라고 공세를 펴자, 더불어민주당은 12일... “대법원장 탄핵으로 추락한 대한민국의 국제적 위상을 이재명 정권은 되지도 않는 선동으로 진실을 가리지 말라”...",
+      "url": "https://www.chosun.com/politics/politics_general/2026/12/12/44ZBLVDBGZCQPLYR2IFWN2TJGA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "publishedAt": "2026-12-12T10:49:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "더불어민주당",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "민주당",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "규정하며",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "공세를 폈다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "강조하며",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "반박했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "비판하며",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "요구했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "주력하며",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "예고했다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6d1663c40b"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 2,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d3019c83b8",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "donga",
+      "title": "국힘 “曺탄핵, 독재의 서막” vs 민주 “독재는 尹 계엄“",
+      "summary": "더불어민주당은 “외신을 상대로 여론전을 벌이기에 앞서 비상계엄에 대해 조건 없이 사과하라”고 맞받았다. 12일 국민의힘 조용술 대변인은 논평에서 탄핵소추안 가결을 두고 “대한민국 정치 현대사에서 유례를 찾기...",
+      "url": "https://www.donga.com/news/Politics/article/all/20261212/135188094/1",
+      "publishedAt": "2026-12-12T11:36:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "더불어민주당",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6d1663c40b"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 8,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-c59a688d04",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "khan",
+      "title": "국민의힘, 조희대 탄핵 두고 “새 독재의 문 열어”···민주당은 “독...",
+      "summary": "더불어민주당 전은수 원내대변인은 이날 ‘외신도 묻습니다. 계엄 사과도 없는 국민의힘이 누구를 독재라 비판합니까’라는 제목의 논평을 냈다. 전날 국민의힘 의원들이 개최한 외신기자 회견을 두고 “(이 회견에서...",
+      "url": "https://www.khan.co.kr/article/202612121114001",
+      "publishedAt": "2026-12-12T11:14:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전 대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6d1663c40b"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": -0.143,
+        "slopeSmoothed": -0.111,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-cafde434ed",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "hankookilbo",
+      "title": "조희대 탄핵소추 이후 첫 주말… 野 \"독재\" 與 \"계엄 사과부터\" 공방",
+      "summary": "국민의힘이 12일 국제사회의 우려에도 탄핵을 강행한 민주당을 향해 '독재'라고 공세를 펴자, 더불어민주당은 12·3 비상계엄에 대한 사과부터 하라며 맞받았다. 조용술 국민의힘 대변인은 이날 논평에서 조 대법원장...",
+      "url": "https://www.hankookilbo.com/news/article/A2026121211140005138?did=NA",
+      "publishedAt": "2026-12-12T12:55:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "조계원 대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": "여야는 주말 동안 탄핵을 둘러싼 여론전을 이어간다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": "민주당은 당분간 탄핵의 당위성과 정당성을 알리는 데 주력할 방침이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강행한",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "공세를",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "맞받았다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "부각하며",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "반격에",
+          "sentenceId": "s7"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6d1663c40b"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": -0.143,
+        "slopeSmoothed": -0.111,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6d1663c40b",
+      "issueId": "auto-20261212-2104-1",
+      "outletId": "kmib",
+      "title": "“탄핵, 국제위상 추락” vs “외신은 계엄 입장 되묻더라”",
+      "summary": "국민의힘은 탄핵에 대한 국제사회의 우려 목소리를 소개하며 대한민국의 위상이 추락했다고 공격했고, 더불어민주당은 계엄에 대한 국민의힘 입장을 묻는 외신 질문을 지적하며 계엄 반성부터 먼저 할 것을 촉구했다....",
+      "url": "https://www.kmib.co.kr/article/20261212500046",
+      "publishedAt": "2026-12-12T11:26:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "조용술 대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "industry",
+          "sourceName": "요미우리신문 기자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "전은수 원내대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "공방을 이어갔다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "공격했고",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "반박했다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "물었다",
+          "sentenceId": "s9"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "요구했다",
+          "sentenceId": "s11"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 8,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-dfdcb1a49d",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "newsis",
+      "title": "오세훈 \"이재명 정부·여당 행태는 폭정이고 독재\"",
+      "summary": "오 시장은 현장에서 \"헌법 정신을 위반하는 것을 폭정, 삼권 분립을 허물어뜨리고 한 손에 쥐려고 하는 것을 독재라고 한다\"며 \"지금 이재명 정부, 여당의 행태는 바로 폭정이고 독재\"라고 비판했다. 그는 헌법재판소를 향해...",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906507",
+      "publishedAt": "2026-12-12T20:43:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-62e9ae40d2",
+            "a-81c51b0b31",
+            "a-78fbc1ad66",
+            "a-5e00fa3e62"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-62e9ae40d2",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "news1",
+      "title": "오세훈, 대법원장 탄핵 반대 서명운동 동참…\"폭정·독재 국민과 함께 ...",
+      "summary": "오 시장은 이재명 정부와 여당을 향해 '폭정과 독재'라고 비판하며 대여 투쟁 의지를 밝혔다. 오 시장은 이날... 이재명 정부, 여당의 행태는 바로 폭정이고 독재\"라고 비판했다. 이어 \"헌법재판소는 심리를 조속히 진행해...",
+      "url": "https://www.news1.kr/local/moi/6384807",
+      "publishedAt": "2026-12-12T18:23:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조 대법원장",
+          "sourceDetail": "대법원",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판하며",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "주도로",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "가결했다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "반박했다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "비판해 왔다",
+          "sentenceId": "s12"
+        },
+        {
+          "term": "가결되자",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "제기했다",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s14"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-dfdcb1a49d",
+            "a-40c0631d6a",
+            "a-80206151a1",
+            "a-81c51b0b31"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 1
+      }
+    },
+    {
+      "id": "a-40c0631d6a",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "tvchosun",
+      "title": "울산 간 국힘 \"이게 진짜 탄핵 내란\"…오세훈 \"폭정·독재 못하게 싸우...",
+      "summary": "탄핵 반대 서명운동 현장을 찾은 오세훈 서울시장은 폭정과 독재란 표현으로 정부여당을 비판했습니다.... \" 서명운동 현장을 찾은 오세훈 서울시장은 \"정부 여당 행태가 폭정이고 독재\"라며 헌법재판소의 빠른 판결을...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290107.html",
+      "publishedAt": "2026-12-12T19:04:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘, 오세훈",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오세훈 서울시장",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘 의원들과 당원들",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁 대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁 대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "발언자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "나경원 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "윤상현 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "윤상현 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오세훈 서울시장",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오세훈 서울시장",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판했습니다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "비판했습니다",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-62e9ae40d2",
+            "a-81c51b0b31",
+            "a-78fbc1ad66",
+            "a-5e00fa3e62"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 11,
+          "independent": 1
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.846,
+        "slopeBasis": 11,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-80206151a1",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "khan",
+      "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광...",
+      "summary": "오 시장은 이날 오후 서울역에서 국민의힘 윤상현 의원이 주최한 ‘조 대법원장 탄핵 반대 범국민 천만인 서명운동’ 현장을 찾아 “이재명 정부와 여당의 행태는 폭정이고 독재”라며 “헌재는 사법권의 공백이 최소화할...",
+      "url": "https://www.khan.co.kr/article/202612121937001",
+      "publishedAt": "2026-12-12T19:37:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": "장 대표는 사법부의 대응도 주문했다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": "김상환 헌법재판소장을 직접 지목해 헌재의 공정성 문제도 제기했다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박성민",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "주진우",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": "오세훈 서울시장도 탄핵 반대 여론전에 합류했다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오세훈",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강도 높게",
+          "sentenceId": "s1"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-62e9ae40d2",
+            "a-81c51b0b31",
+            "a-78fbc1ad66",
+            "a-5e00fa3e62"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 10,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.833,
+        "slopeBasis": 10,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-81c51b0b31",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "hankookilbo",
+      "title": "주말 장외전 나선 국민의힘...장동혁, 헌법재판관 9명 이름 일일이 호명",
+      "summary": "오세훈 서울시장은 이날 오후 서울역에서 윤상현 국민의힘 의원이 주최한 '조 대법원장 탄핵 반대 범국민 천만인 서명운동' 현장을 찾아 \"이재명 정부와 여당의 행태는 폭정이고 독재\"라며 헌재의 신속한 판단을 촉구했다....",
+      "url": "https://www.hankookilbo.com/news/article/A2026121218250004478?did=NA",
+      "publishedAt": "2026-12-12T18:37:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "오세훈",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이주희",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이주희",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "본격적으로 나섰다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "의문을 제기했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "즉각 반박했다",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 5,
+          "independent": 0
+        },
+        "slope": -0.429,
+        "slopeSmoothed": -0.333,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-c24a467e8f",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "munhwa",
+      "title": "오세훈, 대법원장 탄핵 반대 서명운동 동참…“폭정·독재 맞서 싸울 것...",
+      "summary": "이재명 정부와 여당을 강도 높게 비판했다. 오 시장은 12일 오후 서울역 동부광장에서 국민의힘 윤상현 의원... 이재명 정부, 여당의 행태는 바로 폭정이고 독재”라고 비판했다. 오 시장은 또 “헌법재판소는 심리를 조속히...",
+      "url": "https://www.munhwa.com/article/11638216?ref=naver",
+      "publishedAt": "2026-12-12T18:10:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "오세훈 서울시장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "오 시장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "오 시장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "오 시장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "오 시장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강도 높게 비판했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-62e9ae40d2",
+            "a-81c51b0b31",
+            "a-78fbc1ad66",
+            "a-5e00fa3e62"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-dfdcb1a49d",
+            "a-40c0631d6a",
+            "a-80206151a1",
+            "a-81c51b0b31"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-78fbc1ad66",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "mt",
+      "title": "\"폭정·독재와 싸우겠다\"..오세훈 대법원장 탄핵 반대 서명운동 동참",
+      "summary": "오세훈 서울시장이 조희대 대법원장 탄핵 반대 국민서명운동 현장을 찾아 이재명 정부와 여당을 향해... 이재명 정부, 여당의 행태는 바로 폭정이고 독재\"라고 목소리를 높였다. 이어 \"헌법재판소는 심리를 조속히 진행해...",
+      "url": "https://www.mt.co.kr/policy/2026/12/12/2026121217384027361",
+      "publishedAt": "2026-12-12T17:45:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오세훈 서울시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "국민의힘 윤상현 의원 등이 추진하는 서명운동에 힘을 보태고, 사법부 독립…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "촉구하면서",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-dfdcb1a49d",
+            "a-40c0631d6a",
+            "a-80206151a1",
+            "a-81c51b0b31"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-5e00fa3e62",
+      "issueId": "auto-20261212-2105-1",
+      "outletId": "biz",
+      "title": "오세훈, 대법원장 탄핵 반대 서명운동… “폭정이고 독재”",
+      "summary": "오세훈 서울시장이 조희대 대법원장 탄핵 반대 국민서명운동 현장을 찾아 이재명 정부와 더불어민주당에... 이재명 정부, 여당의 행태는 바로 폭정이고 독재”라고 비판했다. 이어 “헌법재판소는 심리를 조속히 진행해...",
+      "url": "https://biz.chosun.com/policy/politics/2026/12/12/SY6JKPWR4BDP5KQ4F3WFVZZD3E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "publishedAt": "2026-12-12T17:56:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오세훈 서울시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "오 시장",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-dfdcb1a49d",
+            "a-40c0631d6a",
+            "a-80206151a1",
+            "a-81c51b0b31"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-40c0631d6a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 5,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.714,
+        "slopeBasis": 5,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-5e39541f0a",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "yna",
+      "title": "\"韓 '성과 거론' 中합작사 모회사, 보안우려\"…韓측 \"논리 비약\"(종합)",
+      "summary": "이 의원은 또 스카이워스의 창업주이자 지배주주인 황훙성은 중국 제10기 전국인민정치협상회의 위원과 광둥성 정부 경제고문을 역임했던 것으로 확인됐다고 밝혔다. 이 의원은 \"국가 안보와 국민 안전을 책임질 행안부...",
+      "url": "https://www.yna.co.kr/view/AKR20261212032851001?input=1195m",
+      "publishedAt": "2026-12-12T19:30:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "제임스타운재단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "행정안전부 인사청문준비단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "인사청문준비단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "논리적 비약",
+          "sentenceId": "s10"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-e68590fbe7",
+            "a-13a62dc7ac"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 8,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-e9bcc71c38",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "newsis",
+      "title": "이만희 \"한준호 中합작사의 모회사, 미국서 보안 우려 제기돼\"",
+      "summary": "이 의원 측은 스카이워스의 창업주는 황훙성(黃宏生)으로, 중국 전국인민정치협상회의 위원 및 광둥성 정부 경제고문 출신이라고 설명했다. 이 의원은 \"한 후보자 인사청문회 이후 국민적 실망과 분노가 커지고...",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906462",
+      "publishedAt": "2026-12-12T17:57:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 국민의힘 의원 측",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원 측",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "촉구했다",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        },
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-e68590fbe7",
+            "a-13a62dc7ac"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 3,
+          "independent": 0
+        },
+        "slope": -0.5,
+        "slopeSmoothed": -0.333,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6eb52fa2ce",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "news1",
+      "title": "한준호가 '외교 성과'로 내세운 中 합작사업…美서 안보 위험 지적",
+      "summary": "광둥성 정부 경제고문을 지냈다고 밝혔다. 제임스타운재단은 스카이워스를 비롯한 중국 주요 스마트기기 제조사의 사내 공산당 조직과 중국 정부와의 연계성에 따른 안보 위험도 지적했다고 이 의원은 전했다. 이...",
+      "url": "https://www.news1.kr/politics/assembly/6384743",
+      "publishedAt": "2026-12-12T16:39:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 국민의힘 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a",
+            "a-e9bcc71c38",
+            "a-d2a4a6fed2",
+            "a-e68590fbe7",
+            "a-00330f2533",
+            "a-2ccd4557dd"
+          ]
+        },
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        },
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-e68590fbe7",
+            "a-13a62dc7ac"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 7,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d2a4a6fed2",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "ytn",
+      "title": "국힘 이만희 \"'한준호 외교 성과' 중국 모회사, 미국 싱크탱크서 보안 ...",
+      "summary": "국민의힘 이만희 의원은 오늘(12일), 한 후보자가 9개월 전 유튜브에서 성과로 홍보했던 문화협력 조인트벤처 프로젝트 대상인 중국 기업의 모회사가 미 안보 전문 싱크탱크 '제임스타운 재단'으로부터 지난해 안보...",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612121920548139",
+      "publishedAt": "2026-12-12T19:20:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "제임스타운재단",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": "※ '당신의 제보가 뉴스가 됩니다'",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "의혹이 제기됐습니다",
+          "sentenceId": "s1"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        },
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-e68590fbe7",
+            "a-13a62dc7ac"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 1,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-e68590fbe7",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "tvchosun",
+      "title": "이만희 \"한준호 외교 성과로 내세운 中합작사의 모회사…미국서 보안 우...",
+      "summary": "이 의원은 스카이워스 창업주이자 지배주주인 황훙성의 중국 정부 관련 이력도 지적했다. 황훙성은 중국 전국인민정치협상회의 제10기 위원과 광둥성 정부 경제고문을 지낸 것으로 알려졌다. 이 의원은 “국가 안보와...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290116.html",
+      "publishedAt": "2026-12-12T18:39:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "한준호 행정안전부 장관 후보자가 과거 자신의 외교 성과로 소개한 문화 협…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "industry",
+          "sourceName": "스카이워스",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "논란이 있다는",
+          "sentenceId": "s1"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": -0.143,
+        "slopeSmoothed": -0.111,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-00330f2533",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "segye",
+      "title": "“韓 ‘성과 언급’ 中합작사 모회사, 보안 우려”…韓측 “사업 수년 ...",
+      "summary": "이 의원은 또 스카이워스 창업주이자 지배주주인 황훙성이 중국 제10기 전국인민정치협상회의 위원과 광둥성 정부 경제고문을 역임했던 점도 지적했다. 이 의원은 “국가 안보와 국민 안전을 책임질 행안부 장관...",
+      "url": "https://www.segye.com/newsView/20261212505970?OutUrl=naver",
+      "publishedAt": "2026-12-12T20:20:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 후보자",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "행정안전부 인사청문준비단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "인사청문준비단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        },
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-e68590fbe7",
+            "a-13a62dc7ac"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": 0.0,
+        "slopeSmoothed": 0.0,
+        "slopeBasis": 8,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-2ccd4557dd",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "hankyung",
+      "title": "한준호가 '외교 성과' 자랑한 中기업…美서 '안보 위험' 지목",
+      "summary": "이만희 국민의힘 의원이 12일 주장했다. 논란이 된 기업은 중국 대형 가전업체 스카이워스다. 한 후보자는... 이 의원은 한 후보자가 국가 안보와 국민 안전을 담당하는 행정안전부 장관 후보자인 만큼 과거 해당 사업에...",
+      "url": "https://www.hankyung.com/article/2026121257997",
+      "publishedAt": "2026-12-12T14:35:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 국민의힘 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "행정안전부 인사청문준비단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "행정안전부 인사청문준비단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "논란이 된",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "도마에 올랐다",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        },
+        {
+          "sourceType": "industry",
+          "description": "기업·업계 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-e68590fbe7",
+            "a-13a62dc7ac"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 5,
+          "independent": 0
+        },
+        "slope": -0.429,
+        "slopeSmoothed": -0.333,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-13a62dc7ac",
+      "issueId": "auto-20261212-2106-1",
+      "outletId": "biz",
+      "title": "한준호가 외교 성과로 내세운 中 합작사업…모기업 스카이워스 안보 논...",
+      "summary": "이만희 국민의힘 의원은 12일 한 후보자가 과거 추진했다고 밝힌 문화 협력 사업의 중국 측 기업... 이 의원은 “국가 안보와 국민 안전을 책임질 행안부 장관 후보자로서 당시 사업 추진 경위와 현재의 입장을 명확히...",
+      "url": "https://biz.chosun.com/policy/politics/assembly/2026/12/12/ECVLHUJIYRBSXPDFFFG4RX77CY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "publishedAt": "2026-12-12T14:37:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이만희 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "industry",
+          "sourceName": "스카이워스",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "제기됐다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "알려지면서다",
+          "sentenceId": "s2"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a",
+            "a-e9bcc71c38",
+            "a-d2a4a6fed2",
+            "a-e68590fbe7",
+            "a-00330f2533",
+            "a-2ccd4557dd"
+          ]
+        },
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5e39541f0a"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 2,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-ac4108286b",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "yna",
+      "title": "대법원장 탄핵안 가결후 첫 주말 갈라진 도심…\"파면\"vs\"기각\"",
+      "summary": "보수성향 시민단체 자유대한호국단은 오후 2시 서울 서초구 파고다타워 앞에서 정부 규탄 집회를 열었다.... 한편 이날 정부의 개발사업 추진을 규탄하는 환경단체 집회도 열렸다. 전국환경비상시국회의는 오후 2시 종로구...",
+      "url": "https://www.yna.co.kr/view/AKR20261212039600004?input=1195m",
+      "publishedAt": "2026-12-12T17:04:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "단체",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "전국환경비상시국회의",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "전국환경비상시국회의",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-b739cbc104",
+            "a-fd6c883c07",
+            "a-c22b661202",
+            "a-fe006db00e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-b739cbc104",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "newsis",
+      "title": "\"파면\"vs\"기각\"…조희대 탄핵 두고 도심 곳곳 맞불 집회",
+      "summary": "조 대법원장 탄핵 기각을 촉구하는 보수 성향 시민단체 자유대한호국단은 이날 오후 2시부터 서울 서초구 파고다타워 앞에서 정부 규탄 집회를 열었다. 집회 참가자들은 조 대법원장의 탄핵 소추안이 국회를 통과한 것을...",
+      "url": "https://www.newsis.com/view/NISX20261212_0003906472",
+      "publishedAt": "2026-12-12T18:25:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "집회 참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "전광훈",
+          "sourceDetail": null,
+          "party": "자유통일당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 1,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-f6d5c3376f",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "news1",
+      "title": "조희대 탄핵심판 돌입에 갈라진 도심…\"신속 파면\" vs \"탄핵 반대\"",
+      "summary": "앞서 오후 2시에는 보수 성향 시민단체 자유대한호국단이 서초구 파고다타워 앞에서 정부 규탄 집회를 열고... 이어 정부·여당이 이 대통령의 사법리스크를 해소하기 위해 사법부의 독립성을 훼손하고 있다고 주장했다....",
+      "url": "https://www.news1.kr/society/general-society/6384794",
+      "publishedAt": "2026-12-12T17:45:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "집회 발언자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "주장했다",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-b739cbc104",
+            "a-fd6c883c07",
+            "a-c22b661202",
+            "a-fe006db00e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-fd6c883c07",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "kbs",
+      "title": "대법원장 탄핵안 가결 후 첫 주말…서울 도심서 찬반 집회",
+      "summary": "반면 보수 진영에서는 대법원장 탄핵안 가결과 정부·여당을 규탄하는 집회가 잇따랐습니다. 자유대한호국단은 서울 서초구 파고다타워 앞에서 집회를 열고 조 대법원장 탄핵 관련 보도를 둘러싸고 일부 언론사와 기자에...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737129&ref=A",
+      "publishedAt": "2026-12-12T18:48:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "자유대한호국단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "자유통일당",
+          "sourceDetail": null,
+          "party": "자유통일당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "촉구했습니다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "주장하며",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "비판했습니다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "규탄했습니다",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 1,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-a866d56050",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "sbs",
+      "title": "대법원장 탄핵안 가결 후 첫 주말 갈라진 도심…\"파면\"vs\"기각\"",
+      "summary": "보수 성향 단체들은 조 대법원장 탄핵을 규탄하며 정부를 비판했습니다. 자유대한호국단은 서초구 파고다타워 앞에서, 자유통일당도 종로구 동화면세점 인근에서 탄핵에 반대하는 집회를 이어갔습니다. 경찰 비공식 추산...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890003&plink=ORI&cooper=NAVER",
+      "publishedAt": "2026-12-12T17:41:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "보수 성향 단체들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-b739cbc104",
+            "a-fd6c883c07",
+            "a-c22b661202",
+            "a-fe006db00e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6bb212338c",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "joins",
+      "title": "주말 서울 도심서 대법원장 탄핵 찬반 집회 잇따라",
+      "summary": "자유대한호국단은 오늘 오후 서울 서초구 파고다타워 앞에서 정부 규탄 집회를 열었습니다. 경찰 비공식 추산 80명이 모였습니다. 이들은 대법원장 탄핵 관련 보도를 문제 삼아 일부 언론사와 기자에게 법적 책임을...",
+      "url": "https://news.jtbc.co.kr/article/NB12332724?influxDiv=NAVER",
+      "publishedAt": "2026-12-12T18:34:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "진보 성향 단체",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "보수 성향 단체들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-b739cbc104",
+            "a-fd6c883c07",
+            "a-c22b661202",
+            "a-fe006db00e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-c22b661202",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "kmib",
+      "title": "도심 곳곳서 대법원장 탄핵 찬반 집회…“즉각 파면” vs “탄핵 규탄”",
+      "summary": "앞서 오후 2시에는 보수 성향 시민단체 자유대한호국단이 서울 서초구 파고다타워 앞에서 정부 규탄 집회를 열었다. 이 단체는 조 대법원장 탄핵 관련 보도와 관련해 더불어민주당이 일부 언론사와 기자에 법적 책임을...",
+      "url": "https://www.kmib.co.kr/article/20261212500103",
+      "publishedAt": "2026-12-12T18:29:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "집회에 참여한 200여명",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "자유대한호국단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "자유통일당",
+          "sourceDetail": null,
+          "party": "자유통일당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": "국민의힘이 연말까지 조 대법원장 탄핵에 반대하는 장외 여론전을 예고한 만…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": "탄핵소추안이 지난 10일 저녁 국회에서 가결됐고, 48시간 전 집회 신고…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "행정안전부 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강하게 비판했다",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 1,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.333,
+        "slopeBasis": 1,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-fe006db00e",
+      "issueId": "auto-20261212-2107-1",
+      "outletId": "fnnews",
+      "title": "'조희대 파면' vs '탄핵 규탄'…서울 도심서 맞불 집회",
+      "summary": "보수 성향 시민단체들도 조 대법원장 탄핵과 관련한 정부·여당의 대응을 비판하며 맞불 집회를 열었다. 자유대한호국단은 이날 오후 2시 서울 서초구 파고다타워 앞에서 정부 규탄 집회를 개최했다. 경찰 비공식 추산...",
+      "url": "https://www.fnnews.com/news/202612121709097580",
+      "publishedAt": "2026-12-12T17:13:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "촛불행동",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "단체 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "참가자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c22b661202"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 1,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.333,
+        "slopeBasis": 1,
         "excludedFromSlope": 0,
         "institution": 0
       }
