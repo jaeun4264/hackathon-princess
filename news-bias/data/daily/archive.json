@@ -1795,6 +1795,60 @@
    "date": "2026-12-15",
    "origin": "auto",
    "stance": null
+  },
+  {
+   "id": "auto-20261216-1215-1",
+   "title": "윤상도 서울북부지법원장 사의 표명",
+   "summary": "조희대 대법원장 탄핵소추안 가결 여파로 윤상도 서울북부지방법원장이 대법원에 사의를 표명했다. 대법원장 탄핵소추 이후 현직 법원장이 사의를 밝힌 것은 이번이 처음이다.",
+   "category": "사회",
+   "date": "2026-12-16",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261216-1216-1",
+   "title": "대통령, 장관·국정원장 후보자 청문보고서 재송부 요청",
+   "summary": "이재명 대통령은 16일 국회에서 채택되지 못한 임웅순 외교부 장관, 강금실 국가정보원장, 홍익표 통일부 장관 후보자의 인사청문경과보고서 재송부를 국회에 요청했다.",
+   "category": "정치",
+   "date": "2026-12-16",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261216-1217-1",
+   "title": "국힘 시·도지사 조희대 대법원장 탄핵 규탄 공동성명",
+   "summary": "국민의힘 소속 시·도지사 4명이 더불어민주당의 조희대 대법원장 탄핵소추 추진을 '헌정질서 파괴'로 규정하고 즉각적인 추진단 해산과 사죄를 요구했다. 이들은 사법부 독립과 헌정질서 수호를 촉구하며 헌법재판소의 신속한 심리를 요청했다.",
+   "category": "정치",
+   "date": "2026-12-15",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261216-1219-1",
+   "title": "김영훈 노동장관, 정년연장과 청년 일자리 대책 언급",
+   "summary": "김영훈 고용노동부 장관이 정년연장 입법과 관련해 청년 일자리 위축 우려를 인정하며, 신규 채용 감소를 막기 위한 지원 방안을 밝혔다.",
+   "category": "경제",
+   "date": "2026-12-16",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261216-1221-1",
+   "title": "국민의힘, 조희대 대법원장 탄핵 반박 보고대회 개최",
+   "summary": "국민의힘은 16일 국회에서 대국민 보고대회를 열고 조희대 대법원장 탄핵소추 사유의 부당성을 반박하는 보고서를 공개했다. 당 지도부는 이번 탄핵 추진이 정치적 보복에 해당한다고 비판하며 여론전에 나섰다.",
+   "category": "정치",
+   "date": "2026-12-16",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261216-1223-1",
+   "title": "서울여대, 기독교인 교원 채용 인권위 권고 거부",
+   "summary": "국가인권위원회가 비기독교인 교원 채용 배제를 시정하라고 권고했으나 서울여대가 대학 자율성을 이유로 불수용했다.",
+   "category": "사회",
+   "date": "2026-12-16",
+   "origin": "auto",
+   "stance": null
   }
  ],
  "articles": [
@@ -178056,6 +178110,6041 @@
      "sentenceId": "s20"
     }
    ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-4768e8265b",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "서울북부지법원장 사의 표명…대법원장 탄핵국면 첫 법원장 사의",
+   "summary": "성 판사는 해당 게시글에서 검찰청 폐지와 대법관 증원을 비롯한 최근 사법제도 개편 모습을 동물농장에 빗대 \"부당한 공격에 대해서는 당당하게 맞서야 한다\"고 주장했다. 윤 법원장은 이른바 '사법3법'(법왜곡죄...",
+   "url": "https://www.yna.co.kr/view/AKR20261216081000004?input=1195m",
+   "publishedAt": "2026-12-16T10:58:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "성찬용",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-73170c3d83",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "서울북부지법원장 사의 표명…조희대 탄핵소추 사태 후 처음",
+   "summary": "조희대 대법원장 탄핵소추안 가결로 사법부 내부의 반발이 이어지는 가운데 윤상도(57·사법연수원 24기) 서울북부지법원장이 사의를 표명했다. 16일 법조계에 따르면 윤 법원장은 지난 14일 대법원에 사직 의사를...",
+   "url": "https://www.newsis.com/view/NISX20261216_0003911135",
+   "publishedAt": "2026-12-16T10:56:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-618721e5ac",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "서울북부지법원장, 대법원장 탄핵 사태 후 첫 사의",
+   "summary": "현직 법원장이 사의를 표명했다. 조희대 대법원장이 탄핵소추된 이후 고위 법관이 사의를 밝힌 것은 이번이 처음이다. 16일 법조계에 따르면 윤상도 서울북부지법원장(사법연수원 24기)은 14일...",
+   "url": "https://www.news1.kr/society/court-prosecution/6388582",
+   "publishedAt": "2026-12-16T10:46:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강하게",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6d1ded3ed2",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "윤상도 서울북부지방법원장 사의 표명…조희대 탄핵소추 이후 처음",
+   "summary": "법원 내부에서도 조희대 대법원장 탄핵소추에 대한 반발이 이어지는 가운데, 현직 법원장이 처음으로 사의를 표명했습니다. 윤상도 서울북부지방법원장은 그제(14일) 대법원에 사의를 밝힌 것으로 파악됐습니다. 윤...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740201&ref=A",
+   "publishedAt": "2026-12-16T10:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "윤 법원장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "윤 법원장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-fe999560f1",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "sbs",
+   "outletName": "SBS",
+   "title": "서울북부지법원장 사의 표명…대법원장 탄핵 국면 첫 법원장 사의",
+   "summary": "성 판사는 해당 게시글에서 검찰청 폐지와 대법관 증원을 비롯한 최근 사법제도 개편 모습을 동물농장에 빗대 \"부당한 공격에 대해서는 당당하게 맞서야 한다\"고 주장했습니다. 윤 법원장은 이른바 사법3법인 법왜곡죄와...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895434&plink=ORI&cooper=NAVER",
+   "publishedAt": "2026-12-16T10:45:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "성 판사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "빗대",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-bb274fba1f",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "서울북부지법원장 사의...조희대 탄핵소추 이후 처음",
+   "summary": "조희대 대법원장 탄핵소추안이 국회에서 가결된 뒤 처음으로 현직 법원장이 사의를 표명했습니다.... 윤 법원장은 법왜곡죄와 대법관 증원, 재판소원법 등 사법 3법이 국회를 통과한 지난 2월부터 법관직을 계속 수행하기...",
+   "url": "https://www.ytn.co.kr/_ln/0103_202612161115328350",
+   "publishedAt": "2026-12-16T11:15:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울북부지방법원",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "※ '당신의 제보가 뉴스가 됩니다'",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강하게",
+     "sentenceId": "s3"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-59f9c905da",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "joins",
+   "outletName": "JTBC",
+   "title": "서울북부지법원장 사의 표명…조희대 대법원장 탄핵소추 후 처음",
+   "summary": "윤 법원장은 이른바 사법 3법이 국회를 통과한 올해 2월부터 \"법관직을 더 이상 수행하기 어려울 것 같다\"는... 윤 법원장은 법왜곡죄와 대법관 증원, 재판소원법 등 이른바 사법 3법이 국회를 통과한 지난 2월부터 법관직을...",
+   "url": "https://news.jtbc.co.kr/article/NB12333259?influxDiv=NAVER",
+   "publishedAt": "2026-12-16T11:45:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "윤 법원장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울북부지방법원",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "윤 법원장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-06f6dfce7c",
+   "issueId": "auto-20261216-1215-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "서울북부지법원장 사의…대법원장 탄핵소추 이후 처음",
+   "summary": "조희대 대법원장 탄핵소추안 국회 가결 이후 현직 법원장이 처음으로 사의를 표명했다. 16일 법조계에... 윤 법원장은 이른바 '사법3법'(법왜곡죄·재판소원·대법관 증원)이 국회를 통과한 올해 2월부터 법관직을 더 이상...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690127.html",
+   "publishedAt": "2026-12-16T11:08:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "성찬용 판사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e643ee1f94",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+   "summary": "보내달라고 국회에 다시 요청했다고 김성완 청와대 대변인이 공지를 통해 밝혔다. 인사청문 기한인 15일까지... 앞서 국회는 임 후보자의 인사청문회를 10일, 강 후보자의 인사청문회를 11일 각각 마쳤다. 홍 후보자의 경우...",
+   "url": "https://www.yna.co.kr/view/AKR20261216096300001?input=1195m",
+   "publishedAt": "2026-12-16T11:58:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김성완 청와대 대변인",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "인사청문 기한인 15일까지 세 후보자에 대한 인사청문보고서가 채택되지 않…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "임 후보자에 대한 임명 절차를 서둘러 마무리하고 한미 정상회담에 참석시키…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "풀이된다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "주목된다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "해석이 나온다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "파행했다",
+     "sentenceId": "s9"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-b520bbce3f",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "李대통령, 임웅순 청문보고서 오늘까지 재송부 요청…강금실·홍익표 1...",
+   "summary": "달라고 국회에 요청했다. 강금실 국가정보원장 후보자와 홍익표 통일부 장관 후보자에 대한 재송부 기한은... 송부를 국회에 요청했다고 밝혔다. 이 대통령이 세 후보자 가운데 임 후보자에 대해서만 재송부 기한을...",
+   "url": "https://www.news1.kr/politics/president/6388656",
+   "publishedAt": "2026-12-16T11:41:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김성완 청와대 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": "이 대통령이 세 후보자 가운데 임 후보자에 대해서만 재송부 기한을 하루로…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "여권에서는 올해 마지막 다자외교 무대인 주요 20개국(G20) 정상회의에…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "풀이된다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "우려도 나왔다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-8f2294bb81",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "[속보] 이 대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
+   "summary": "앞서 국민의힘은 더불어민주당의 조희대 대법원장 탄핵 소추와 이 대통령의 한준호 행정안전부 장관 임명에 반발해 청문보고서 채택을 거부했고, 세 후보자의 채택 시한은 어제(15일) 만료됐습니다. 이 대통령이 만료 직후...",
+   "url": "https://www.ytn.co.kr/_ln/0101_202612161127088267",
+   "publishedAt": "2026-12-16T11:27:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": "이 대통령이 만료 직후 신속히 재송부를 국회에 요청한 건, 오는 토요일…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반발해",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "풀이됩니다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "강행할 수 있습니다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6d400d839a",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "joins",
+   "outletName": "JTBC",
+   "title": "이 대통령, 청문보고서 3건 재송부 요청…임웅순은 오늘까지",
+   "summary": "이재명 대통령이 장관·국가정보원장 후보자 3명의 인사청문경과보고서를 다시 보내 달라고 국회에... 인사청문회법에 따르면 국회가 기한 안에 청문보고서를 보내지 않으면 대통령은 10일 이내로 기한을 정해 재송부를...",
+   "url": "https://news.jtbc.co.kr/article/NB12333248?influxDiv=NAVER",
+   "publishedAt": "2026-12-16T11:24:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반발해",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e7986efd2f",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "ichannela",
+   "outletName": "채널A",
+   "title": "이 대통령, 임웅순·강금실·홍익표 인사청문보고서 재송부 요청",
+   "summary": "이재명 대통령은 16일 임웅순 외교부장관 후보자에 대해 이날까지 인사청문경과보고서를 보내달라고 국회에... 임 후보자의 인사청문회는 지난 10일 국회 외교통일위원회에서 열렸고, 강 후보자는 다음 날인 11일 국회...",
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564742",
+   "publishedAt": "2026-12-16T11:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김성완 대변인",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "파행됐습니다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-182ec3c488",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "donga",
+   "outletName": "동아일보",
+   "title": "李, 임웅순·강금실·홍익표 청문보고서 송부 요청",
+   "summary": "송부를 국회에 요청했다. 김성완 청와대 대변인은 이날 공지를 통해 이 대통령이 임웅순 외교부 장관... 이번 요청은 인사청문회법상 국회 청문보고서 송부 시한 경과 또는 임박 상황에서 외교·안보 라인 진용 구축 일정을...",
+   "url": "https://www.donga.com/news/Politics/article/all/20261216/135210193/1",
+   "publishedAt": "2026-12-16T11:35:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김성완 청와대 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": "이번 요청은 인사청문회법상 국회 청문보고서 송부 시한 경과 또는 임박 상…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": "일각에선 임웅순·홍익표 후보자가 속한 외교통일위원회와 강금실 후보자의 소…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "풀이된다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "전망이 나오고 있다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "격화된",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-19b518dc50",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "hani",
+   "outletName": "한겨레",
+   "title": "이 대통령, 국회에 임웅순·강금실·홍익표 청문보고서 재송부 요청",
+   "summary": "이재명 대통령이 16일 국회에 임웅순 외교부 장관 후보자, 강금실 국가정보원장 후보자, 홍익표 통일부 장관... 국민의힘이 조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 임명에 반발해 국회 일정을 전면...",
+   "url": "https://www.hani.co.kr/arti/politics/politics_general/1292248.html",
+   "publishedAt": "2026-12-16T11:42:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김성완 청와대 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반발해",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "전면 거부하면서",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-229ce1704c",
+   "issueId": "auto-20261216-1216-1",
+   "outletId": "kmib",
+   "outletName": "국민일보",
+   "title": "李 대통령, 임웅순·강금실·홍익표 청문보고서 송부 요청",
+   "summary": "달라고 국회에 요청했다. 16일 청와대 언론 공지에 따르면 이 대통령은 임 후보자의 보고서는 이날까지, 강... 이번 요청은 국회가 법정 기한 안에 보고서를 채택하지 못한 데 따른 것이다. 세 후보자의 인사청문요청안은...",
+   "url": "https://www.kmib.co.kr/article/20261216500482",
+   "publishedAt": "2026-12-16T12:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "파행됐다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-cc1b2d2782",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "국민의힘 시도지사들 ‘조희대 탄핵’ 공동 대응…“탄핵소추추진단 해...",
+   "summary": "국민의힘 소속 시도지사들이 조희대 대법원장 탄핵을 규탄하며, 국회는 탄핵소추단을 해산하고... 억울한 국민이 호소할 곳은 사라진다”고도 했습니다. 오 시장 등은 또 민주당에는 “‘대법원장 탄핵소추 추진단’을...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740146&ref=A",
+   "publishedAt": "2026-12-16T10:19:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오세훈 서울시장과 추경호 대구시장·이철우 경북지사·박완수 경남지사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오 시장 등",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오 시장 등",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오 시장 등",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오 시장 등",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오 시장 등",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-45a75f2ef6",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "joins",
+   "outletName": "JTBC",
+   "title": "국힘 시·도지사 4명 \"조희대 탄핵은 헌정 질서 파괴…탄핵추진단 즉각...",
+   "summary": "국민의힘 소속 지방자치단체장들이 조희대 대법원장 탄핵을 \"독재적 발상이 깔린\", \"헌정 질서 파괴 행위\"로 규정하고 즉각 중단할 것을 민주당에 촉구했습니다. 오세훈 서울시장과 추경호 대구시장, 이철우 경북지사...",
+   "url": "https://news.jtbc.co.kr/article/NB12333236?influxDiv=NAVER",
+   "publishedAt": "2026-12-16T10:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘 소속 지방자치단체장들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장과 추경호 대구시장, 이철우 경북지사, 박완수 경남지사",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장과 추경호 대구시장, 이철우 경북지사, 박완수 경남지사",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장과 추경호 대구시장, 이철우 경북지사, 박완수 경남지사",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장과 추경호 대구시장, 이철우 경북지사, 박완수 경남지사",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-c35ef4a730",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "\"기호 안 맞으면 누구든 탄핵\"…野 광역단체장 공동성명 발표",
+   "summary": "국민의힘 소속 광역지방자치단체장들이 대법원장 탄핵소추 중단을 촉구하는 성명을 냈다. 16일 오세훈... 위한 국민의힘 시도지사 공동성명'을 발표했다. 이들은 성명문을 통해 \"사법부 수장에 대한 탄핵소추는 지난 78년간...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690111.html",
+   "publishedAt": "2026-12-16T10:45:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "지자체장들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-21886b3a7a",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "국민의힘 시·도지사 4명 “조희대 탄핵은 반민주적 헌정 유린”",
+   "summary": "가운데 국민의힘 소속 시·도지사 4명도 16일 탄핵소추를 규탄하는 공동 성명을 발표했다. 오세훈 서울시장과 추경호 대구시장, 이철우 경북지사, 박완수 경남지사는 이날 ‘민주당은 대법원장 탄핵이라는 헌정 질서 파괴...",
+   "url": "https://www.chosun.com/national/regional/2026/12/16/PQMB4D7UYFHXTLQ453P6NRNVK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2026-12-16T09:39:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "법원장들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "윤 법원장",
+     "sourceDetail": "법원",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반발",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "강하게",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "부당한",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "적극적으로",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-34d5fd5383",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "joongang",
+   "outletName": "중앙일보",
+   "title": "국힘 시도지사 “대법원장 탄핵은 독재적 발상…헌정질서 파괴”",
+   "summary": "민주당이 대법원장 탄핵소추추진단을 즉각 해산하고, 이번 사태를 초래한 데 대해 사죄하라는 것이 이들의 요구 사안이다. 더불어 헌법재판소에는 헌법·양심에 따라 사건을 최대한 신속히 심리해 대법원장의 대법관...",
+   "url": "https://www.joongang.co.kr/article/25488006",
+   "publishedAt": "2026-12-16T10:37:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": "대법원장 탄핵소추는 독재적 발상이라는 것이 이들의 생각이다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘 지자체장들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": "“민주당 기호에 맞지 않으면 누구든 탄핵하는 행태가 법치의 존립마저 위협…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": "민주당이 대법원장 탄핵소추추진단을 즉각 해산하고, 이번 사태를 초래한 데…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "촉구하는",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "파괴행위",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "유린",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "규정했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "독재적",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "무너뜨렸다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "독재적",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "규탄했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "독재",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "위협하고",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "폐지",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "초래한",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "무너진",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s14"
+    },
+    {
+     "term": "주도로",
+     "sentenceId": "s15"
+    },
+    {
+     "term": "가결했다",
+     "sentenceId": "s15"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-a400eb9e71",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "kmib",
+   "outletName": "국민일보",
+   "title": "국힘 시·도지사 4인 “대법원장 탄핵은 헌정질서 파괴…민주당 사죄해...",
+   "summary": "오세훈 서울시장 등 국민의힘 소속 시·도지사 4명이 더불어민주당의 조희대 대법원장 탄핵소추 추진을 강하게 비판하며 추진단 해산과 사죄를 요구했다. 이들은 대법원장 탄핵소추를 “헌정질서 파괴행위”로 규정하고...",
+   "url": "https://www.kmib.co.kr/article/20261216500161",
+   "publishedAt": "2026-12-16T09:51:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장 등 국민의힘 소속 시·도지사 4명",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장과 추경호 대구시장, 이철우 경북도지사, 박완수 경남도지사",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강하게",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "비판하며",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "규정하고",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "훼손하는",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "자행된",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "유린",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "군림하겠다는",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "독재적",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "주장도",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "요구했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "요청했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "무너진",
+     "sentenceId": "s11"
+    },
+    {
+     "term": "덧붙였다",
+     "sentenceId": "s13"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e6adb3731b",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "국민의힘 광역단체장들 “대법원장 탄핵, 78년간 누구도 넘지 않은 선 넘...",
+   "summary": "국민의힘 소속 광역단체장들이 여권 주도로 헌정 사상 첫 대법원장 탄핵소추안이 국회에서 가결된 데 대해 강하게 비판했다. 오세훈 서울시장, 추경호 대구시장, 이철우 경북도지사, 박완수 경남도지사 등 국민의힘 시...",
+   "url": "https://www.seoul.co.kr/news/politics/2026/12/16/20261216500053?wlog_tag3=naver",
+   "publishedAt": "2026-12-16T10:03:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘 소속 광역단체장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘 시·도지사",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "시·도지사들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "시·도지사들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강하게 비판했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "언급하며",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "덧붙였다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "제시했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "요구했다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-1e3c2958dc",
+   "issueId": "auto-20261216-1217-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "오세훈 \"조희대 탄핵 대응, 국민의힘 광역단체장 4명 공동입장 조율\"",
+   "summary": "오 시장은 “검찰의 힘이 빠진 상황에서 경찰권과 중대범죄수사청(중수청)을 지휘하는 행안부 장관이 새로운 권력 실세가 됐다”며 “대통령 입장에서는 전문성보다 충성심이 필요했을 것”이라고 짚었다. 이어 “국민...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04273846645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2026-12-15T17:19:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오세훈 서울시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "오세훈 서울시장",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그는",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "비판을 쏟아냈다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "꼬집었다",
+     "sentenceId": "s11"
+    },
+    {
+     "term": "경고했다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s14"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-1111125589",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "노동장관 \"정년연장 대상자 11만명…청년 채용 줄지 않게 지원\"",
+   "summary": "\"소득보다 '숙련 크레바스' 우려…내년 3.5조 청년 일자리 예산 투입\" 김영훈 고용노동부 장관은 16일 정년연장 직접 대상자를 약 11만명으로 추산하면서 \"정년이 연장되더라도 공공부문 등에서 청년 신규 입직이 줄어들지...",
+   "url": "https://www.yna.co.kr/view/AKR20261216045100530?input=1195m",
+   "publishedAt": "2026-12-16T09:28:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-8fb4050431",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "노동장관 \"정년연장 대상 연 11만명…모든 청년에 영향은 아냐\"",
+   "summary": "앞서 더불어민주당은 지난해 4월 정년연장 태스크포스(TF)를 출범시키고 같은 해 9월 특위로 확대 개편해 1년8개월여간 노사와 정년연장 방안을 논의해왔다. 하지만 구체적인 방식을 두고 노동계는 법정 정년연장을...",
+   "url": "https://www.newsis.com/view/NISX20261216_0003910769",
+   "publishedAt": "2026-12-16T10:27:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s23",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s24",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s25",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s27",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s28",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "추산된다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "예상된다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-f0e070af33",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "joins",
+   "outletName": "JTBC",
+   "title": "\"대기업 OJT로 청년에 경력사다리 제공\"...김영훈 \"일자리 대책에 3조 5천...",
+   "summary": "앞서 더불어민주당 정년연장특별위원회는 법정 정년을 2029년부터 2년마다 1세씩 단계적으로 연장해 2037년에 65세가 되게 하는 고령자 고용법 개정안을 발의한 상황. 김 장관은 \"내년도 예산에서 청년일자리 대책 3조...",
+   "url": "https://news.jtbc.co.kr/article/NB12333245?influxDiv=NAVER",
+   "publishedAt": "2026-12-16T11:05:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": "만약에 정년이 연장되면 그만큼 신규입직이 줄어들 것이라고 예상됩니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5601c162a4",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "joongang",
+   "outletName": "중앙일보",
+   "title": "노동장관 “정년연장 직접 대상자 11만명…청년 채용 줄기 않게 지원”",
+   "summary": "김영훈 고용노동부 장관은 16일 MBC 라디오 ‘김종배의 시선집중’에 출연해 더불어민주당 정년연장특별위원회의 법안 발의와 관련해 “특위안을 존중하며 여야가 발의한 16개 관련 법안의 통합 심의 과정에서 조속히...",
+   "url": "https://www.joongang.co.kr/article/25488000",
+   "publishedAt": "2026-12-16T10:23:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-93c6ae35df",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "hani",
+   "outletName": "한겨레",
+   "title": "김영훈 장관 “정년연장 대상 11만명…조속 입법 조력 다 할 생각”",
+   "summary": "김영훈 고용노동부 장관이 정년연장 대상자를 11만명 규모로 추계하며 정년연장 논의 때 연령에 국한한지 말고 임금조건과 노동시간, 직무 재설계 등 중장년 일자리 문제도 함께 논의해야 한다고 밝혔다. 또 정년연장에...",
+   "url": "https://www.hani.co.kr/arti/society/labor/1292245.html",
+   "publishedAt": "2026-12-16T11:30:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": "직무 재설계 등의 논의가 병행돼야 노사정 합의가 이뤄질 수 있다는 취지다…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": "정년연장과 청년 신규채용이 충돌하는 지점은 공공부문과 대기업 생산직 등…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-f8cca69968",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "hankookilbo",
+   "outletName": "한국일보",
+   "title": "노동장관 \"정년연장, 좋은 일자리서 청년과 충돌…신규 채용 지원할 것...",
+   "summary": "앞서 더불어민주당 정년연장 특별위원회가 향후 8년에 걸쳐 법정 정년을 65세로 높이는 내용의 법안을 발의한 것과 관련해선 \"특위안을 존중하며 조속히 입법되도록 정부는 지원과 조력을 다할 것\"이란 기존 입장을...",
+   "url": "https://www.hankookilbo.com/news/article/A2026121610220001755?did=NA",
+   "publishedAt": "2026-12-16T11:05:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6073028344",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "정년연장 대상자 11만명 추산… 김영훈 “청년고용 우려 주장, 맞는말”",
+   "summary": "김 장관은 더불어민주당 정년연장특별위원회 법안에 대해 ‘정부도 동의하느냐’는 질문에는 “특위안을... 김 장관은 “전환의 계곡을 노사에만 맡길 수 없다”며 “정부도 그 전환 비용을 함께 지불해 위기를 같이...",
+   "url": "https://www.munhwa.com/article/11639153?ref=naver",
+   "publishedAt": "2026-12-16T12:03:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-3dd2ad0992",
+   "issueId": "auto-20261216-1219-1",
+   "outletId": "hankyung",
+   "outletName": "한국경제",
+   "title": "“정년연장에 불안한 청년” 3조 5000억 투입",
+   "summary": "김 장관은 더불어민주당 정년연장특별위원회가 마련한 법안을 존중한다는 입장을 밝히며 여야가 발의한 16개 관련 법안의 통합 심의 과정에서 조속한 입법을 위해 협력하겠다고 말했다. 다만 법정 정년을 늘리는...",
+   "url": "https://magazine.hankyung.com/business/article/202612163282b",
+   "publishedAt": "2026-12-16T10:54:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김영훈 고용노동부 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 장관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-690a790f05",
+   "issueId": "auto-20261216-1221-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "국민의힘, 탄핵 규탄 보고대회…“탄핵 사유 모두 거짓, 대통령 위한 ‘...",
+   "summary": "국민의힘은 범여권의 조희대 대법원장 탄핵 사유를 반박하는 ‘대국민 보고대회’를 열고, “이번 탄핵은 범죄자 대통령을 위한 ‘보복 탄핵’”이라고 주장했습니다. 국민의힘 장동혁 대표는 오늘(16일) 국회에서 열린...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740099&ref=A",
+   "publishedAt": "2026-12-16T09:48:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식 원내대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정 원내대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정 원내대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정 원내대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2b1c67cf2b",
+   "issueId": "auto-20261216-1221-1",
+   "outletId": "mk",
+   "outletName": "매일경제",
+   "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
+   "summary": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회 장동혁 국민의힘 대표 등이 참석한 가운데 16일 서울 여의도 국회에서 조희대 대법원장 부당탄핵?보복탄핵 대국민 보고대회가 열리고 있다. 2026.12.16.",
+   "url": "https://www.mk.co.kr/article/12235471",
+   "publishedAt": "2026-12-16T11:50:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "이혼 전문 변호사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "양나래 변호사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": "국민기초생활보장 수급 가구 10곳 중 7곳 이상이 1인 가구일 정도로 경…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "뒤흔들고",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "분석됐다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-3613b0b093",
+   "issueId": "auto-20261216-1221-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "국힘, 曺 탄핵 6대 사유 반박…\"오히려 대통령·국회가 위헌\"",
+   "summary": "장동혁 국민의힘 대표와 정점식 원내대표 및 참석자들이 16일 서울 여의도 국회에서 여의도연구원·국민의힘... (사진=노진환 기자) 국민의힘 정책위원회와 여의도연구원이 16일 국회에서 개최한 ‘조희대 대법원장...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02915926645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2026-12-16T11:26:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "판결에 대한 정치적 보복이자 사법부 독립을 침해하는 행위라는 점을 국민에…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "정재기 변호사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "김용훈 상명대 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박기주 여의도연구원 연구위원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "임이자 정책위의장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "‘모두 거짓’으로 규정하며",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "설명했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "설명했다",
+     "sentenceId": "s11"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "말했다",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "제언했다",
+     "sentenceId": "s14"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s16"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s17"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5f971963de",
+   "issueId": "auto-20261216-1221-1",
+   "outletId": "asiae",
+   "outletName": "아시아경제",
+   "title": "국민의힘, ‘曺 부당탄핵’ 여론전 총력…韓 봉변에 보수 균열 노출",
+   "summary": "16일 국민의힘은 국회에서 '조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회'를 개최했다. 조 대법원장 탄핵소추 사유의 부당성과 법리적 모순을 짚은 87페이지 분량의 대국민 보고서를 공개했다. 국민의힘은 이를...",
+   "url": "https://view.asiae.co.kr/article/2026121610151126255",
+   "publishedAt": "2026-12-16T11:11:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "원내 대응 수단이 제한된 만큼 여론전으로 돌파구를 찾겠다는 판단이지만 개…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": "여론전은 현장투쟁으로 이어졌다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": "일각에서는 공동 대응 필요성이 제기되고 있지만, 보수 진영 내부의 반목은…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": "한 의원의 참석을 두고도 당 내부에서는 학생들의 자발적 집회에 정치인이…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": "온라인 대여투쟁도 분산 양상이다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": "국민의힘은 당 차원에서 통합 관리할 국민서명운동 부스 마련을 추진하고 있…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "사활을 걸었다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "제한된",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "표면화되는",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "반목은 여전하다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "부적절하다는",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "분산 양상이다",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "미지수다",
+     "sentenceId": "s15"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e8d4024e8e",
+   "issueId": "auto-20261216-1221-1",
+   "outletId": "jnilbo",
+   "outletName": "전남일보",
+   "title": "국민의힘, 조희대 탄핵 사유 6가지 반박 \"법 위반 인정 어려워\"",
+   "summary": "국민의힘이 16일 국회에서 '조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회'를 열고 더불어민주당 등... 위반, 국회 출석 및 증언·선서 거부, 격려금 및 업무추진비 부당 집행 등 6가지 탄핵 사유에 대해 모두 법...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094144",
+   "publishedAt": "2026-12-16T12:08:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "보고서",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "정재기 변호사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "전상범 변호사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "김용훈 교수",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박기주 연구위원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식 원내대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "임이자 정책위의장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-414cedfa02",
+   "issueId": "auto-20261216-1221-1",
+   "outletId": "newdaily",
+   "outletName": "뉴데일리",
+   "title": "與 '대법원장 탄핵' 여파 … 헌법학자 \"사법부 전체 겁박하는 것\"",
+   "summary": "헌법학계에서도 더불어민주당이 제시한 여섯 가지 탄핵소추 사유의 법리적 허점을 지적하는 목소리가 나왔다. 장동혁 국민의힘 대표는 16일 국회에서 열린 '조희대 대법원장 부당 탄핵·보복 탄핵 대국민 보고대회'에서...",
+   "url": "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650139.html",
+   "publishedAt": "2026-12-16T10:54:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": "대법원장 탄핵에 반대하는 움직임이 대학가를 넘어 중·고등학교로까지 확산하…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "헌법학계에서도 더불어민주당이 제시한 여섯 가지 탄핵소추 사유의 법리적 허…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": "조 대법원장의 직무 수행 과정에서 위헌·위법 행위가 있었다고 보기 어려운…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": "최근 2년간 조 대법원장에 대한 탄핵소추안을 포함해 총 32건의 탄핵소추…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": "특히 민주당이 이 대통령의 공직선거법 위반 사건과 한 전 총리의 내란 관…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": "법률이 정한 선고 기한은 신속한 재판을 위한 기준인데, 재판이 빠르거나…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": "이 대통령의 공직선거법 위반 사건에 대해서는 지난해 대법원이 선고 기일을…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s23",
+     "text": "정작 유죄 취지의 파기환송 판결이 나오자 재판 절차를 탄핵 사유로 내세웠…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s24",
+     "text": "12·3 비상계엄 당시 조 대법원장이 계엄의 위헌성을 대국민 성명으로 발…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s25",
+     "text": "오히려 대법원장이 계엄의 불법성을 공표하거나 일선 법관에게 특정한 지시를…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s27",
+     "text": "- 민주당이 탄핵소추 사유로 내세운 조 대법원장의 대법관 재제청 요구 거…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s28",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s29",
+     "text": "오히려 이 대통령이 새로운 대법관 후보추천위원회를 구성하지 않고 기존 후…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s30",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s31",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s32",
+     "text": "차 교수는 이 대통령이 기존 대법관 후보자 가운데 한 명을 다시 제청하라…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s33",
+     "text": "대법관을 제청할 때마다 후보추천위원회를 구성하도록 한 법원조직법에도 어긋…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s34",
+     "text": "대통령이 특정 후보자를 제외한 나머지 후보자들의 임명을 거듭 거부할 경우…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s35",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s36",
+     "text": "그는 대법원장 탄핵의 여파가 일선 법관들의 재판에까지 미칠 수 있다는 우…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s37",
+     "text": "정권에 불리한 판결을 내린 사법부 수장이 탄핵당하는 선례가 생기면 하급심…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s38",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s39",
+     "text": "차 교수는 대법원장 탄핵 반대 시국선언이 확산하는 현상을 4·19 혁명…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s40",
+     "text": "과거 민주화 운동에 참여했던 민주당 정치인들이 오늘날 학생들의 정치적 의…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s41",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "차진아",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "경고했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "거세질",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "것이라는",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "판단이다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "지적하는",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "목소리가",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "나왔다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "규탄했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "맹폭했다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "지목했다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "제시했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "직격했다",
+     "sentenceId": "s11"
+    },
+    {
+     "term": "반박했다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "판단이다",
+     "sentenceId": "s15"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s16"
+    },
+    {
+     "term": "남용하고",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "있다고",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "짚은",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "것이다",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "상반된",
+     "sentenceId": "s18"
+    },
+    {
+     "term": "잣대를",
+     "sentenceId": "s18"
+    },
+    {
+     "term": "적용했다고",
+     "sentenceId": "s18"
+    },
+    {
+     "term": "했다",
+     "sentenceId": "s18"
+    },
+    {
+     "term": "설명이다",
+     "sentenceId": "s21"
+    },
+    {
+     "term": "설명했다",
+     "sentenceId": "s22"
+    },
+    {
+     "term": "내세웠다는",
+     "sentenceId": "s23"
+    },
+    {
+     "term": "것이다",
+     "sentenceId": "s23"
+    },
+    {
+     "term": "설명했다",
+     "sentenceId": "s24"
+    },
+    {
+     "term": "초래할",
+     "sentenceId": "s25"
+    },
+    {
+     "term": "수",
+     "sentenceId": "s25"
+    },
+    {
+     "term": "있었다는",
+     "sentenceId": "s25"
+    },
+    {
+     "term": "것이다",
+     "sentenceId": "s25"
+    },
+    {
+     "term": "설명했다",
+     "sentenceId": "s26"
+    },
+    {
+     "term": "판단했다",
+     "sentenceId": "s27"
+    },
+    {
+     "term": "어긋난다는",
+     "sentenceId": "s29"
+    },
+    {
+     "term": "지적이다",
+     "sentenceId": "s29"
+    },
+    {
+     "term": "침해하는",
+     "sentenceId": "s32"
+    },
+    {
+     "term": "봤다",
+     "sentenceId": "s32"
+    },
+    {
+     "term": "어긋난다는",
+     "sentenceId": "s33"
+    },
+    {
+     "term": "설명이다",
+     "sentenceId": "s33"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s34"
+    },
+    {
+     "term": "말했다",
+     "sentenceId": "s35"
+    },
+    {
+     "term": "우려도",
+     "sentenceId": "s36"
+    },
+    {
+     "term": "제기했다",
+     "sentenceId": "s36"
+    },
+    {
+     "term": "어렵다는",
+     "sentenceId": "s37"
+    },
+    {
+     "term": "것이다",
+     "sentenceId": "s37"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s38"
+    },
+    {
+     "term": "빗대기도",
+     "sentenceId": "s39"
+    },
+    {
+     "term": "했다",
+     "sentenceId": "s39"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s40"
+    },
+    {
+     "term": "일침을",
+     "sentenceId": "s41"
+    },
+    {
+     "term": "가했다",
+     "sentenceId": "s41"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-f986f60f9a",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "'비기독교인 교원 채용 배제' 서울여대, 인권위 시정권고 거부",
+   "summary": "서울여대가 고등교육법에 따른 공공 교육기관이고, 현재 성직자 양성기관으로 기능한다고 보기 어려운 점 등을 근거로 들었다. 인권위는 올해 7월 서울여대 총장과 학교법인 정의학원 이사장에게 학교의 설립 목적 달성에...",
+   "url": "https://www.yna.co.kr/view/AKR20261216061500004?input=1195m",
+   "publishedAt": "2026-12-16T12:00:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국가인권위원회",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "서울여대와 정의학원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "두 기관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-1a6f73652a",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "서울여대 '기독교인만 교수 지원 가능'…인권위 시정권고했지만 불수용",
+   "summary": "인권위 차별시정위원회(상임위원 이숙진)는 서울여대가 고등교육법에 따라 교육부 장관의 지도·감독을 받는 공공교육기관인 데다 종교적 설립 배경이 있더라도 현재 성직자를 양성하는 기관으로 보기는 어렵다고...",
+   "url": "https://www.newsis.com/view/NISX20261216_0003910832",
+   "publishedAt": "2026-12-16T12:00:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대학 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대학 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반박했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s11"
+    },
+    {
+     "term": "덧붙였다",
+     "sentenceId": "s14"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-8cba9672ba",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "서울여대, '비기독교인 교원 채용 배제' 인권위 시정 권고 불수용",
+   "summary": "인권위는 서울여대가 종교적 배경을 바탕으로 설립됐더라도 공공교육의 기능을 수행하는 고등교육기관인 만큼 직무나 전공의 특성을 고려하지 않고 비기독교인을 일률적으로 배제하는 것은 합리적인 이유 없는...",
+   "url": "https://www.news1.kr/society/general-society/6388511",
+   "publishedAt": "2026-12-16T12:00:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울여대와 정의학원",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울여대와 정의학원",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "주장했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "정당한",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s8"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-fe7ee834d3",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "hani",
+   "outletName": "한겨레",
+   "title": "인권위 “교원 채용시 기독교인 제한은 차별”…서울여대 “대학자율”...",
+   "summary": "이에 인권위는 지난 6월 “개별 직무와의 관련성을 구체적으로 고려하지 않은 채, 종교적 요소와 직접적 관련이 인정되지 않는 전공 분야까지 일률적으로 기독교인 자격을 요구했다”며 “이는 고등교육기관에 요구되는...",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1292252.html",
+   "publishedAt": "2026-12-16T12:08:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울여대 총장과 정의학원 이사장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "불수용했다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-22095f3804",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "khan",
+   "outletName": "경향신문",
+   "title": "‘기독교인만 교원 채용’ 서울여대, 인권위 시정 권고에 “대학 자율성...",
+   "summary": "서울여대 측은 학교가 기독교 정신을 바탕으로 설립됐다며 “(기독교 이념이) 교수 직무와 본교 설립목적 및 교육이념에 밀접하게 연관돼있다”고 밝혔다. 그러면서 “대학 자율성·자주성에 기초한 독자적 결정권은...",
+   "url": "https://www.khan.co.kr/article/202612161200011",
+   "publishedAt": "2026-12-16T12:00:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대 측",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "A씨",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": "종교를 이유로 한 고용 차별이라는 것이다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대 측",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대 측",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-8dd7c22bb2",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "hankookilbo",
+   "outletName": "한국일보",
+   "title": "'기독교인만 교수 지원 가능' 서울여대… 인권위 시정권고도 '불수용'",
+   "summary": "정의학원과 서울여대는 법인정관·교원인사규정 등에 \"학교의 장 이외의 대학교육기관의 교원은... 고등교육법상 대학은 교육부장관의 지도와 감독을 받는 공적 조직이고, 성직자 양성 등 종교적 요소와 직접적 관련성이...",
+   "url": "https://www.hankookilbo.com/news/article/A2026121608500003631?did=NA",
+   "publishedAt": "2026-12-16T12:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대와 정의학원 측",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대와 정의학원 측",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-77e09abde0",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "“기독교인만 채용 안돼” 인권위 권고에도… 서울여대 불수용",
+   "summary": "그러나 인권위는 서울여대가 성직자 양성기관이 아닌 일반 고등교육기관인 만큼 직무와 무관한 종교적 자격 제한은 평등권과 직업선택의 자유를 보장한 헌법 제11조 제1항과 제15조 등에 위배된다고 판단했다. 대학의...",
+   "url": "https://www.munhwa.com/article/11639173?ref=naver",
+   "publishedAt": "2026-12-16T12:13:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "박사 학위를 갖춰도 교회에 다니지 않으면 교원 지원조차 할 수 없는 상황…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울여대",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울여대",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "국가인권위원회",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "지적이 나온다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "원천 차단하고 있다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-ca8c78b22d",
+   "issueId": "auto-20261216-1223-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "인권위 \"교원 채용에 '비기독교인' 배제 말아야\"…서울여대, 불수용",
+   "summary": "인권위는 서울여대가 고등교육법에 따른 공공교육기관으로 교육부장관의 지도와 감독을 지속적으로 받고 있고 설립 경위에 일부 종교적 배경이 있다 하더라도, 현재는 성직자 양성기관으로 기능한다고 보기 어렵다고...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03001206645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2026-12-16T12:02:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "서울여대와 정의학원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "인권위",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
    "analyzedBy": "gemini-3.5-flash-lite"
   }
  ]
