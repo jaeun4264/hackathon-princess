@@ -1731,6 +1731,60 @@
    "date": "2026-12-23",
    "origin": "auto",
    "stance": null
+  },
+  {
+   "id": "auto-20261224-1158-1",
+   "title": "법원, 배현진 당원권 정지 징계 무효 판결",
+   "summary": "법원은 24일 배현진 국민의힘 의원이 당을 상대로 낸 '당원권 정지 1년' 징계 무효확인 소송에서 원고 승소 판결을 내렸다. 재판부는 중앙윤리위원회의 징계 처분이 무효라고 판단했다.",
+   "category": "정치",
+   "date": "2026-12-24",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261224-1200-1",
+   "title": "이 대통령, 부동산 불법투기 대책회의 주재",
+   "summary": "이재명 대통령은 23일 청와대에서 부동산 불법투기 대책회의를 주재하고, 집값 띄우기와 기획부동산 등 불법행위 대응 상황을 점검했다. 이날 회의에서는 시장 불법행위를 단속할 부동산감독원 설립 방안도 함께 논의됐다.",
+   "category": "정치",
+   "date": "2026-12-23",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261224-1201-1",
+   "title": "김의겸 \"대학생 탄핵 반대 집회, 조희대는 핑계\"",
+   "summary": "더불어민주당 김의겸 의원은 대학생들의 조희대 대법원장 탄핵 반대 집회와 관련해 정부·여당에 대한 부정적 정서가 누적된 결과라고 밝혔다.",
+   "category": "정치",
+   "date": "2026-12-24",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261224-1202-1",
+   "title": "헌재, 대법관 재제청 권한쟁의 각하",
+   "summary": "헌법재판소가 이재명 대통령의 대법관 후보자 재제청 요구에 반발해 국민의힘 의원들이 낸 권한쟁의심판을 전원일치로 각하했습니다. 헌재는 개별 의원이 국회를 대신해 권한 침해를 다툴 수 없다고 판단했습니다.",
+   "category": "정치",
+   "date": "2026-12-23",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261224-1203-1",
+   "title": "헌재, 조희대 대법원장 탄핵심판 양측 입증계획 제출 명령",
+   "summary": "헌법재판소가 조희대 대법원장 탄핵심판과 관련해 국회와 대법원장 측에 상대 주장에 대한 반론과 증거를 오는 28일까지 제출하라고 명령했다. 양측은 대법관 증인 신청의 적절성을 두고 공방을 벌였다.",
+   "category": "정치",
+   "date": "2026-12-23",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20261224-1204-1",
+   "title": "일선 법원 판사들, 대법원장 탄핵소추 잇단 유감 표명",
+   "summary": "서울중앙지법과 부산가정법원 등 전국 각급 법원 판사들이 잇따라 전체판사회의 등을 열고 조희대 대법원장 탄핵소추 및 직무 정지에 대해 깊은 우려와 유감을 표명했다.",
+   "category": "사회",
+   "date": "2026-12-23",
+   "origin": "auto",
+   "stance": null
   }
  ],
  "articles": [
@@ -184289,6 +184343,4705 @@
      "sentenceId": "s7"
     }
    ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-a402d839a5",
+   "issueId": "auto-20261224-1158-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "배현진 ‘국민의힘 당원권 정지’ 징계 무효소송 승소",
+   "summary": "국민의힘 중앙윤리위원회가 배현진 의원에게 내린 ‘당원권 1년 정지’ 징계가 법원에서 무효라는 판단을 받았습니다. 서울남부지법 민사합의15부(윤찬영 부장판사)는 오늘(24일) 배 의원이 국민의힘을 상대로 제기한...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747341&ref=A",
+   "publishedAt": "2026-12-24T10:36:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-b662cab4a6",
+   "issueId": "auto-20261224-1158-1",
+   "outletId": "sbs",
+   "outletName": "SBS",
+   "title": "배현진, '당원권 정지 1년' 징계 무효 소송 1심 승소",
+   "summary": "법원은 지난 3월 \"징계 사유에 관한 충실한 심의를 거치지 않고 균형을 벗어난 징계를 해 재량권을 일탈·남용한 중대한 하자가 있다\"며 가처분을 받아들인 바 있습니다. (사진=연합뉴스)",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908167&plink=ORI&cooper=NAVER",
+   "publishedAt": "2026-12-24T10:37:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서울남부지법 민사합의15부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "법원",
+     "sourceDetail": "법원",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "아동학대 논란이 일었습니다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "중징계를 내렸습니다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-335f63fadb",
+   "issueId": "auto-20261224-1158-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "배현진, 국민의힘 상대 '징계 무효 소송' 1심 승소",
+   "summary": "국민의힘 중앙윤리위원회가 배현진 의원에게 내린 '당원권 정지 1년' 징계가 무효라는 법원 판단이 나왔습니다. 서울남부지방법원은 오늘(24일) 배 의원이 국민의힘을 상대로 낸 징계 무효 확인 소송 1심에서 원고 승소로...",
+   "url": "https://www.ytn.co.kr/_ln/0101_202612241050214621",
+   "publishedAt": "2026-12-24T10:50:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "※ '당신의 제보가 뉴스가 됩니다'",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-06a4242d1e",
+   "issueId": "auto-20261224-1158-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "\"장동혁 지도부, 사법적 사망선고\"…배현진 '징계 무효' 1심 승소",
+   "summary": "배 의원은 이날 오전 승소 직후 국회 소통관에서 기자회견을 열고 \"장동혁 지도부가 자행한 정치적 숙청에 대한 첫 사법적 사망선고\"라며 이같이 말했다. 배 의원은 \"이번 선고는 단순히 저 배현진 개인의 억울함을 푼...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490104.html",
+   "publishedAt": "2026-12-24T11:02:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "배현진 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "배 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "배 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "배 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "배 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "배 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": "배 의원이 1심 승소한 데다 전날 무소속 한동훈 의원의 제명 징계 효력정…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "부당",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "밀어넣고 있다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "곤두박질 치고 있지만",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "고조될 전망이다",
+     "sentenceId": "s10"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-13492c37f1",
+   "issueId": "auto-20261224-1158-1",
+   "outletId": "ichannela",
+   "outletName": "채널A",
+   "title": "국민의힘 배현진 ‘당원권 정지’ 징계 무효소송 1심 승소",
+   "summary": "국민의힘 중앙윤리위원회가 배현진 의원에게 내린 '당원권 1년 정지' 징계가 법원에서 무효라는 판단이 나왔습니다. 서울남부지방법원은 배 의원이 국민의힘을 상대로 제기한 징계 무효 확인 소송에서 24일 원고 승소...",
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566021",
+   "publishedAt": "2026-12-24T10:32:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "중징계",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5409efaaf9",
+   "issueId": "auto-20261224-1158-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "배현진 ‘당원권 징계’ 무효... 장동혁 ‘윤리위 정치’ 타격",
+   "summary": "裵 “법원, 張 지도부 정치적 숙청에 사망선고” 3줄 요약 ㆍ법원, 국힘 윤리위 징계에 첫 판단 ㆍ배현진 \"張 숙청 정치, 사법적 사망선고\" ㆍ장동혁은 4박 5일 국토대장정 돌입 법원이 국민의힘 배현진 의원에게 내려진...",
+   "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2026-12-24T10:17:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": "이번 판결로 장동혁 대표의 ‘윤리위 정치’에 타격이 불가피할 것이란 관측…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "타격이 불가피할",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-d4a45fc446",
+   "issueId": "auto-20261224-1200-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "李대통령, '집값 띄우기·기획부동산' 불법행위 대응 상황 점검",
+   "summary": "부동산 불법투기 대책회의 주재…부동산감독원 설립 방안도 논의 이재명 대통령은 23일 오후 청와대에서 '부동산 불법투기 대책회의'를 주재했다. 이 대통령은 회의에서 집값 띄우기, 기획부동산 등 주요 불법행위에 대한...",
+   "url": "https://www.yna.co.kr/view/AKR20261223172600001?input=1195m",
+   "publishedAt": "2026-12-23T19:49:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-d5a1ad25a5",
+   "issueId": "auto-20261224-1200-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "이 대통령, '부동산 불법투기 대책회의' 주재…범정부 대응 강화 논의",
+   "summary": "이재명 대통령이 23일 부동산 불법투기 대책회의를 주재하고 '집값 띄우기' 등 부동산 시장 주요 불법행위에 대한 대응 강화 방안을 논의했다. 청와대는 보도자료를 내고 이 대통령이 이날 오후 4시 청와대에서 국무조정실...",
+   "url": "https://www.newsis.com/view/NISX20261223_0003921961",
+   "publishedAt": "2026-12-23T19:22:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-fc316a1839",
+   "issueId": "auto-20261224-1200-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "李대통령 '부동산 불법투기 대책회의' 주재…부동산감독원 설립 논의",
+   "summary": "이재명 대통령이 23일 오후 4시 청와대에서 '부동산 불법투기 대책회의'를 주재했다. 청와대에 따르면, 이번 회의는 부동산 불법행위에 대한 관계기관의 대응상황을 점검하고, 범정부 차원의 대응체계 강화 방안을 논의하기...",
+   "url": "https://www.news1.kr/politics/president/6397163",
+   "publishedAt": "2026-12-23T19:13:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-4239f8a296",
+   "issueId": "auto-20261224-1200-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "​이 대통령, ‘부동산 불법투기 대책회의’ 주재…부동산감독원 설립...",
+   "summary": "이재명 대통령은 오늘(23일) 오후 청와대에서 ‘부동산 불법투기 대책회의’를 주재하고, 범정부 차원의 대응... 참석자들은 집값 띄우기, 기획 부동산 등 주요 불법행위에 대한 기관별 대응 상황을 점검하고, 부동산...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746649&ref=A",
+   "publishedAt": "2026-12-23T19:38:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-52525da77f",
+   "issueId": "auto-20261224-1200-1",
+   "outletId": "hani",
+   "outletName": "한겨레",
+   "title": "이 대통령, 부동산 불법투기 대책회의 주재...‘부동산감독원’ 설립 논...",
+   "summary": "이재명 대통령이 23일 부동산 불법투기 대책회의를 주재하고 부동산 시장의 불법행위를 단속할 부동산감독원 설립 방안 등을 논의했다. 청와대는 이날 보도자료를 내고 이 대통령이 오후 4시 청와대에서 부동산 불법투기...",
+   "url": "https://www.hani.co.kr/arti/politics/assembly/1293419.html",
+   "publishedAt": "2026-12-23T19:22:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-ae3107c68f",
+   "issueId": "auto-20261224-1200-1",
+   "outletId": "hankookilbo",
+   "outletName": "한국일보",
+   "title": "[속보] 이 대통령, 부동산 불법투기 대책회의 주재… 부동산감독원 설립...",
+   "summary": "이재명 대통령이 23일 부동산 불법투기 대책회의를 주재하고 부동산 시장의 불법행위를 단속할 부동산감독원 설립 방안을 논의했다. 청와대는 이날 보도자료를 통해 이 대통령이 오후 4시 청와대에서 부동산 불법투기...",
+   "url": "https://www.hankookilbo.com/news/article/A2026122319080000143?did=NA",
+   "publishedAt": "2026-12-23T19:10:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "정부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "청와대",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": "부동산감독원 설립에 속도를 내겠다는 이 대통령의 의지를 드러내기 위한 것…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대통령",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김성완 청와대 대변인",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "풀이된다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-819c8bd10e",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "與김의겸, 대학생 집회에 \"조희대는 핑계…'與싫다' 정서가 계기\"",
+   "summary": "\"'희대 살려내라'가 구호가 돼야 하는데 曺존재는 시위에 없어\" 더불어민주당 김의겸 의원은 24일 조희대 대법원장 탄핵소추를 규탄한 대학생들의 집회에 대해 \"조희대는 핑계고 빌미\"라고 밝혔다. 국회 탄핵심판...",
+   "url": "https://www.yna.co.kr/view/AKR20261224061900001?input=1195m",
+   "publishedAt": "2026-12-24T10:48:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당 김의겸 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-4796b2443d",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "與김의겸, 대학생 탄핵 반대 집회에 \"조희대는 핑계…'민주당 싫다'는 ...",
+   "summary": "조희대 대법원장 탄핵소추단 소속 김의겸 더불어민주당 의원은 24일 최근 대학생들의 조 대법원장 탄핵 반대 집회와 관련 \"조희대는 핑계고 빌미\"라고 했다. 김 의원은 이날 유튜브 '김어준의 겸손은 힘들다 뉴스공장'에...",
+   "url": "https://www.newsis.com/view/NISX20261224_0003922624",
+   "publishedAt": "2026-12-24T10:25:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "한민수 최고위원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이언주 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5306f9cfd5",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "김의겸 \"대학생 탄핵 반대, 조희대는 핑계고 빌미…민주당 싫다는 것\"",
+   "summary": "국회 법제사법위원회 여당 간사인 김 의원은 이날 유튜브 '김어준의 겸손은 힘들다 뉴스공장'에 출연해 \"'희대를 살려내라'라는, 조희대라는 존재 자체는 아예 이번 시위에 없다\"며 이같이 밝혔다. 그는 \"(현 상황을) 옛날로...",
+   "url": "https://www.news1.kr/politics/assembly/6397727",
+   "publishedAt": "2026-12-24T11:06:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김의겸 더불어민주당 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "한민수 최고위원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "한민수 최고위원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-94872912ad",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "김의겸, 대학생 집회에 “민주당 싫은 정서 축적…조희대는 핑계고 빌미...",
+   "summary": "더불어민주당 김의겸 의원이 대학생들의 조희대 대법원장 탄핵 반대 집회를 두고 “조희대는 핑계고 빌미”라고 말했습니다. 김 의원은 오늘(24일) 유튜브 ‘김어준의 겸손은 힘들다 뉴스공장’에 출연해 “우리 당 모...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747414&ref=A",
+   "publishedAt": "2026-12-24T11:03:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-49c12212a5",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "sbs",
+   "outletName": "SBS",
+   "title": "김의겸, 대학생 집회에 \"조희대는 핑계…'민주당 싫다' 정서가 계기\"",
+   "summary": "이어 \"서양 속담에 '낙타의 등을 부러뜨린 건 마지막 지푸라기 하나'라는 게 있는데 탄핵이라는 게 지푸라기처럼 가볍거나 민주당이 부러진 건 아니다\"라며 \"하지만 정부·여당이 가랑비에 옷 젖듯이 국민 정서와 어긋나고...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908292&plink=ORI&cooper=NAVER",
+   "publishedAt": "2026-12-24T11:19:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김의겸 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-0c5eb3665b",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "김의겸, 대학생 집회에 \"민주당 싫은 정서 축적...조희대 핑계·빌미\"",
+   "summary": "더불어민주당 김의겸 의원은 조희대 대법원장 탄핵 반대 관련 대학생들 목소리에 대해, 조희대는 핑계고 빌미라며, 정부·여당에 대한 부정적 감정이 누적된 상황에서 대법원장 탄핵이 대학생들의 불만을 표출하는 계기로...",
+   "url": "https://www.ytn.co.kr/_ln/0101_202612241053546090",
+   "publishedAt": "2026-12-24T10:53:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당 김의겸 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-85977eb920",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계...",
+   "summary": "한민수, 탄핵 철회 주장에 “그 정도 결기 없으면 정치하겠나” 더불어민주당 김의겸 의원은 24일 대학생들의 조희대 대법원장 탄핵 반대 집회에 대해 “조희대는 핑계고 빌미”라고 했다. 그간 정부·여당에 대한 부정적...",
+   "url": "https://www.chosun.com/politics/assembly/2026/12/24/PYA7FT5QUJGMTNY62M4H6CMHTA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2026-12-24T09:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "윤동규 전남대 총학생회장",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2628ba9896",
+   "issueId": "auto-20261224-1201-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "김의겸 “대학생들, 조희대는 핑계고 빌미…민주당 싫은 감정 쌓였다”",
+   "summary": "전국 20여개 대학이 학생총회를 열어 조희대 대법원장에 대한 국회의 탄핵소추를 규탄하는 공식 입장을 의결한 가운데, 김의겸 더불어민주당 의원이 대학가에 불붙듯 번지는 ‘탄핵 반대’ 움직임에 대해 조 대법원장은...",
+   "url": "https://www.seoul.co.kr/news/politics/congress/2026/12/24/20261224500074?wlog_tag3=naver",
+   "publishedAt": "2026-12-24T10:46:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김의겸 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "불붙듯",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "분석",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "분석",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "평가",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-a2af90c6a9",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "헌재, '李대통령의 재제청 요구 무효' 국민의힘 권한쟁의 각하",
+   "summary": "국힘 청구인 인정 안 돼…\"권한쟁의 심판 당사자는 국회\" 이재명 대통령이 조희대 대법원장에게 대법관 후보... 헌재는 \"입법권의 침해를 다투는 권한쟁의 심판의 당사자는 원칙적으로 국회가 돼야 한다\"며 \"청구인 적격이...",
+   "url": "https://www.yna.co.kr/view/AKR20261223111800004?input=1195m",
+   "publishedAt": "2026-12-23T14:26:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "위헌적",
+     "sentenceId": "s14"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2d2b818576",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "與 서영교 \"헌재, 국힘 권한쟁의 만장일치 각하…조희대 고집으로 대법...",
+   "summary": "헌법재판소가 국민의힘 의원들이 이재명 대통령을 상대로 낸 권한쟁의심판 청구 사건을 각하하자 \"대법관... 서 의원은 이날 국회에서 열린 의원총회 후 취재진과 만나 \"국민의힘의 권한쟁의를 (헌재가) 전원일치로...",
+   "url": "https://www.newsis.com/view/NISX20261223_0003921470",
+   "publishedAt": "2026-12-23T15:24:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-435f796cba",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "'대법관 재제청' 국힘 권한쟁의 만장일치 각하…\"국회 권한 대신 못 다...",
+   "summary": "헌법재판소가 대통령이 대법관 후보자에 대한 임명동의안을 국회에 제출하지 않고 재제청을 요구한 데 대해 국민의힘 의원 109명이 낸 권한쟁의심판 청구를 만장일치로 각하했다. 개별 국회의원이 국회를 대신해 국회의...",
+   "url": "https://www.news1.kr/society/court-prosecution/6396633",
+   "publishedAt": "2026-12-23T14:37:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘 의원들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5d8e8d0200",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "헌재, 국민의힘 ‘대법관 재제청’ 권한쟁의 각하",
+   "summary": "이재명 대통령의 대법관 후보자 재제청 요구가 국회의 헌법상 권한을 침해했다며 국민의힘 의원들이 제기한... 이에 국민의힘 의원들은 청와대가 국회에 임명동의안을 보내기도 전에 반려한 게 국회에 대한 권한 침해라는...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746408&ref=A",
+   "publishedAt": "2026-12-23T14:31:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": "브라우저에서만 사용하실 수 있습니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘 의원들",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": "대통령이 대법관 후보를 재제청 요구해 의원들의 임명동의안 심의표결권을 침…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대통령 측",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "▷ 유튜브, 네이버, 다음에서도 KBS뉴스를 구독해주세요!",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-f55e1b21a8",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "sbs",
+   "outletName": "SBS",
+   "title": "헌재, '이 대통령의 재제청 요구 무효' 국민의힘 권한쟁의 각하",
+   "summary": "▲ 헌법재판소 이재명 대통령이 조희대 대법원장에게 대법관 후보 재제청을 요구한 행위를 무효로 해달라는 국민의힘 측 청구가 요건을 갖추지 못했다고 헌법재판소가 판단했습니다. 헌법재판소는 오늘(23일) 국민의힘...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906653&plink=ORI&cooper=NAVER",
+   "publishedAt": "2026-12-23T14:35:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "헌재",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "위헌적",
+     "sentenceId": "s13"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-726765dfa8",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "헌재, '대통령 재제청 요구 무효' 국민의힘 권한쟁의 각하",
+   "summary": "이재명 대통령의 대법관 후보자 재제청 요구가 국회의 임명동의권 등 헌법상 권한을 침해했다며 국민의힘 의원들이 낸 권한쟁의 심판이 각하됐습니다. 헌법재판소는 오늘(23일) 국민의힘 의원 109명이 이재명 대통령을...",
+   "url": "https://www.ytn.co.kr/_ln/0103_202612231500404599",
+   "publishedAt": "2026-12-23T15:00:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-75a806d1d5",
+   "issueId": "auto-20261224-1202-1",
+   "outletId": "ichannela",
+   "outletName": "채널A",
+   "title": "국민의힘 ‘이 대통령, 대법관 임명 방해’ 소송에…헌법재판소, 전원일...",
+   "summary": "청와대의 '대법관 후보자 재제청 요구'를 문제 삼아 국민의힘이 이재명 대통령을 상대로 낸 권한쟁의심판이 헌법재판소에서 각하됐습니다. 헌재는 23일 오후 장동혁 대표 등 국민의힘 의원 109명이 이 대통령을 상대로...",
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565881",
+   "publishedAt": "2026-12-23T14:20:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국민의힘",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-42fc40de41",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "헌재, '曺 탄핵심판' 양측에 상대 주장 반론제출 명령",
+   "summary": "증인으로 채택해선 안 된다는 입증계획서를 제출했다. 더불어 소추 사유 중 '대법관 제청권 장기 불행사 및 재제청 거부'와 관련해 대통령실과 대법원 법원행정처에 문서를 요청해달라는 문서송부촉탁신청을 했다.",
+   "url": "https://www.yna.co.kr/view/AKR20261223080500004?input=1195m",
+   "publishedAt": "2026-12-23T11:23:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "지난 10일 탄핵 심판이 개시된 후 헌재가 양측의 기본적인 입장을 확인한…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "명했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "송달했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "보냈다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "보인다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-042f4e674a",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "이종석, 국회 측 '대법관 증인 신청'에 \"어떤 나라에서…다른 의도 명백...",
+   "summary": "대법관 제청·재제청 관련 대통령실과 대법원 법원행정처에 문서송부촉탁을 신청한 것에 대해선 사실관계... '필요할 경우 대통령실 관계자 등에 대한 증인 신청 계획이 있는지'에는 \"생각해 보지 않았다\"며 말을 아꼈다....",
+   "url": "https://www.newsis.com/view/NISX20261223_0003920648",
+   "publishedAt": "2026-12-23T10:42:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이종석 전 헌법재판소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "탄핵소추에 대법원장의 직무 정지를 위한 정치적 목적이 담겨 있다는 취지다…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": "효력정지 가처분 신청 등도 따져볼 것으로 관측된다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e73c69aa0c",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "ichannela",
+   "outletName": "채널A",
+   "title": "이종석 “어느 나라서 대법관 5명을 증인으로…국회 측 다른 의도”",
+   "summary": "대통령실과 법원행정처에 문서송부촉탁을 신청한 데 대해서는 \"대통령과 대법원장 사이에 어떤 공문이 오갔는지 알지 못하고 있어 사실관계 확인이 필요하다고 판단했다\"고 부연했습니다. 다만 '필요할 경우 대통령실...",
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565837",
+   "publishedAt": "2026-12-23T10:57:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": "대리인단은 이번 탄핵소추가 헌법 수호가 아닌 대법원장 직무 정지 등 정치…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-bbfc00b05f",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "헌재, 조희대 탄핵심판 양측에 “28일까지 상대 주장·증거에 의견 내라...",
+   "summary": "조 대법원장 측은 다만 증인 신청은 하지 않았고, 탄핵소추 사유 중 ‘대법관 제청 지연·재제청 거부’ 부분과 관련해 대법원 법원행정처와 대통령실이 주고받은 공문을 헌재가 넘겨받도록 하는 문서 송부 촉탁을...",
+   "url": "https://www.chosun.com/national/court_law/2026/12/23/SZRKVU3FGBFAFPWUGYK2ROUSBE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2026-12-23T11:23:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-3739cf03f4",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "donga",
+   "outletName": "동아일보",
+   "title": "국회측, 대법관 증인 신청… 曺측 “헌법-법률 정면 위반”",
+   "summary": "다만 대법관 재제청 사유와 관련한 공문 등을 대통령실과 법원행정처에서 받아 달라고 헌재에 문서 송부 촉탁을 신청했다. 향후 국회 측 입증 계획과 심리 상황에 따라 증거 등을 추가로 신청할 수 있다는 방침이다....",
+   "url": "https://www.donga.com/news/Society/article/all/20261223/135251243/2",
+   "publishedAt": "2026-12-23T04:36:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 탄핵소추 대리인단",
+     "sourceDetail": "국회",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 대리인단",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 측",
+     "sourceDetail": "국회",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회",
+     "sourceDetail": "국회",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대법원",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 측",
+     "sourceDetail": "국회",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 측",
+     "sourceDetail": "국회",
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": "이 대통령 사건이 정식 배당되기 전 기록 관리 등을 맡았던 대법관이 포함…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 대리인",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "주장했다",
+     "sentenceId": "s9"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-4a90d5730e",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "hani",
+   "outletName": "한겨레",
+   "title": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장",
+   "summary": "한편 이 전 소장은 대법관 제청·재제청 경위와 관련해 대통령실과 대법원에 문서송부촉탁을 신청한 데 대해서는 “대통령과 대법원장 사이에 어떤 공문이 오갔고 어떤 논의가 있었는지 알지 못한다”며 “제청을 늦게 한...",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1293284.html",
+   "publishedAt": "2026-12-23T10:32:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조희대 대법원장 탄핵심판 대리인단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조희대 대법원장 탄핵심판 대리인단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이종석 전 헌법재판소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조희대 대법원장 탄핵심판 대리인단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "그",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": "반면 국회 쪽은 대법관과 재판연구관 다수에 대한 증인 채택이 필요하다는…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "침해하는",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "의문을 제기했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "부각되는",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "침해",
+     "sentenceId": "s13"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-c829a465f3",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "hankookilbo",
+   "outletName": "한국일보",
+   "title": "국회 \"대법관 6명 증인 신청\" vs 曺 \"재판 독립 침해\"… 탄핵심판 증인 ...",
+   "summary": "다만 대법관 재제청 거부 사유와 관련해선 재제청 서류 원본을 확인할 필요가 있다고 보고 대통령실과 법원행정처에 대한 문서송부촉탁을 신청했다. 조 대법원장 측은 전날 제출한 답변서에 중국 당나라 태종의 일화까지...",
+   "url": "https://www.hankookilbo.com/news/article/A2026122220530003047?did=NA",
+   "publishedAt": "2026-12-23T04:31:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조희대 대법원장 측",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "- 헌법재판소는 28일 재판관회의에서 서면을 검토한 뒤 29일 변론준비기…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "헌재는 28일 재판관회의에서 제출 서면을 검토한 뒤 29일 변론준비기일을…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": "직위나 담당 업무만 명시해 놓은 인원도 있어 전체 증인 신청 규모는 더…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대리인단",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서영교 더불어민주당 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s23",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서영교 더불어민주당 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s24",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "소추위원단",
+     "sourceDetail": "국회",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "방침입니다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "반대했습니다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "전망입니다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "파악됐다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "맞서고 있다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "예상된다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "보인다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s14"
+    },
+    {
+     "term": "비판한",
+     "sentenceId": "s18"
+    },
+    {
+     "term": "소개했다",
+     "sentenceId": "s19"
+    },
+    {
+     "term": "꼬집었다",
+     "sentenceId": "s21"
+    },
+    {
+     "term": "날을 세웠다",
+     "sentenceId": "s22"
+    },
+    {
+     "term": "선을 그었다",
+     "sentenceId": "s23"
+    },
+    {
+     "term": "대응했다",
+     "sentenceId": "s24"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-3b4d3edbb1",
+   "issueId": "auto-20261224-1203-1",
+   "outletId": "mt",
+   "outletName": "머니투데이",
+   "title": "조희대 측 \"최고 법관 5명 공개심문, 소추권 남용 명백\"",
+   "summary": "조 대법원장 측은 전날 탄핵소추 사유 중 대법관 재제청과 관련해 대통령실 및 대법원 법원행정처에... 필요하다\"며 \"대통령실과 대법원 간 공문 유무 등을 확인하고자 신청했다\"고 설명했다. 재판관 기피 신청을 할 것인지...",
+   "url": "https://www.mt.co.kr/society/2026/12/24/2026122310064568883",
+   "publishedAt": "2026-12-23T10:46:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이종석 전 헌법재판소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이종석",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 소장",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이은애 전 재판관",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "김형두 헌법재판관",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "김상환 헌재소장",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-d9c771bf9a",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "부산가정법원 판사들 \"대법원장 탄핵소추 깊은 우려·유감\"",
+   "summary": "조희대 대법원장 탄핵소추와 직무 정지에 대한 전국 각급 법원의 우려 표명이 잇따르는 가운데 부산가정법원 판사들도 공동 입장을 내놨다. 부산가정법원은 23일 오후 하반기 정기 전체 판사회의를 열고 대법원장...",
+   "url": "https://www.yna.co.kr/view/AKR20261223168600051?input=1195m",
+   "publishedAt": "2026-12-23T18:39:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-20f8922811",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "부산 서부지원·가정법원 판사들 \"대법원장 탄핵소추 유감\"(종합)",
+   "summary": "23일 부산지법 서부지원과 부산가정법원 판사들이 대법원장 탄핵소추에 대한 유감을 표하는 입장문을 잇달아 발표했다. 이날 부산지법 서부지원은 지난 21일 대상 법관 22명 중 15명이 참석한 가운데 개최한...",
+   "url": "https://www.newsis.com/view/NISX20261223_0003921923",
+   "publishedAt": "2026-12-23T18:36:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산지법 서부지원 소속 판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "우리 법관들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원 판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5f98d73ce3",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "부산가정법원, '조희대 탄핵' 유감 표명…\"재판 독립 지킬 것\"(종합)",
+   "summary": "조희대 대법원장에 대한 탄핵소추안이 국회를 통과한 이후 부산회생법원에 이어 부산지법 서부지원과 부산가정법원 법관들도 잇따라 탄핵에 대한 우려와 유감을 표명했다. 부산가정법원은 23일 오후 4시 40분 하반기 정기...",
+   "url": "https://www.news1.kr/local/busan-gyeongnam/6397129",
+   "publishedAt": "2026-12-23T18:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원 법관들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원 법관들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서부지원 법관들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서부지원 법관들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "잇따라",
+     "sentenceId": "s1"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-9922041057",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "부산가정법원·서부지원 판사들 “대법원장 탄핵소추 유감”",
+   "summary": "3줄 요약 ㆍ부산가정법원 판사 9명 만장일치 의결 ㆍ부산회생법원 서부지원 이어 세 번째 입장 표명 ㆍ재판 결과 이유 탄핵소추는 재판 독립 침해 부산가정법원 판사들이 전체 판사 회의를 열고 “헌정 사상 초유의...",
+   "url": "https://www.chosun.com/national/regional/2026/12/23/4KJKSQNDVBG5JLCXSUQEHD2XXU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2026-12-23T20:47:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "보건복지부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": "상급종합병원으로 지정되면 암·희귀 질환 등으로 고난도 치료가 필요한 중증…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "탈락했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "인정받는 셈이다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-c22f4c5e61",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "khan",
+   "outletName": "경향신문",
+   "title": "부산가정법원 판사들 “대법원장 탄핵소추·직무정지에 깊은 우려와 유...",
+   "summary": "부산가정법원 판사들이 조희대 대법원장 탄핵소추와 관련해 23일 “깊은 우려와 유감을 표명한다”는 입장을 밝혔다. 부산가정법원은 이날 오후 열린 하반기 정기 전체판사회의에서 이같은 내용의 공동 입장문을...",
+   "url": "https://www.khan.co.kr/article/202612231904001",
+   "publishedAt": "2026-12-23T19:04:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원 판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-486a37a10c",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "부산회생법원 이어 서부지원·가정법원도 “대법원장 탄핵소추에 깊은...",
+   "summary": "부산=이승륜 기자 조희대 대법원장에 대한 국회의 탄핵소추와 관련해 그동안 별다른 입장을 내놓지 않았던 부산 지역 법원 판사들의 의견 표명이 잇따르고 있다. 지난 21일 부산회생법원을 시작으로 부산지법 서부지원과...",
+   "url": "https://www.munhwa.com/article/11640941?ref=naver",
+   "publishedAt": "2026-12-24T05:16:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "재판 과정이나 결과를 이유로 법관을 탄핵하는 일이 반복되면 판사들의 독립…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원 판사들",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "서부지원 판사들",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": "이번 탄핵소추가 법관의 위법 행위에 대한 정당한 책임 추궁인지, 재판 독…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s23",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s24",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s25",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "위축되고",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "위협받을",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "수",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "있다는",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "취지다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "위협하는",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "정치적",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "개입인지가",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "쟁점이다",
+     "sentenceId": "s17"
+    },
+    {
+     "term": "주장하고",
+     "sentenceId": "s24"
+    },
+    {
+     "term": "있다",
+     "sentenceId": "s24"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-7f96dd3e46",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "대법원장 탄핵소추에 법관들 잇단 우려…부산가정법원도 ‘유감’ 표명",
+   "summary": "조희대 대법원장 탄핵소추와 직무 정지에 대한 일선 법관들의 우려 표명이 잇따르고 있다. 부산가정법원 판사들도 만장일치로 사법부 독립이 위협받는 상황에 대해 우려와 유감을 표명했다. 법원 로고.(사진=뉴시스)...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=05349686645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2026-12-23T19:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": "[이데일리 김세연 기자] 조희대 대법원장 탄핵소추와 직무 정지에 대한 일…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "부산가정법원 판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "우려 표명이 잇따르고 있다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "표명했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2844ba1504",
+   "issueId": "auto-20261224-1204-1",
+   "outletId": "biz",
+   "outletName": "조선비즈",
+   "title": "법관들 ‘대법원장 탄핵소추’ 잇단 우려… 부산가정법원도 “깊은 유감...",
+   "summary": "부산가정법원 판사들이 조희대 대법원장 탄핵소추와 직무 정지에 유감의 뜻을 공식화했다. 부산회생법원과 부산지법 서부지원에 이어 부산 지역 법원 중 세 번째로, 대법원장 탄핵소추에 대한 일선 법관들의 우려가...",
+   "url": "https://biz.chosun.com/topics/law_firm/2026/12/23/FSMMSZ4NNVBGBDDI53TRM6DKTI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "publishedAt": "2026-12-23T21:21:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "판사들",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
    "analyzedBy": "gemini-3.5-flash-lite"
   }
  ]
