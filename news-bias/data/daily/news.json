@@ -2,7 +2,7 @@
   "meta": {
     "note": "매일 자동 수집·AI 분석 결과(origin=auto)와 사람이 확인한 이슈(origin=curated). 기사 문장의 저작권은 각 언론사에 있어 사실·인용 문장은 싣지 않고 원문 링크를 표시합니다.",
     "version": "0.1",
-    "generatedAt": "2026-12-25"
+    "generatedAt": "2026-12-26"
   },
   "sourceTypes": [
     {
@@ -233,6 +233,148 @@
     }
   ],
   "issues": [
+    {
+      "id": "auto-20261226-1141-1",
+      "title": "이 대통령, '모두아이' 및 AI 주권 강조",
+      "summary": "이재명 대통령은 26일 외국 인공지능(AI) 의존을 경계하고 정부의 대국민 AI 서비스 '모두의 AI'(모두아이) 사용과 AI 역량 강화를 독려했다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-82cdd27dd3",
+        "a-24ade45250",
+        "a-09db1e91a2",
+        "a-b4c8beb898",
+        "a-599e659f1f",
+        "a-07db66e7d3",
+        "a-bfd6b965f6",
+        "a-32dee7c0c1"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 50,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.748,
+        "blindspot": "mainOpp",
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-1144-1",
+      "title": "이 대통령, 일몰법 필리버스터 철회 요청",
+      "summary": "이재명 대통령은 국민의힘을 향해 청년고용촉진법 등 일몰법안 연장을 위한 무제한 토론(필리버스터)을 철회해달라고 요청했다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-46b6c8bcb7",
+        "a-35366c9b15",
+        "a-8ba36e7930",
+        "a-6c6c65c811",
+        "a-70f6a83be6"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 16,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.607,
+        "blindspot": "mainOpp",
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-1146-2",
+      "title": "국민의힘, 조희대 대법원장 탄핵 반대 장외 여론전",
+      "summary": "국민의힘은 성탄절 연휴를 맞아 조희대 대법원장 탄핵소추 규탄 도보 행진과 시민문화제를 개최했다. 장동혁 대표는 사흘째 도보 투쟁을 이어갔고, 당은 헌법재판소 인근에서 문화제를 열었다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-5c16409064",
+        "a-5e15e4d4a4",
+        "a-db4c724580",
+        "a-69fc5bb805",
+        "a-cec2ed25ee"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 5,
+          "independent": 0
+        },
+        "slopeMean": -0.5,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": "국민의힘"
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-1147-1",
+      "title": "육군, 내년 군부대 경비 민간 위탁 시범사업 추진",
+      "summary": "육군은 병역자원 감소에 대비해 내년부터 군 교육기관 2곳에서 위병소 등 주둔지 경비 업무를 민간에 위탁하는 시범사업을 실시한다고 밝혔다. 향후 시범사업 결과를 바탕으로 2032년까지 적용 부대를 확대할 계획이다.",
+      "category": "사회",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-d82b9ac852",
+        "a-be4f9e2386",
+        "a-37fdeb369d",
+        "a-6d2d346259"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 10,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.525,
+        "blindspot": "mainOpp",
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
     {
       "id": "auto-20261225-1152-1",
       "title": "국회 탄핵소추단, 헌재에 집중심리 요청",
@@ -500,6 +642,79 @@
         "camps": {
           "ruling": 0,
           "third": 52,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": null,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-1144-2",
+      "title": "조작기소 특검 파견 인력 확보 난항",
+      "summary": "이임성 특별검사팀이 윤석열 정부 당시 검찰의 조작 수사·기소 의혹 수사를 위해 파견 인력을 모집했으나 지원자 부족과 강제 차출 잡음이 발생했다.",
+      "category": "사회",
+      "date": "2026-12-25",
+      "articleIds": [
+        "a-5495017db3",
+        "a-454059a03c",
+        "a-ee65c9d09a",
+        "a-48ffb80050",
+        "a-c758980302",
+        "a-5150258f20",
+        "a-c81624d8b5"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 9,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.467,
+        "blindspot": "mainOpp",
+        "institution": 39,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-1146-1",
+      "title": "황현필 강사, 대법원장 탄핵 반대 대학생 비판",
+      "summary": "한국사 강사 겸 유튜버 황현필 씨가 유튜브 영상을 통해 대법원장 탄핵 소추에 반대하는 대학생들의 집회 방향이 잘못되었다고 비판하며 더불어민주당 당원직 사퇴 의사를 밝혔다.",
+      "category": "정치",
+      "date": "2026-12-25",
+      "articleIds": [
+        "a-0a67f1ce2a",
+        "a-c44a710ec0",
+        "a-a671ac9c86",
+        "a-c6eb9d6574",
+        "a-c6cbf4e419",
+        "a-f2538be1b4"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
           "mainOpp": 0,
           "independent": 0
         },
@@ -229917,6 +230132,6249 @@
         "slope": null,
         "slopeSmoothed": null,
         "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-09db1e91a2",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "newsis",
+      "title": "이 대통령 \"AI는 목숨줄, 타국 민간업체에 의존할 수 없어\"…연일 '모두...",
+      "summary": "이 대통령은 전날에도 엑스에 \"생각도 판단도 학습도 생산도 안보 국방도 모든 것을 해외 무료 AI에 의존하다가 어느 날 갑자기…\"라고 적으며 정부의 대국민 AI 서비스인 모두아이의 개발 필요성을 강조했다. 이 대통령은...",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924248",
+      "publishedAt": "2026-12-26T10:09:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 7,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-82cdd27dd3",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "news1",
+      "title": "李대통령 \"소버린 AI는 반드시 필요한 목숨줄\"…'모두아이' 연일 장려",
+      "summary": "이재명 대통령은 26일에도 정부의 대국민 인공지능(AI) 서비스 '모두의 AI'(모두아이) 필요성과 사용 독려에 나섰다. 이 대통령은 이날 엑스(X·옛 트위터)에 '미국 입장에서 본 모두아이입니다. 우리 시각에서 잠시만...",
+      "url": "https://www.news1.kr/politics/president/6398956",
+      "publishedAt": "2026-12-26T09:51:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "독려에 나섰다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "제안했다",
+          "sentenceId": "s7"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-32dee7c0c1",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "joongang",
+      "title": "이 대통령 “AI는 목숨줄, 타국 민간업체에 의존할 수 없어”",
+      "summary": "정부의 대국민 AI 서비스인 ‘모두의 AI’(모두아이)의 필요성을 연일 강조하고 나선 것이다. 이 대통령은 이날 오전 엑스(X·옛 트위터)에 모두아이의 의미를 조명한 미국 여론과 외신 보도를 소개하는 기사를 공유하며...",
+      "url": "https://www.joongang.co.kr/article/25490958",
+      "publishedAt": "2026-12-26T11:11:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "정부의 대국민 AI 서비스인 ‘모두의 AI’(모두아이)의 필요성을 연일…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강조하고 나선 것이다",
+          "sentenceId": "s2"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 6,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.75,
+        "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-07db66e7d3",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "segye",
+      "title": "李대통령 “잘 키운 모두아이, 열 끌로드 안 부럽다”…연일 ‘모두의 ...",
+      "summary": "“AI는 국가안보 자산…독자성과 자율성 확보해야” 이재명 대통령이 해외 인공지능(AI) 서비스에 대한 의존도 심화에 우려를 나타내며 정부의 대국민 AI 서비스 ‘모두의 AI’(약칭 모두아이) 이용을 독려했다. 이재명...",
+      "url": "https://www.segye.com/newsView/20261226502113?OutUrl=naver",
+      "publishedAt": "2026-12-26T10:27:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": "이는 해외 AI 서비스에 대한 의존도가 높아질 경우 서비스 정책이나 이용…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "독려했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "공유하고",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "적었다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "덧붙였다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "풀이된다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s7"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 5,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.714,
+        "slopeBasis": 5,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-bfd6b965f6",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "kmib",
+      "title": "이 대통령 “AI학습비 지급 구상” 연일 ‘모두의 AI’ 독려",
+      "summary": "이 대통령은 연일 정부의 대국민 인공지능(AI) 서비스 ‘모두의 AI’(모두아이)의 중요성을 강조하며 사용... 적으며 정부의 대국민 AI 서비스인 모두아이의 개발 필요성을 강조했다. 이 대통령은 “잘 키운 모두아이, 열...",
+      "url": "https://www.kmib.co.kr/article/20261226500030",
+      "publishedAt": "2026-12-26T10:40:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": "끌로드는 미국 앤트로픽의 AI 모델인 ‘클로드’를 지칭한 것으로 보인다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 10,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.833,
+        "slopeBasis": 10,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-599e659f1f",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "mk",
+      "title": "李대통령 “모두아이, 없으면 생존 불가능”",
+      "summary": "앞서 이 대통령은 지난 25일 엑스에서도 “생각도 판단도 학습도 생산도 안보 국방도 모든 것을 해외 무료 AI에 의존하다가 어느날 갑자기…”라며 정부의 대국민 AI 서비스 ‘모두의 AI’(약칭 모두아이) 사용을...",
+      "url": "https://www.mk.co.kr/article/12243134",
+      "publishedAt": "2026-12-26T10:25:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "아나톨리 모트킨 회장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 7,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-24ade45250",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "edaily",
+      "title": "‘모두의 AI’ 설득 나선 李 “목숨줄 외국 AI에 의존할 수 없어”",
+      "summary": "이재명 대통령이 정부 주도의 대국민 무료 인공지능(AI) 서비스 ‘모두의 AI’를 둘러싼 성능 논란이... AI 주권 확보라는 정책적 당위성과 별개로 정부 주도의 무료 AI 보급이 이를 실현할 효과적인 수단인지는 검증이...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01233286645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "publishedAt": "2026-12-26T10:03:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "미국과 중국이 주도하는 글로벌 AI 패권 경쟁 속에서 당장의 성능 격차를…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "다만 독자적인 AI 기술을 확보하는 것과 국민이 일상적으로 사용할 만한…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": "AI 주권 확보라는 정책적 당위성과 별개로 정부 주도의 무료 AI 보급이…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": "‘끌로’는 미국 앤스로픽의 AI 모델인 클로드를 빗댄 표현으로 보인다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": "이 대통령이 이틀 연속 해외 AI에 대한 과도한 의존의 위험성을 부각한…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": "국산 AI의 성능을 해외 AI와 비교하는 목소리가 커지자 단순한 서비스…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": "미국과 중국의 최첨단 AI 모델에 비해 성능이 뒤처지는데도 자국 모델을…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "모트킨 회장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": "미국의 동맹국조차 핵심 AI 기술에 대한 접근을 보장받기 어렵다는 위험이…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "모트킨 회장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s21",
+          "text": "한국처럼 독자 AI를 육성할 자본과 기술력을 갖추지 못한 개발도상국들은…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s22",
+          "text": "이 경우 중국은 단순한 시장 점유율 확대를 넘어 글로벌 기술 표준과 정보…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s23",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "모트킨 회장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s24",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "모트킨 회장",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s25",
+          "text": "모두의 AI가 갖는 전략적 의미에도 불구하고 정작 국내에서는 서비스 경쟁…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s26",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s27",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s28",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s29",
+          "text": "출시 직후 호기심에 따른 일시적인 이용자 유입이 있었던 데다 카카오톡과…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s30",
+          "text": "다만 출시 초기의 관심을 지속적인 이용으로 연결하는 것이 과제로 떠올랐다…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s31",
+          "text": "정부가 지난 8월 말 사업자를 선정한 뒤 4개월도 채 지나지 않아 전 국…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s32",
+          "text": "서비스 고도화와 품질 검증에 필요한 시간이 충분하지 않았다는 것이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s33",
+          "text": "사업의 지속 가능성도 관건이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s34",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s35",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s36",
+          "text": "국민에게는 무료지만 이용자가 질문할 때마다 연산 비용이 발생하는 만큼 중…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s37",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "국회예산정책처",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s38",
+          "text": "정부 지원을 받는 사업자와 다른 민간 AI 사업자 간 형평성 논란도 있다…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s39",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s40",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "정부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s41",
+          "text": "국산 AI 모델이 대규모 이용자와 접점을 확보하면서 실제 이용 경험을 토…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s42",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강조했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s19"
+        },
+        {
+          "term": "진단했다",
+          "sentenceId": "s24"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s37"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 5,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.714,
+        "slopeBasis": 5,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-b4c8beb898",
+      "issueId": "auto-20261226-1141-1",
+      "outletId": "biz",
+      "title": "李대통령 “외국 AI에 목숨줄 의존 못 해”… 연일 ‘모두아이’ 사용 ...",
+      "summary": "이재명 대통령이 이틀 연속 정부의 대국민 인공지능(AI) 서비스 ‘모두의 AI(모두아이)’ 이용을 독려하며 “우리의 목숨줄을 타국의 민간업체에 완전히 의존할 수는 없다”고 했다. 이 대통령은 26일 엑스(X·옛 트위터)...",
+      "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/26/DPWA7AKLA5D2JHDJREGHVJIPQA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "publishedAt": "2026-12-26T10:23:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "지적했다",
+          "sentenceId": "s3"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-24ade45250"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 6,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.75,
+        "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6c6c65c811",
+      "issueId": "auto-20261226-1144-1",
+      "outletId": "yna",
+      "title": "李대통령, 국힘에 \"청년고용법 등 일몰법 필버 철회 간절히 요청\"",
+      "summary": "것을 국민의힘에 요청했다. 이 대통령은 이날 엑스(X·옛 트위터)에 국민의힘의 전면 필리버스터 추진으로 일몰법안의 연장이 지연되고 있다는 여당 의원의 비판을 담은 기사를 공유하면서 이같이 밝혔다. 이 대통령은...",
+      "url": "https://www.yna.co.kr/view/AKR20261226028400001?input=1195m",
+      "publishedAt": "2026-12-26T11:35:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-35366c9b15",
+      "issueId": "auto-20261226-1144-1",
+      "outletId": "newsis",
+      "title": "이 대통령, 국민의힘에 \"청년고용촉진법 등 일몰법안 필버 철회해달라\"",
+      "summary": "더불어민주당은 일몰법안 9건의 일괄 처리를 추진했지만, 국민의힘이 당초 기촉법에만 적용하려던 필리버스터(무제한 토론)를 나머지 8건 전체로 확대하기로 선회하면서 의사일정 협상이 결렬됐다 민주당은 29일 국회...",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924300",
+      "publishedAt": "2026-12-26T11:26:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판하는",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-70f6a83be6",
+      "issueId": "auto-20261226-1144-1",
+      "outletId": "joins",
+      "title": "이 대통령, 국힘 향해 \"청년고용촉진법 연장 반대, 귀 당에도 도움이 안...",
+      "summary": "이 대통령은 국민의힘이 청년을 대변한다면서 청년고용촉진법에 대해 필리버스터를 하는 것은 이중적이라는 더불어민주당 김현정 의원의 발언이 담긴 기사도 함께 공유했습니다.",
+      "url": "https://news.jtbc.co.kr/article/NB12334903?influxDiv=NAVER",
+      "publishedAt": "2026-12-26T11:37:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "여야가 정치적으로 대립하더라도 청년고용촉진법 등 필요한 법안은 처리해야…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-8ba36e7930",
+      "issueId": "auto-20261226-1144-1",
+      "outletId": "mt",
+      "title": "李대통령 \"국민의힘 당 지도부에 요청…청년고용법 필버 철회해 달라\"",
+      "summary": "이재명 대통령이 국민의힘을 향해 \"청년고용촉진법 등 늦어지면 실효되는 일몰법안 연장안에 대해서는 필버(필리버스터)를 철회해 주시기를 간절히 요청드린다\"고 밝혔다. 이 대통령은 26일 X(엑스)에 \"국민의힘 당...",
+      "url": "https://www.mt.co.kr/politics/2026/12/26/2026122611270776121",
+      "publishedAt": "2026-12-26T11:28:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": "국민의힘의 필리버스터가 예정대로 진행된다면 연내 일몰법안 일괄 처리가 어…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "우려가 제기됐다",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-46b6c8bcb7",
+      "issueId": "auto-20261226-1144-1",
+      "outletId": "fnnews",
+      "title": "李대통령, 국힘에 \"청년고용촉진법 등 일몰법안 필버 철회 간절 요청\"",
+      "summary": "이재명 대통령은 26일 국민의힘 지도부를 향해 \"청년고용촉진법 등 늦어지면 실효되는 일몰법안 연장안에... 앞서 국민의힘은 조희대 대법원장 탄핵소추안 처리에 반발해 지난 22일 기업구조조정촉진법 개정안에 대한...",
+      "url": "https://www.fnnews.com/news/202612261103076754",
+      "publishedAt": "2026-12-26T11:11:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "지적했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "반발해",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-454059a03c",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "yna",
+      "title": "조작기소특검 '구인난' 현실화…지원자 부족·강제차출 잡음",
+      "summary": "공소청, 파견검사 모집했으나 지원자 없는 걸로 알려져 경찰·중수청서 볼멘소리…이임성 \"파견현원 확인 어려워\" 회피 윤석열 정부 검찰 등의 조작 수사·기소 의혹을 수사하는 이임성 특별검사팀의 구인난이 현실화하고...",
+      "url": "https://www.yna.co.kr/view/AKR20261225053700004?input=1195m",
+      "publishedAt": "2026-12-26T05:55:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "특검팀",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "법무부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": "파견을 기피하는 요인으로는 수사 대상이 정치적으로 민감한 사안일 뿐 아니…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 고위 검사",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 검사",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s13",
+          "text": "일부 기관에서는 지원자 부족으로 파견자를 강제 차출하는 움직임도 감지된다…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "한 경찰",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 수사관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "중수청",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "공수처 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s21",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s22",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이임성 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s23",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "특검팀",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s24",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s25",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s26",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5495017db3"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 8
+      }
+    },
+    {
+      "id": "a-5495017db3",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "joongang",
+      "title": "[단독] 선관위 특검 1명, 조작기소엔 18명…중수청 편파 파견 논란",
+      "summary": "중대범죄수사청이 이재명 대통령에 대한 검찰 수사 과정의 조작·위법 여부를 들여다보는 조작기소 특검(특별검사 이임성)에 수사관 18명을 파견하기로 했다. 24일 법조계에 따르면 중수청은 최근 조작기소 특검에...",
+      "url": "https://www.joongang.co.kr/article/25490774",
+      "publishedAt": "2026-12-25T09:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": "이번 특검 파견 방식을 두고 중수청 내부에서는 불만이 들끓고 있다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": "파견자 공모를 진행했지만, 파견 당사자 본인의 의사와 관계없이 사실상 강…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "중수청 수사관",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s14",
+          "text": "중수청의 파견 인력 선발 과정이 이전과 딴판이라는 지적도 나온다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "일각",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": "중수청이 본격 수사에 착수하면서 수사 인력이 오히려 더 부족해졌을 것이라…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "부장 검사 출신 변호사",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "불만이 들끓고 있다",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "지적이 나온다",
+          "sentenceId": "s12"
+        },
+        {
+          "term": "지적도 나온다",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "관측도 나온다",
+          "sentenceId": "s19"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302",
+            "a-5150258f20",
+            "a-c81624d8b5",
+            "a-48ffb80050"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 1
+      }
+    },
+    {
+      "id": "a-c758980302",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "munhwa",
+      "title": "“지원자가 없다” … ‘강제 차출’ 잡음까지 나오는 조작기소특검 구...",
+      "summary": "공소청, 파견검사 모집했으나 지원자 없는 걸로 알려져 경찰·중수청은 강제 차출 불만…이임성 “파견현원 확인 어려워” 회피 윤석열 정부 검찰 등의 조작 수사·기소 의혹을 수사하는 이임성 특별검사팀의 ‘구인난’...",
+      "url": "https://www.munhwa.com/article/11641320?ref=naver",
+      "publishedAt": "2026-12-26T08:52:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "윤석열 정부 검찰 등의 조작 수사·기소 의혹을 수사하는 이임성 특별검사팀…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "특검팀",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "법무부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "고위 검사",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "한 경찰",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "지방 중수청 수사관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "중수청",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "공수처 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이임성 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s21",
+          "text": "앞서 3대 특검(내란·김건희·순직해병)이 현판식 당시 수사팀 구성을 소개…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s22",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "우려",
+          "sentenceId": "s1"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5495017db3"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 5
+      }
+    },
+    {
+      "id": "a-ee65c9d09a",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "mk",
+      "title": "‘구인난’ 현실된 조작기소특검…지원자 부족에 강제차출 잡음까지",
+      "summary": "윤석열 정부 검찰 등의 조작 수사·기소 의혹을 수사하는 이임성 특별검사팀의 구인난이 현실화하고 있다. 준비기간 당시 인력 확보에 어려움이 있다는 보도에 “사실이 아니다”라고 일축했지만, 파견 요청을 받은 기관...",
+      "url": "https://www.mk.co.kr/article/12243090",
+      "publishedAt": "2026-12-26T06:38:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "특검팀",
+          "sourceDetail": "특검팀",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": "파견 기피 요인으로는 수사 대상의 정치적 민감성과 함께 검사들이 동료 검…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 지방공소청 소속 검사",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이 특검",
+          "sourceDetail": "법원",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 경찰",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 지방 중수청 소속 수사관",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "중수청",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "공수처 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s21",
+          "text": "이같은 분위기는 파견 현원 공개를 꺼리는 특검팀의 태도에서도 드러난다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s22",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이 특검",
+          "sourceDetail": "법원",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s23",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s24",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "특검팀",
+          "sourceDetail": "특검팀",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s25",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s26",
+          "text": "앞서 3대 특검(내란·김건희·순직해병)이 준비기간에 인적 구성을 대부분…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s27",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "현실화하고 있다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "일축했지만",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "잡음이 이어지고 있다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "기피 요인으로는",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "꼽힌다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "말했다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "불만을 나타냈다",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "말했다",
+          "sentenceId": "s16"
+        },
+        {
+          "term": "입장이다",
+          "sentenceId": "s17"
+        },
+        {
+          "term": "설명했다",
+          "sentenceId": "s19"
+        },
+        {
+          "term": "드러난다",
+          "sentenceId": "s21"
+        },
+        {
+          "term": "피했다",
+          "sentenceId": "s22"
+        },
+        {
+          "term": "입장이다",
+          "sentenceId": "s24"
+        },
+        {
+          "term": "대조된다",
+          "sentenceId": "s26"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302",
+            "a-5150258f20",
+            "a-c81624d8b5",
+            "a-48ffb80050"
+          ]
+        },
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5495017db3"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 8
+      }
+    },
+    {
+      "id": "a-5150258f20",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "pennmike",
+      "title": "검사는 외면, 경찰은 차출 불만... 조작기소 특검 '구인난' 현실화",
+      "summary": "윤석열 정부 시절 검찰 등의 조작 수사·기소 의혹을 규명할 이임성 특별검사팀이 출범 직후부터 사람 구하기에 애를 먹고 있다. 준비기간 중 불거진 인력난 보도를 특검팀은 부인했지만, 파견 대상 기관에서는 지원자가...",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=135345",
+      "publishedAt": "2026-12-26T10:36:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "파견 대상 기관 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": "가장 큰 난관은 검사 확보다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "법무부 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": "기피 배경에는 정치적으로 민감한 사건이라는 점과 함께, 전·현직 검사 등…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "고위 검사",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s11",
+          "text": "수사의 결론이 이미 정해져 있다는 취지의 비판적 반응도 지방공소청 검사…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s13",
+          "text": "검찰 밖 사정도 녹록지 않다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "경찰관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": "지원자가 없어 지방청과 부서별로 인원을 할당했다는 후문이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "중수청 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "공수처 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s21",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s22",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s23",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s24",
+          "text": "내란·김건희·순직해병 등 3대 특검이 준비기간에 인선을 대부분 마치고 현…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s25",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "특검팀 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "애를 먹고 있다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "가장 큰 난관은",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "풀이된다",
+          "sentenceId": "s9"
+        },
+        {
+          "term": "비판적 반응도",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "녹록지 않다",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "걱정하는",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "불만을 터뜨렸다",
+          "sentenceId": "s15"
+        },
+        {
+          "term": "후문이다",
+          "sentenceId": "s17"
+        },
+        {
+          "term": "말을 아끼고 있다",
+          "sentenceId": "s22"
+        },
+        {
+          "term": "대조적이다",
+          "sentenceId": "s24"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5495017db3"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.333,
+        "slopeBasis": 1,
+        "excludedFromSlope": 0,
+        "institution": 5
+      }
+    },
+    {
+      "id": "a-c81624d8b5",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "dt",
+      "title": "[속보] “답 정해진 수사, 누가 지원하겠나”…조작기소특검 ‘구인난’...",
+      "summary": "윤석열 정부 검찰 등의 조작 수사·기소 의혹을 수사하는 이임성 특별검사팀이 출범했지만, 지원자가 거의 없어 예상됐던 구인난이 현실화하고 있다. 특검팀은 준비기간 당시 ‘인력 확보에 어려움이 있다’는 일부...",
+      "url": "https://www.dt.co.kr/article/12102418?ref=naver",
+      "publishedAt": "2026-12-26T10:41:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "특검팀",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "법무부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": "파견을 기피하는 데에는 이유가 있다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": "정치적으로 민감한 사안인 데다, 검사의 경우 ‘집안식구’에게 칼날을 겨눠…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "지방공소청의 한 검사",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이임성 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 경찰",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "지방 중수청의 한 수사관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "중수청",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "공수처 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s21",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이임성 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "구인난이 현실화하고 있다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "기피하는",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "짐작된다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "강제 차출하려는",
+          "sentenceId": "s12"
+        },
+        {
+          "term": "불안감을 호소하는",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "불만을 표출했다",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "강제 차출했다",
+          "sentenceId": "s15"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5495017db3"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 7
+      }
+    },
+    {
+      "id": "a-48ffb80050",
+      "issueId": "auto-20261226-1144-2",
+      "outletId": "fnnews",
+      "title": "조작기소특검 '인력난' 현실로...지원 기근에 차출 진통",
+      "summary": "특검팀은 윤석열 정부 당시 검찰 등의 조작 수사·기소 의혹을 수사한다. 특검팀 정원은 특검과 특검보 8명을 빼고 300명이다. 파견검사 20명, 특별수사관 70명, 파견공무원 210명이다. 문제는 검사 확보부터 여의치 않다는...",
+      "url": "https://www.fnnews.com/news/202612260823399498",
+      "publishedAt": "2026-12-26T08:46:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "경찰과 중대범죄수사청(중수청)에서는 인력 차출을 둘러싼 불만이 제기되는…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": "문제는 검사 확보부터 여의치 않다는 점이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "법무부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "검찰 안팎",
+          "sourceDetail": "법조계",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s11",
+          "text": "선후배를 직접 조사해야 하는 부담 탓이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": "'답을 정해 놓은 수사'라는 비판도 있다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "경찰 내부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "중수청",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "공수처 관계자",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이 특검",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s21",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "특검팀",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "불만이 제기되는",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "대비된다는 지적이 나온다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "여의치 않다는 점이다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "겨냥한",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "부담 탓이다",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "비판도 있다",
+          "sentenceId": "s12"
+        },
+        {
+          "term": "우려하는",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "목소리가 나온다",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "불만 글이 잇따랐다",
+          "sentenceId": "s14"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-5495017db3"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-454059a03c",
+            "a-c758980302"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 5
+      }
+    },
+    {
+      "id": "a-0a67f1ce2a",
+      "issueId": "auto-20261226-1146-1",
+      "outletId": "newsis",
+      "title": "황현필 \"대학생들 방향성 잘못돼…나쁜 어른에 이용당하지 말길\"",
+      "summary": "한국사 강사 겸 유튜버 황현필씨가 더불어민주당 주도의 조희대 대법원장 탄핵소추안 가결을 '삼권분립 훼손'이라며 비판하고 나선 대학생들을 정면으로 반박했다. 동시에 현 여당인 민주당에 대해서도 강한 실망감을...",
+      "url": "https://www.newsis.com/view/NISX20261225_0003924154",
+      "publishedAt": "2026-12-25T23:24:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강하게 비판했다",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "비판도 쏟아냈다",
+          "sentenceId": "s17"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c6eb9d6574"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-c6cbf4e419",
+      "issueId": "auto-20261226-1146-1",
+      "outletId": "tvchosun",
+      "title": "역사강사 황현필 \"대학생들, 나쁜 어른들에 이용당하지 말길…집회 방향...",
+      "summary": "황씨는 “사법부의 권한이 절대화되는 것을 막기 위해 잘못했을 때 국회가 탄핵소추안을 가결할 수 있도록 헌법이 마련해 둔 것”이라고 했다. 황씨는 서울대 집회에서 ‘임을 위한 행진곡’을 부른 것에 대해선...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690017.html",
+      "publishedAt": "2026-12-26T10:26:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": "황씨는 민주당을 향해서도 쓴소리를 했다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "쓴소리",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "무능한",
+          "sentenceId": "s9"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c6eb9d6574"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-f2538be1b4",
+      "issueId": "auto-20261226-1146-1",
+      "outletId": "chosun",
+      "title": "황현필 \"대학생들, 나쁜 어른들에게 이용당하지 않았으면\"",
+      "summary": "그는 대통령과 국회의원은 선거를 통해 국민의 심판을 받지만 사법부는 국민이 직접 선출하거나 심판할 수 없다는 점을 강조했다. 그러면서 \"사법부의 권한이 절대화되는 것을 막기 위해 잘못했을 때 국회가 탄핵소추안을...",
+      "url": "https://weekly.chosun.com/news/articleView.html?idxno=61111",
+      "publishedAt": "2026-12-26T11:25:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c6eb9d6574"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-c44a710ec0",
+      "issueId": "auto-20261226-1146-1",
+      "outletId": "kmib",
+      "title": "역사 강사 황현필 “대학생들 집회 방향 잘못돼”",
+      "summary": "그러면서 더불어민주당에 대해서도 실망감을 드러내며 당원직을 내려놓겠다고 밝혔다. 황씨는 지난 24일 자신의 유튜브 채널 ‘황현필 한국사’에 올린 ‘대학생들께 한말씀드립니다’라는 제목의 영상에서 최근...",
+      "url": "https://www.kmib.co.kr/article/20261225500466",
+      "publishedAt": "2026-12-25T23:50:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "쓴소리를",
+          "sentenceId": "s14"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c6eb9d6574"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-c6eb9d6574",
+      "issueId": "auto-20261226-1146-1",
+      "outletId": "kyeonggi",
+      "title": "황현필 “曺 탄핵 반대, 방향성 너무 잘못...나쁜 어른들에 이용당하지...",
+      "summary": "이어 대통령과 국회의원은 선거를 통해 국민의 심판을 받지만 사법부는 국민이 직접 선출하지 않아 심판할 수 없다는 점을 짚었다. 그는 “사법부의 권한이 절대화되는 것을 막기 위해 잘못했을 때 국회가 탄핵소추안을...",
+      "url": "https://www.kyeonggi.com/article/20261226580029",
+      "publishedAt": "2026-12-26T10:13:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "그",
+          "sourceDetail": "전문家",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": "민주당을 향한 쓴소리도 이어졌다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "expert",
+          "sourceName": "황씨",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "반박했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "지적하며",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "쓴소리",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "강조하며",
+          "sentenceId": "s16"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-a671ac9c86",
+      "issueId": "auto-20261226-1146-1",
+      "outletId": "fnnews",
+      "title": "황현필 \"대학생들, 나쁜 어른들에 이용당하지 않았으면...집회 방향 잘못...",
+      "summary": "또한 더불어민주당에 대해서도 무능함에 환멸을 느낀다며 당원직을 내려놓겠다고 밝혔다. 황현필 \"조희대 탄핵은 삼권분립 훼손 아냐... 헌법상 기능\" 황씨는 지난 24일 자신의 유튜브 채널 '황현필 한국사'에 올린...",
+      "url": "https://www.fnnews.com/news/202612260810297008",
+      "publishedAt": "2026-12-26T08:32:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": "황씨는 민주당을 향해서도 실망감을 드러냈다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "황현필",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "말했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "주장했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "꼬집었다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "주장했다",
+          "sentenceId": "s9"
+        },
+        {
+          "term": "당부했다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "실망감을 드러냈다",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "expert",
+          "description": "전문가 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-c6eb9d6574"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-5e15e4d4a4",
+      "issueId": "auto-20261226-1146-2",
+      "outletId": "yna",
+      "title": "張 도보투쟁·당은 시민문화제…국힘, '曺탄핵반대' 연휴 여론전",
+      "summary": "국민의힘은 성탄절 연휴인 26일 조희대 대법원장 탄핵소추를 규탄하는 도보 행진과 시민문화제를 통해 장외... 국민의힘은 이날 저녁 헌법재판소 인근인 서울 종로구 열린송현녹지광장에서 제2차 '사법독립 수호...",
+      "url": "https://www.yna.co.kr/view/AKR20261225042900001?input=1195m",
+      "publishedAt": "2026-12-26T05:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-cec2ed25ee",
+      "issueId": "auto-20261226-1146-2",
+      "outletId": "newsis",
+      "title": "장동혁, '曺탄핵 반대' 도보투쟁 사흘째…\"청년들 열정 찬바람 뚫고 전...",
+      "summary": "닷새간 총 194㎞를 걸어 오는 28일 오후 서울 여의도 국회에 도착할 예정이다. 한편 국민의힘은 이날 저녁 서울 종로구 열린송현녹지광장에서 제2차 '사법독립 수호 토요시민문화제'를 열고 헌법재판소에 탄핵심판의 신속한...",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924241",
+      "publishedAt": "2026-12-26T10:01:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "장동혁",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "더불어민주당",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김대식·나경원·박준태 국민의힘 의원 등",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김 의원",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비겁한 짓",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "짓밟는",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 5,
+          "independent": 0
+        },
+        "slope": -0.667,
+        "slopeSmoothed": -0.5,
+        "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-5c16409064",
+      "issueId": "auto-20261226-1146-2",
+      "outletId": "kbs",
+      "title": "장동혁, ‘조희대 탄핵 반대’ 도보투쟁 3일차…한동훈, 국회 앞 토론회",
+      "summary": "녹지광장에서 '사법독립 수호 토요시민문화제'를 개최합니다. 무소속 한동훈 의원 역시 지난주에 이어 국회 본관 앞에서 '시국선언 만민공동회'를 열고, 조 대법원장 탄핵소추를 규탄할 예정입니다. [사진 출처 : 연합뉴스]",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748688&ref=A",
+      "publishedAt": "2026-12-26T01:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-db4c724580",
+      "issueId": "auto-20261226-1146-2",
+      "outletId": "sbs",
+      "title": "장동혁 도보투쟁· 당은 시민문화제…'조희대 탄핵반대' 연휴 총력전",
+      "summary": "▲ 도보 투쟁 하는 장동혁 국민의힘 대표 국민의힘은 성탄절 연휴인 오늘(26일) 조희대 대법원장 탄핵소추를 규탄하는 도보 행진과 시민문화제를 통해 장외 여론전을 이어갑니다. 장동혁 대표는 도보 투쟁 사흘째인 이날...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910270&plink=ORI&cooper=NAVER",
+      "publishedAt": "2026-12-26T09:21:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "규탄하는",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "이어갑니다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "촉구합니다",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-69fc5bb805",
+      "issueId": "auto-20261226-1146-2",
+      "outletId": "fnnews",
+      "title": "국힘, 거리로 나선 '조희대 탄핵 반대'…장동혁 45㎞ 행진",
+      "summary": "여의도 국회에는 28일 오후 도착할 계획이다. 국민의힘은 26일 저녁 서울 종로구 열린송현녹지광장에서 제2차 '사법독립 수호 토요시민문화제'를 개최한다. 헌재에 탄핵 사건을 신속히 심리해 기각해 달라고 촉구할...",
+      "url": "https://www.fnnews.com/news/202612260901196453",
+      "publishedAt": "2026-12-26T09:48:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-cec2ed25ee"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6d2d346259",
+      "issueId": "auto-20261226-1147-1",
+      "outletId": "newsis",
+      "title": "군부대 위병소 경비, 민간인도 투입…내년 군 교육기관 2곳서 시범사업",
+      "summary": "시범사업은 2개 군 교육기관을 대상으로 한다. 육군은 이번 시범사업을 추진해 본 결과를 토대로 2032년까지 총 80개 부대로 적용 범위를 확대할 계획인 것으로 알려졌다. 시범사업 대상인 군 교육기관 2곳에서는...",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924282",
+      "publishedAt": "2026-12-26T11:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": "일각에서는 민간인력이 위병소 출입통제 등 경계근무를 담당하는 것과 관련해…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": "군사기밀 유출도 우려스러운 부분이다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "미흡할 수 있다",
+          "sentenceId": "s9"
+        },
+        {
+          "term": "지적한다",
+          "sentenceId": "s9"
+        },
+        {
+          "term": "우려스러운 부분이다",
+          "sentenceId": "s10"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-be4f9e2386",
+      "issueId": "auto-20261226-1147-1",
+      "outletId": "ytn",
+      "title": "육군, 내년 군 학교기관 2곳에 민간 경비업무 시범사업",
+      "summary": "육군은 병역자원 감소에 대비하고, 장병들의 교육훈련과 전투임무에 전념할 수 있는 여건을 보장하기 위한 것이라며 이같이 전했습니다. 그러면서 위병소 근무 등 주둔지 경비 업무의 일부를 민간에 위탁하는 방안은 지난...",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612261013582158",
+      "publishedAt": "2026-12-26T10:13:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d82b9ac852",
+      "issueId": "auto-20261226-1147-1",
+      "outletId": "seoul",
+      "title": "병사 부족 현실화…내년부터 ‘민간인’이 군부대 지킨다",
+      "summary": "육군이 내세운 핵심 명분은 줄어드는 병역자원에 대비하는 동시에 현역 장병들이 교육훈련과 전투임무에 전념할 수 있는 여건을 만들겠다는 것이다. 민간 경비 인력에게 총기 소지를 허용할지는 핵심 쟁점으로 꼽힌다....",
+      "url": "https://www.seoul.co.kr/news/politics/diplomacy/2026/12/26/20261226500005?wlog_tag3=naver",
+      "publishedAt": "2026-12-26T07:38:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": "총기 없는 민간 경비와 기존 경계 체계가 맞물리는 과정에서 현장 대응 기…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": "민간 인력이 출입 통제를 포함한 경비 업무를 분담할 경우 군사정보 유출이…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "가능성이 크다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "우려도 나온다",
+          "sentenceId": "s11"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-37fdeb369d",
+      "issueId": "auto-20261226-1147-1",
+      "outletId": "edaily",
+      "title": "총 없는 민간인이 군부대 경비?…\"비상상황 땐 어쩌나\"",
+      "summary": "육군은 경비 업무를 민간에 위탁하는 배경에 대해 “병역자원 감소에 대비하고 장병들의 교육훈련 및 전투임무 전념 여건 보장을 위한 것”이라며 “위병소 근무 등 주둔지 경비 업무의 일부를 민간에 위탁하는 방안은...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01256246645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "publishedAt": "2026-12-26T10:46:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "장병들의 전투임무 전념 여건을 마련하겠다는 취지지만, 군사보안 우려와 총…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "육군",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": "민간 경비 인력에게 총기 소지를 허용할지도 쟁점이 될 수 있다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "쟁점",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "쟁점",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.333,
+        "slopeBasis": 1,
         "excludedFromSlope": 0,
         "institution": 0
       }
