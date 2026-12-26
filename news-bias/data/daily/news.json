@@ -376,6 +376,193 @@
       "origin": "auto"
     },
     {
+      "id": "auto-20261226-2329-1",
+      "title": "한동훈, 제2차 시국선언 만민공동회 참석",
+      "summary": "한동훈 무소속 의원은 26일 국회 본청 앞에서 열린 제2차 시국선언 만민공동회에 참석해 발언하고 구호를 외쳤다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-cdbb584be6",
+        "a-ccfa243e7f",
+        "a-d06bee9d7c",
+        "a-049363a8c2",
+        "a-91f23f217a",
+        "a-66a3b6bedf"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 1,
+          "independent": 35
+        },
+        "slopeMean": -0.333,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-2330-1",
+      "title": "이 대통령, 국힘에 '한은 세종 이전 반대' 공개질의",
+      "summary": "이재명 대통령은 26일 과거 한국은행 춘천 이전을 공약했던 국민의힘이 세종 이전에는 반대하는 이유를 공식적으로 밝혀달라고 요구했다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-8c540f71f6",
+        "a-d3d5f878fb",
+        "a-7889040717",
+        "a-817381bd33",
+        "a-712c8812bf",
+        "a-651745690d",
+        "a-68b05ad3c1"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 35,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.675,
+        "blindspot": "mainOpp",
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-2331-1",
+      "title": "탄핵소추단, 조희대 대법원장 업추비 등 24건 사실조회 신청",
+      "summary": "국회 조희대 대법원장 탄핵소추위원단은 26일 대법관 격려금 지급과 업무추진비 집행의 위법성을 입증하기 위해 헌법재판소에 24건의 사실조회와 문서송부를 신청했다. 소추단은 업무추진비 증가 및 자료 제출 과정의 의혹을 적극 소명하겠다고 밝혔다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-8c23aeb478",
+        "a-6747df63fd",
+        "a-b43d6cc30f",
+        "a-1c69520c67",
+        "a-eaf9d5a54e",
+        "a-2ed8f896a0",
+        "a-2e348b82ca",
+        "a-3536e67e32"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 48,
+          "third": 3,
+          "mainOpp": 18,
+          "independent": 0
+        },
+        "slopeMean": 0.409,
+        "blindspot": null,
+        "institution": 4,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-2332-1",
+      "title": "국민의힘, 이 대통령 필리버스터 철회 요구에 반발",
+      "summary": "국민의힘은 이재명 대통령이 필리버스터 철회를 요구한 것에 대해 대법원장 탄핵소추에 대한 입장 표명이 우선이라고 반박했다. 이어 다수당인 더불어민주당에 대법원장 탄핵소추 취소 결의안 찬성을 요구하라고 촉구했다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-572477791f",
+        "a-15f689dc00",
+        "a-83ab04495f",
+        "a-8ffcfd02e1",
+        "a-93bf9c47dd",
+        "a-a9072b61b3",
+        "a-bd209159f8",
+        "a-40574ab3b0"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 8,
+          "third": 0,
+          "mainOpp": 49,
+          "independent": 2
+        },
+        "slopeMean": -0.545,
+        "blindspot": null,
+        "institution": 0,
+        "focusParty": "국민의힘"
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-2334-1",
+      "title": "한준호 장관, 5·18 왜곡 현수막 유권해석 전수점검 지시",
+      "summary": "한준호 행정안전부 장관이 5·18 민주화운동 왜곡 및 지만원 옹호 현수막 논란과 관련해 금지광고물 유권해석 사례 전반에 대한 전수점검을 지시했다. 행안부는 전문가들과 함께 오류 사항을 정정하고 관련 법안 통과를 협력할 계획이다.",
+      "category": "정치",
+      "date": "2026-12-26",
+      "articleIds": [
+        "a-f49a4b088b",
+        "a-61152413fa",
+        "a-86c9f5050a",
+        "a-df435cc476",
+        "a-e59e49a21d",
+        "a-487f4777a9",
+        "a-971bd1cce7",
+        "a-538320399e"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 24,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slopeMean": 0.592,
+        "blindspot": "mainOpp",
+        "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
       "id": "auto-20261225-1152-1",
       "title": "국회 탄핵소추단, 헌재에 집중심리 요청",
       "summary": "국회 조희대 대법원장 탄핵소추단은 헌법재판소에 주 2~3회의 집중심리를 요청하고, 노경필 법원행정처장의 국회 발언을 추가 증거로 제출하기로 했다. 소추단은 대법관 등 증인 신청을 둘러싼 비판에 대해 정당한 절차라고 반박했다.",
@@ -721,6 +908,44 @@
         "slopeMean": null,
         "blindspot": null,
         "institution": 0,
+        "focusParty": null
+      },
+      "stance": null,
+      "origin": "auto"
+    },
+    {
+      "id": "auto-20261226-2333-1",
+      "title": "탄핵소추단, 헌재에 조희대 대법원장 탄핵심판 집중심리 요청",
+      "summary": "국회 조희대 대법원장 탄핵소추단이 헌법재판소에 주 2~3회의 집중심리를 요청하기로 했다. 소추단은 노경필 법원행정처장의 국회 회의록 발언 등을 추가 증거로 제출할 방침이다.",
+      "category": "정치",
+      "date": "2026-12-25",
+      "articleIds": [
+        "a-0add547bdd",
+        "a-0bebc6c0ba",
+        "a-5402e361a0",
+        "a-ed66758ea9",
+        "a-cb16483d01",
+        "a-3e3c78fda9",
+        "a-7c0907c9c5",
+        "a-b9a707fa1a"
+      ],
+      "displaySourceTypes": [
+        "gov",
+        "opp",
+        "expert",
+        "citizen",
+        "industry"
+      ],
+      "distribution": {
+        "camps": {
+          "ruling": 34,
+          "third": 0,
+          "mainOpp": 15,
+          "independent": 0
+        },
+        "slopeMean": 0.318,
+        "blindspot": null,
+        "institution": 6,
         "focusParty": null
       },
       "stance": null,
@@ -236375,6 +236600,6635 @@
         "slope": 1.0,
         "slopeSmoothed": 0.333,
         "slopeBasis": 1,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-ccfa243e7f",
+      "issueId": "auto-20261226-2329-1",
+      "outletId": "sbs",
+      "title": "한동훈 \"이 대통령이 탄핵 취소 말해야…민주공화정 지키자\"",
+      "summary": "▲ 무소속 한동훈 의원이 26일 서울 여의도 국회 본청 앞 계단에서 열린 제2차 시국선언 만민공동회에서 발언하고 있다. 이재명 대통령과 더불어민주당에 조희대 대법원장 탄핵 취소를 요구하는 집회가 국회에서 다시...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910534&plink=ORI&cooper=NAVER",
+      "publishedAt": "2026-12-26T17:33:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참석자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "한 의원",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 1,
+          "independent": 4
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.333,
+        "slopeBasis": 1,
+        "excludedFromSlope": 4,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-049363a8c2",
+      "issueId": "auto-20261226-2329-1",
+      "outletId": "ytn",
+      "title": "한동훈 \"조희대 탄핵소추, 이 대통령 때문에 생긴 일\"",
+      "summary": "한 의원은 오늘(26일) 국회에서 열린 만민공동회에 참석한 뒤 기자들과 만나, 조 대법원장 탄핵소추는 이 대통령 지시로 이뤄진 일인 만큼 결자해지해야 한다고 말했습니다. 이어 이 대통령이 스스로 탄핵 취소를 말해야...",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612261759175569",
+      "publishedAt": "2026-12-26T17:59:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-ccfa243e7f"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-ccfa243e7f",
+            "a-d06bee9d7c",
+            "a-cdbb584be6",
+            "a-91f23f217a",
+            "a-66a3b6bedf"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 4
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 4,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d06bee9d7c",
+      "issueId": "auto-20261226-2329-1",
+      "outletId": "tvchosun",
+      "title": "한동훈 \"李대통령 이리 가면 끌려내려 올 것…조희대 탄핵 취소해야\"",
+      "summary": "이재명 대통령과 더불어민주당에 조희대 대법원장 탄핵 취소를 요구하는 집회가 26일 국회에서 열렸다. 시민단체 사법파괴저지국민행동은 이날 오후 2시 서울 영등포구 국회의사당 본청 앞 계단에서 '민주공화정을 지키는...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690082.html",
+      "publishedAt": "2026-12-26T17:44:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "주최 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "참석자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조갑제 대표",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "맹비난",
+          "sentenceId": "s11"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-ccfa243e7f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 6
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 6,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-cdbb584be6",
+      "issueId": "auto-20261226-2329-1",
+      "outletId": "joongang",
+      "title": "한동훈 “李, 탄핵 취소 말해야…이런 식이면 끌려내려 올 것”",
+      "summary": "한 의원은 이날 오후 서울 여의도 국회 본청 앞 계단에서 열린 ‘민주공화정을 지키는 제2차 시국선언 만민공동회’에 참석한 뒤 기자들과 만나 “이제 기회의 시간이 얼마 남지 않았다”며 이같이 밝혔다. 그러면서...",
+      "url": "https://www.joongang.co.kr/article/25490975",
+      "publishedAt": "2026-12-26T17:15:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원은",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "집회 참석자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조 대표",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-ccfa243e7f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 7
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 7,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-91f23f217a",
+      "issueId": "auto-20261226-2329-1",
+      "outletId": "donga",
+      "title": "한동훈 “李대통령, 끌려내려오기 싫으면 탄핵 취소하시라”",
+      "summary": "한 의원은 이날 서울 여의도 국회 본청 앞 계단에서 사법파괴저지국민행동 주최로 열린 ‘제2차 시국선언... 이 대통령은 조 대법원장 탄핵소추안이 이달 10일 국회에서 가결된 후 확산된 대학가 집회 등에 대해 2주 넘게...",
+      "url": "https://www.donga.com/news/Politics/article/all/20261226/135269273/2",
+      "publishedAt": "2026-12-26T18:50:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "이 자리에 모인 이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-ccfa243e7f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 10
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 10,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-66a3b6bedf",
+      "issueId": "auto-20261226-2329-1",
+      "outletId": "hani",
+      "title": "한동훈 “이 대통령 이대론 끌려 내려와…본인이 탄핵 취소 말해야”",
+      "summary": "조희대 대법원장 탄핵소추 취소를 요구하는 집회가 26일 국회에서 열렸다. 무소속 한동훈 의원은 이재명 대통령을 향해 “결자해지”하라고 요구했다. 시민단체 사법파괴 저지 국민행동이 국회의사당 본청 앞 계단에서...",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1293763.html",
+      "publishedAt": "2026-12-26T19:54:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "주최 단체 쪽",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "집회 참여자들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-ccfa243e7f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 4
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 4,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-d3d5f878fb",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "yna",
+      "title": "李대통령 \"'한은 춘천 이전 공약' 국힘, 세종은 반대…왜 안되나\"(종합)",
+      "summary": "2022년 김진태 공약 거론하며 \"납득 가능 설명시 이전 재검토\" \"청년고용법 연장반대는 귀 당에도 도움 안돼'…필버 철회 요청도 이재명 대통령은 26일 국민의힘이 과거 한국은행의 춘천 이전을 공약했었다며 국민의힘...",
+      "url": "https://www.yna.co.kr/view/AKR20261226028451001?input=1195m",
+      "publishedAt": "2026-12-26T16:02:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "극력 반대하고 있다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "꼬집었다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "주장하는",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 9,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.818,
+        "slopeBasis": 9,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-68b05ad3c1",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "ytn",
+      "title": "이 대통령, 국민의힘에 \"한은 이전, 춘천은 되고 세종은 왜 안 되나\"",
+      "summary": "이재명 대통령이 국민의힘 지도부를 향해, 한국은행의 세종 이전을 반대하는 이유를 공식적으로 제시해달라고 요청했습니다. 이 대통령은 오늘(26일) SNS를 통해 지난 2022년 김진태 당시 국민의힘 강원지사 예비후보가...",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612261718465890",
+      "publishedAt": "2026-12-26T17:18:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-8c540f71f6",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "joins",
+      "title": "이 대통령, 국힘에 \"한은 춘천 이전은 되고 세종 이전은 왜 안 되나\"",
+      "summary": "이재명 대통령이 과거 한국은행의 춘천 이전을 공약했던 국민의힘을 향해 세종 이전에는 왜 반대하는지 공식적으로 설명하라고 요구했습니다. 이 대통령은 오늘(26일) 오후 소셜미디어 엑스(X)에 '국민의힘에 드리는...",
+      "url": "https://news.jtbc.co.kr/article/NB12334925?influxDiv=NAVER",
+      "publishedAt": "2026-12-26T16:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-651745690d",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "donga",
+      "title": "李 “한은 춘천 이전 공약했던 국힘, 세종은 반대…이유 제시해달라”",
+      "summary": "앞서 정부는 23일 한국은행을 세종으로 이전하는 등의 ‘제2차 공공기관 지방이전’ 계획을 발표했다. 다만 정부는 “(이전)시기와 범위, 한국은행법 개정 등은 한은과 긴밀히 협의해 결정하겠다”고 밝혔다.",
+      "url": "https://www.donga.com/news/Politics/article/all/20261226/135269161/2",
+      "publishedAt": "2026-12-26T16:44:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "정부",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "공개 요청했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "대국민 거짓말",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-7889040717",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "hani",
+      "title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질...",
+      "summary": "이재명 대통령은 26일 한국은행의 춘천 이전을 공약했던 국민의힘이 세종 이전에는 반대한다며 그 이유를 밝히라는 ‘공개질의’를 했다. 이 대통령은 ‘국민의힘에 드리는 공개질의’라는 제목으로 엑스(X·옛 트위터)에...",
+      "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293759.html",
+      "publishedAt": "2026-12-26T16:06:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": "이 대통령은 이런 글들을 비롯해 공공기관 이전 계획 반대 움직임을 비판하…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "비판하는",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "겨누는",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "공세적",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 7,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-712c8812bf",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "khan",
+      "title": "이 대통령, 국민의힘에 “한은 춘천 이전은 되고 세종은 왜 안 되나…납...",
+      "summary": "못하도록 하는 한국은행법 개정안을 대표발의했다. 앞서 정부는 지난 23일 2차 공공기관 지방이전 계획을 발표하면서 한은을 세종시로 옮기기로 했다. 구체적인 이전 시기와 범위 등은 한은과 협의해 결정할 방침이다.",
+      "url": "https://www.khan.co.kr/article/202612261643001",
+      "publishedAt": "2026-12-26T16:43:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "대표발의했다",
+          "sentenceId": "s10"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 5,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.714,
+        "slopeBasis": 5,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-817381bd33",
+      "issueId": "auto-20261226-2330-1",
+      "outletId": "hankookilbo",
+      "title": "이 대통령, 폭풍 SNS… \"한은 이전 공약했던 국힘, 세종 이전 반대 이유...",
+      "summary": "이재명 대통령은 한국은행 세종 이전 반대와 관련해 \"국민의힘 지도부에서 공식적으로 반대 이유를 제시해... 이 대통령은 이날 엑스(X·옛 트위터)에 '국민의힘에 드리는 공개질의'라는 글을 올리며 이같이 밝혔다. 4년여 전...",
+      "url": "https://www.hankookilbo.com/news/article/A2026122616010005784?did=NA",
+      "publishedAt": "2026-12-26T16:14:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "지적했습니다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "날을 세웠다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "지적하면서다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "날을 세웠다",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 6,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.75,
+        "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-6747df63fd",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "yna",
+      "title": "曺탄핵소추단, '격려금·업추비' 사실조회 등 24건 헌재에 신청",
+      "summary": "대학생과 '대화'도 추진…박주민 \"탄핵 각하·기각 없을 것\" 더불어민주당 주도로 구성된 국회 조희대... 업무추진비 역시 조 대법원장 취임 후 약 30배로 증가했고, 집행 실태를 확인하려는 국회의 자료 제출 요구에는...",
+      "url": "https://www.yna.co.kr/view/AKR20261226039600001?input=1195m",
+      "publishedAt": "2026-12-26T15:50:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단의 설명",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": "조 대법원장 측이 직무정지 효력을 멈춰달라는 가처분 신청을 검토하는 데…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "차규근 의원",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "날을 세웠다",
+          "sentenceId": "s9"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 7,
+          "third": 1,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-2e348b82ca",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "newsis",
+      "title": "曺탄핵소추단 \"업무추진비 등 위법 중대성 입증할 것…24건 사실조회·문...",
+      "summary": "국회 조희대 대법원장 탄핵소추단은 26일 조 대법원장의 대법관 격려금 지급 및 업무추진비 집행과 관련한 총... 탄핵소추단은 이날 입장문을 통해 \"국회 측 법률대리인단이 6번째 소추사유인 '위법한 대법관 격려금 지급과...",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924403",
+      "publishedAt": "2026-12-26T16:50:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "차규근 의원",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 1,
+          "mainOpp": 8,
+          "independent": 0
+        },
+        "slope": -0.455,
+        "slopeSmoothed": -0.385,
+        "slopeBasis": 11,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-8c23aeb478",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "news1",
+      "title": "曺탄핵소추단 \"24건 사실조회·문서송부 신청…격려금 위법 입증 가능\"",
+      "summary": "국회 조희대 대법원장 탄핵소추위원단(소추단)은 26일 헌법재판소에 조 대법원장의 대법관 격려금 지급과... 소추단은 이날 입장문에서 \"국회 측 법률대리인단이 6번째 소추사유인 '위법한 대법관 격려금 지급과 업무추진비...",
+      "url": "https://www.news1.kr/politics/assembly/6399056",
+      "publishedAt": "2026-12-26T15:26:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추위원단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이들",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "소추단 소속 박주민·김동아 더불어민주당 의원과 차규근 조국혁신당 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "자신했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "설명했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "주장했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "지적했다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "덧붙였다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s10"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 10,
+          "independent": 0
+        },
+        "slope": -0.818,
+        "slopeSmoothed": -0.692,
+        "slopeBasis": 11,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-eaf9d5a54e",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "kbs",
+      "title": "국회 탄핵소추단, 조희대 대법원장 ‘격려금·업추비’ 사실조회 등 신...",
+      "summary": "더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 조 대법원장의 대법관... 업무추진비 역시 조 대법원장 취임 후 약 30배로 증가했고, 집행 실태를 확인하려는 국회의 자료 제출 요구에는...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748823&ref=A",
+      "publishedAt": "2026-12-26T16:14:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": "국회",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": "국회",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": "국회",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": "국회",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": "국회",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박 의원, 차규근 의원",
+          "sourceDetail": null,
+          "party": "조국혁신당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "위법한",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "위법성",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 1,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 1,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-b43d6cc30f",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "sbs",
+      "title": "\"고가 식대 낮추려 '부풀리기'\"…국회 탄핵소추단, 사실 확인 위해 신청...",
+      "summary": "▲ 국회 조희대 대법원장 탄핵소추위원단과 법률대리인단이 26일 회의하는 모습 더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 조 대법원장의 대법관 격려금 지급과 업무추진비 집행의...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910487&plink=ORI&cooper=NAVER",
+      "publishedAt": "2026-12-26T16:01:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 조희대 대법원장 탄핵소추위원단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6747df63fd",
+            "a-2e348b82ca",
+            "a-8c23aeb478",
+            "a-eaf9d5a54e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 8,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.8,
+        "slopeBasis": 8,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-3536e67e32",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "joins",
+      "title": "국회 탄핵소추단 \"조희대 업무추진비 30배 증가\"…헌재에 사실조회 등 ...",
+      "summary": "국회 조희대 대법원장 탄핵소추단이 조 대법원장 취임 이후 업무추진비가 약 30배로 늘었다고 주장했습니다.... 국회 탄핵소추단이 조희대 대법원장의 탄핵 사유를 입증하기 위한 자료 확보에 나섰습니다. 헌법재판소에...",
+      "url": "https://news.jtbc.co.kr/article/NB12334930?influxDiv=NAVER",
+      "publishedAt": "2026-12-26T16:52:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": "쟁점 중 하나는 대법관들에게 지급된 격려금입니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조 대법원장 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s19",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s20",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s21",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s22",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s23",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s24",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s25",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6747df63fd",
+            "a-2e348b82ca",
+            "a-8c23aeb478",
+            "a-eaf9d5a54e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 17,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.895,
+        "slopeBasis": 17,
+        "excludedFromSlope": 0,
+        "institution": 3
+      }
+    },
+    {
+      "id": "a-1c69520c67",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "chosun",
+      "title": "曺탄핵소추단, “격려금·업추비 위법” 사실조회 등 24건 헌재에 신청",
+      "summary": "더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 26일 조 대법원장의... 탄핵소추단은 업무추진비도 조 대법원장 취임 후 약 30배로 증가했고, 국회의 자료 제출 요구에는 고가의 식대를...",
+      "url": "https://www.chosun.com/politics/assembly/2026/12/26/KQ2LCJZUEFBY3CEZJHIK3INAII/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "publishedAt": "2026-12-26T16:08:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "더불어민주당 박주민 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": "조 대법원장 탄핵이 삼권분립 원칙을 훼손한다는 비판에 대해 국민이 직접…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박 의원은",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6747df63fd",
+            "a-2e348b82ca",
+            "a-8c23aeb478",
+            "a-eaf9d5a54e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-2ed8f896a0",
+      "issueId": "auto-20261226-2331-1",
+      "outletId": "joongang",
+      "title": "曺탄핵소추단, ‘격려금·업추비’ 사실조회 등 24건 헌재에 신청",
+      "summary": "더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 26일 조 대법원장의... 탄핵소추단은 또 조 대법원장 취임 이후 업무추진비가 약 30배로 늘었으며, 국회에 제출된 자료에는 고가의 식대를...",
+      "url": "https://www.joongang.co.kr/article/25490974",
+      "publishedAt": "2026-12-26T16:38:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조 대법원장 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "박주민 민주당 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-6747df63fd",
+            "a-2e348b82ca",
+            "a-8c23aeb478",
+            "a-eaf9d5a54e"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 7,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 1
+      }
+    },
+    {
+      "id": "a-572477791f",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "yna",
+      "title": "정점식, 李대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
+      "summary": "다수당인 더불어민주당에 대법원장 탄핵소추 취소 결의안에 찬성할 것을 요구하라\"고 말했다. 김미애 원내정책수석부대표도 페이스북 글에서 \"자다가 봉창 두드리는 소리도 유분수\"라면서 \"지난 23일 본회의를 일방적으로...",
+      "url": "https://www.yna.co.kr/view/AKR20261226032000001?input=1195m",
+      "publishedAt": "2026-12-26T12:55:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘 정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김미애 원내정책수석부대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김미애 원내정책수석부대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최은석 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "위헌·불법",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "염치가 없는 작태",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "비겁한 태도",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "일방적으로",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "엉뚱하게",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "후안무치하다",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-15f689dc00",
+            "a-40574ab3b0",
+            "a-a9072b61b3",
+            "a-bd209159f8"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 7,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.778,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-15f689dc00",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "newsis",
+      "title": "정점식, 李 '필버 철회 요청'에 \"曺탄핵 취소하면 중단될 것\"",
+      "summary": "그러면서 \"애먼 소수 야당 붙잡고 필리버스터 중단을 요구하지 말고 국회 다수당인 더불어민주당에 대법원장 탄핵소추 취소 결의안에 찬성할 것을 요구하라\"고 촉구했다. 앞서 이 대통령은 이날 엑스(X·옛 트위터)에...",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924326",
+      "publishedAt": "2026-12-26T13:14:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "염치가 없는 작태",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "비겁한 태도",
+          "sentenceId": "s4"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 5,
+          "independent": 0
+        },
+        "slope": -0.429,
+        "slopeSmoothed": -0.333,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-93bf9c47dd",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "joins",
+      "title": "정점식, 이 대통령 필리버스터 철회 요청에 \"대법원장 탄핵에 대한 입장...",
+      "summary": "필리버스터 중단을 야당에 요구할 게 아니라 더불어민주당에 대법원장 탄핵소추 취소 결의안에 찬성할 것을 요구하라고도 했습니다. 김미애 원내정책수석부대표도 지난 23일 본회의를 일방적으로 정회한 건 조정식...",
+      "url": "https://news.jtbc.co.kr/article/NB12334911?influxDiv=NAVER",
+      "publishedAt": "2026-12-26T13:52:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 국민의힘 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김미애 원내정책수석부대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최은석 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강하게 반발했습니다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "일방적으로",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "매도하지 말라",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "지적하며",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "비판했습니다",
+          "sentenceId": "s6"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-15f689dc00",
+            "a-40574ab3b0",
+            "a-a9072b61b3",
+            "a-bd209159f8"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 6,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.75,
+        "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-83ab04495f",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "chosun",
+      "title": "대학가 탄핵 규탄에 침묵하던 李… 국힘 향해 “필리버스터 철회해달라...",
+      "summary": "다수당인 더불어민주당에 대법원장 탄핵소추 취소 결의안에 찬성할 것을 요구하라”고 했다. 김미애 국민의힘 원내정책수석부대표도 페이스북에서 “자다가 봉창 두드리는 소리도 유분수”라며 “지난 23일 본회의를...",
+      "url": "https://www.chosun.com/politics/assembly/2026/12/26/X2PKTLKHV5AMLGKCTKXFGZRN3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "publishedAt": "2026-12-26T13:34:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "citizen",
+          "sourceName": "주최 측",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한동훈 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "한 의원",
+          "sourceDetail": "무소속 의원",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "촉구했다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-15f689dc00",
+            "a-40574ab3b0",
+            "a-a9072b61b3",
+            "a-bd209159f8"
+          ]
+        },
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-572477791f",
+            "a-15f689dc00",
+            "a-93bf9c47dd",
+            "a-40574ab3b0",
+            "a-a9072b61b3",
+            "a-8ffcfd02e1",
+            "a-bd209159f8"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 2
+        },
+        "slope": null,
+        "slopeSmoothed": null,
+        "slopeBasis": 0,
+        "excludedFromSlope": 2,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-40574ab3b0",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "joongang",
+      "title": "李대통령 ‘필리버스터 철회’ 요청에…정점식 “대법원장 탄핵 입장부...",
+      "summary": "그러면서 이 대통령에게 더불어민주당이 대법원장 탄핵소추 취소 결의안에 찬성하도록 요구하라며 “탄핵소추 취소를 여야 합의로 결의하면 필리버스터는 자연스럽게 중단될 것”이라고 강조했다. 앞서 이 대통령은 이날...",
+      "url": "https://www.joongang.co.kr/article/25490972",
+      "publishedAt": "2026-12-26T14:52:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최은석 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "맞받았다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "강조했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "촉구했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "반발해",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "불투명해진",
+          "sentenceId": "s7"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": -0.6,
+        "slopeSmoothed": -0.429,
+        "slopeBasis": 5,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-a9072b61b3",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "khan",
+      "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장...",
+      "summary": "이어 “이재명 대통령은 애먼 소수야당 붙잡고 필리버스터 중단을 요구하지 말고, 국회 다수당인 더불어민주당에 대법원장 탄핵소추 취소 결의안에 찬성할 것을 요구하라”며 “탄핵소추 취소를 여야 합의로 결의하면...",
+      "url": "https://www.khan.co.kr/article/202612261409001",
+      "publishedAt": "2026-12-26T14:09:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이재명 대통령",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "반발해",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 4,
+          "independent": 0
+        },
+        "slope": -0.143,
+        "slopeSmoothed": -0.111,
+        "slopeBasis": 7,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-8ffcfd02e1",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "hankookilbo",
+      "title": "'조희대 탄핵' 17일째 입장 없는 이 대통령...국힘 \"청년 외침 귀 막아\"",
+      "summary": "다수당인 더불어민주당에 대법원장 탄핵소추 취소 결의안에 찬성할 것을 요구하라\"고 했다. 이어 \"탄핵소추 취소를 여야 합의로 결의하면 필리버스터는 자연스럽게 중단될 것\"이라고 말했다. 최은석 원내수석대변인도...",
+      "url": "https://www.hankookilbo.com/news/article/A2026122613210005861?did=NA",
+      "publishedAt": "2026-12-26T13:43:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국민의힘",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": "앞서 이 대통령이 국민의힘에게 필리버스터 중단을 요청한 것을 비꼰 것이다…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최은석 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박성훈 수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "박 수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "맹공에 나섰다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "비꼰 것이다",
+          "sentenceId": "s9"
+        },
+        {
+          "term": "가세했다",
+          "sentenceId": "s12"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "꼬집었다",
+          "sentenceId": "s15"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "gov",
+          "description": "정부·여당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-15f689dc00",
+            "a-40574ab3b0",
+            "a-a9072b61b3",
+            "a-bd209159f8"
+          ]
+        },
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 0,
+          "third": 0,
+          "mainOpp": 14,
+          "independent": 0
+        },
+        "slope": -1.0,
+        "slopeSmoothed": -0.875,
+        "slopeBasis": 14,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-bd209159f8",
+      "issueId": "auto-20261226-2332-1",
+      "outletId": "segye",
+      "title": "李대통령 ‘필버 중단 요청’에 국힘 반발…“대법원장 탄핵 입장부터 ...",
+      "summary": "정점식 “李대통령, 가장 중요한 현안에 침묵” 국민의힘이 이재명 대통령의 필리버스터(무제한 토론) 철회 요청에 대해 조희대 대법원장 탄핵소추에 대한 입장 표명이 우선이라며 입장 표명을 요구했다. 정점식 국민의힘...",
+      "url": "https://www.segye.com/newsView/20261226503027?OutUrl=naver",
+      "publishedAt": "2026-12-26T14:29:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정점식 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "정 원내대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김미애 원내정책수석부대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "김미애 원내정책수석부대표",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최은석 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "최 원내수석대변인",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "그",
+          "sourceDetail": null,
+          "party": "국민의힘",
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이 대통령",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "citizen",
+          "description": "시민·단체 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-83ab04495f"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 9,
+          "independent": 0
+        },
+        "slope": -0.636,
+        "slopeSmoothed": -0.538,
+        "slopeBasis": 11,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-5402e361a0",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "yna",
+      "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
+      "summary": "구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 25일 헌법재판소의 조희대 대법원장 탄핵심판과... 특히 \"국회 측의 증인 신청 대상자들은 심리 대상 사안 당사자들\"이라며 \"그럼에도 신분, 규모, 심지어...",
+      "url": "https://www.yna.co.kr/view/AKR20261225026051001?input=1195m",
+      "publishedAt": "2026-12-25T15:57:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 조희대 대법원장 탄핵소추위원단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-0bebc6c0ba",
+            "a-0add547bdd"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 10,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.833,
+        "slopeBasis": 10,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-0bebc6c0ba",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "news1",
+      "title": "曺탄핵소추단 \"헌재에 주3회 집중심리 요청\"…29일엔 청년과 소통(종합...",
+      "summary": "국회 조희대 대법원장 탄핵소추단은 25일 헌법재판소에 주 2~3회의 집중심리를 요청할 방침이라고 밝혔다.... 아울러 소추단은 조 대법원장 측이 12·3 비상계엄 선포 직후 계엄의 위헌을 지적하는 강경한 성명서를...",
+      "url": "https://www.news1.kr/politics/assembly/6398781",
+      "publishedAt": "2026-12-25T15:11:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 8,
+          "independent": 0
+        },
+        "slope": -0.778,
+        "slopeSmoothed": -0.636,
+        "slopeBasis": 9,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-b9a707fa1a",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "sbs",
+      "title": "\"주 2~3회 집중 심리\" vs \"본안 심리 전 각하\"",
+      "summary": "조 대법원장 측은 신속한 진행에는 동의하면서도, 본안 판단에 앞서 탄핵소추를 각하해야 한다는 입장입니다. 신용일 기자가 보도합니다. <기자> 국회 탄핵소추단은 헌재에 조희대 대법원장 탄핵심판을 집중 심리로 진행해...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909933&plink=ORI&cooper=NAVER",
+      "publishedAt": "2026-12-25T21:24:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "국회 측 탄핵소추단",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조 대법원장 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "국회 탄핵소추단",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "탄핵소추단 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "국회 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조희대 대법원장 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조희대 대법원장 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "이종석",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조 대법원장 측 관계자",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s12",
+          "text": "오는 29일 첫 변론준비기일이 열리는데, 양측은 이 자리에서 소추권 남용…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "주장한",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "맞붙을 것으로 보입니다",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-0bebc6c0ba",
+            "a-0add547bdd"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.333,
+        "slopeBasis": 1,
+        "excludedFromSlope": 0,
+        "institution": 4
+      }
+    },
+    {
+      "id": "a-cb16483d01",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "ytn",
+      "title": "탄핵소추단 \"헌재에 탄핵심판 집중심리 요청\"...29일엔 청년과 소통",
+      "summary": "국회 조희대 대법원장 탄핵소추단은 헌법재판소에 주 2~3회 집중심리를 요청할 방침이라고 강조했습니다.... 대법원장 주장과 관련해, 그런 자료가 없다고 한 노경필 법원행정처장 발언이 담긴 국회 회의록을 헌법재판소에...",
+      "url": "https://www.ytn.co.kr/_ln/0101_202612251642199945",
+      "publishedAt": "2026-12-25T16:42:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 조희대 대법원장 탄핵소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": "※ '당신의 제보가 뉴스가 됩니다'",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강조했습니다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "우려를 표했습니다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "전했습니다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-0bebc6c0ba",
+            "a-0add547bdd"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 5,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.714,
+        "slopeBasis": 5,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-7c0907c9c5",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "joins",
+      "title": "\"강경 성명서 없다\" 증언, 증거로 제출…\"주 2~3회 집중심리 요청도\"",
+      "summary": "동시에 비상계엄 당시 강경한 성명서를 마련했었다고 한 조희대 대법원장의 주장을 따지는데 주력할 방침입니다. 박사라 기자입니다. [기자] [조희대/대법원장 (지난 10일) : 당초 사법부는 강경한 내용의 성명서를 마련해...",
+      "url": "https://news.jtbc.co.kr/article/NB12334856?influxDiv=NAVER",
+      "publishedAt": "2026-12-25T19:39:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "국회 측 탄핵소추단",
+          "sourceDetail": "국회",
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "재판을 회피하거나 시간 끌기로 비춰지는 걸 차단하겠다는 겁니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "동시에 비상계엄 당시 강경한 성명서를 마련했었다고 한 조희대 대법원장의…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "조희대",
+          "sourceDetail": "법원",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "노경필",
+          "sourceDetail": "법원",
+          "party": null,
+          "stateBody": true
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": "계엄 반대 성명서가 있었다면 지금까지 밝히지 않을 이유가 없다는 점을 공…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": "국회 측이 전·현직 대법관을 포함해 32명의 증인을 신청한 걸 두고 시간…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": "여론전에도 밀리지 않겠단 입장입니다.",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "역공에 나선",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-0bebc6c0ba",
+            "a-0add547bdd"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.333,
+        "slopeBasis": 1,
+        "excludedFromSlope": 0,
+        "institution": 2
+      }
+    },
+    {
+      "id": "a-3e3c78fda9",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "joongang",
+      "title": "“주2~3회 집중심리 요청”…與, 헌재 심리로 ‘여론 반전’ 노린다",
+      "summary": "대학가에 이어 당내 일각에서도 조희대 대법원장 탄핵소추 철회 요구가 고개를 드는 가운데 더불어민주당은... ‘대법관과 전·현직 법관 등 32명을 증인으로 신청한 게 조 대법원장의 정년 퇴임에 따른 각하를 노린 시간...",
+      "url": "https://www.joongang.co.kr/article/25490838",
+      "publishedAt": "2026-12-25T16:47:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "‘대법관과 전·현직 법관 등 32명을 증인으로 신청한 게 조 대법원장의…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": "대학가의 반발이 전국으로 확산하고 고등학생까지 거리로 나서겠다고 선언했지…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "소추위원단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이용우 대변인",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "김현정 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "이건태 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "지도부 소속 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "김형남 수석부의장",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s15",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s16",
+          "text": "민주당에선 29일 첫 변론준비기일을 시작으로 본격화할 헌재 심리에 기대를…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s17",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "초선 의원",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s18",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "김민석 대표",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "고개를 드는",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "비판이 일자",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "열을 올렸다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "문제 삼은",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "공세도 이어갔다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "단속에 나섰다",
+          "sentenceId": "s10"
+        },
+        {
+          "term": "고삐를 죘다",
+          "sentenceId": "s11"
+        },
+        {
+          "term": "선을 그었다",
+          "sentenceId": "s13"
+        },
+        {
+          "term": "비판했다",
+          "sentenceId": "s14"
+        },
+        {
+          "term": "감지된다",
+          "sentenceId": "s16"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-0bebc6c0ba",
+            "a-0add547bdd"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 9,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.818,
+        "slopeBasis": 9,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-ed66758ea9",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "hani",
+      "title": "국회 조희대 탄핵소추위원단 “헌재에 주 2~3회 집중 심리 요청하겠다”",
+      "summary": "구성된 ‘국회 조희대 대법원장 탄핵소추위원단’(이하 탄핵소추단)이 헌법재판소에 일주일 2~3차례 집중 심리를 요청하기로 했다고 밝혔다. 탄핵소추단 대변인을 맡고 있는 노종면 민주당 의원은 25일 국회 기자회견에서...",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1293706.html",
+      "publishedAt": "2026-12-25T16:16:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "국회 조희대 대법원장 탄핵소추위원단",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "탄핵소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "이렇게 말했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "덧붙였다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "공격한다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "왜곡하는",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "중단돼야 한다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "밝혔다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [
+        {
+          "sourceType": "opp",
+          "description": "야당 인용 없음 (같은 이슈의 다른 기사에는 있습니다)",
+          "foundInArticleIds": [
+            "a-0bebc6c0ba",
+            "a-0add547bdd"
+          ]
+        }
+      ],
+      "metrics": {
+        "camps": {
+          "ruling": 6,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.75,
+        "slopeBasis": 6,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-0add547bdd",
+      "issueId": "auto-20261226-2333-1",
+      "outletId": "khan",
+      "title": "“조희대 12·3 성명 ‘없다고 들어’”…국회 탄핵소추단, 노경필 발언...",
+      "summary": "국회 조희대 대법원장 탄핵소추위원단이 25일 노경필 법원행정처장의 국회 법제사법위원회 답변을 헌법재판소에 증거로 제출하기로 했다. 조 대법원장이 ‘12·3 내란 당시 계엄의 위헌·위법을 지적하는 강경한 내용의...",
+      "url": "https://www.khan.co.kr/article/202612251139001",
+      "publishedAt": "2026-12-25T11:39:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "quote",
+          "sourceType": "opp",
+          "sourceName": "소추단",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "노종면 의원",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "강하게 반발하다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "왜곡하는",
+          "sentenceId": "s12"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 1,
+          "third": 0,
+          "mainOpp": 7,
+          "independent": 0
+        },
+        "slope": -0.75,
+        "slopeSmoothed": -0.6,
+        "slopeBasis": 8,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-61152413fa",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "yna",
+      "title": "한준호, '지만원 옹호' 현수막 논란에 유권해석 전수점검 지시",
+      "summary": "이에 따라 행안부는 그간 지방정부에 회신한 금지광고물 해석 사례 전반을 관계 전문가 등을 통해 전수 점검하고 오류가 확인된 사항은 즉시 정정할 방침이다. 금지광고물 가이드라인에 5·18 민주화운동에 대한 허위사실...",
+      "url": "https://www.yna.co.kr/view/AKR20261226050400530?input=1195m",
+      "publishedAt": "2026-12-26T21:04:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한준호 행정안전부 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "5·18 민주화운동과 관련한 명예훼손 및 허위사실 유포 혐의로 구속된 지…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "긴급 지시했다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "지적에 따른",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "주문했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "하도록 했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "지시했다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "방침이다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "검토한다",
+          "sentenceId": "s8"
+        },
+        {
+          "term": "계획이다",
+          "sentenceId": "s9"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-f49a4b088b",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "newsis",
+      "title": "한준호, '5·18 왜곡' 정당 현수막 논란에 유권해석 전수점검 지시",
+      "summary": "행안부는 정당 현수막의 모욕·비방 등 내용 제한 근거를 마련하고 내용 심의위원회를 설치하는 등의 내용을 담은 옥외광고물법과 정당법 개정안이 조속히 국회를 통과할 수 있도록 협력할 방침이다．",
+      "url": "https://www.newsis.com/view/NISX20261226_0003924475",
+      "publishedAt": "2026-12-26T21:00:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": "행안부가 동일한 문구의 정당 현수막에 대해서도 시기에 따라 금지광고물 해…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "지적도 제기됐다",
+          "sentenceId": "s11"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-86c9f5050a",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "news1",
+      "title": "'지만원 옹호' 현수막 논란…한준호 행안장관, 유권해석 전수 점검 지시",
+      "summary": "이에 따라 행안부는 관계 전문가들과 함께 그간 지방정부에 회신한 금지광고물 유권해석 사례를 전수 점검하고 오류가 확인되면 즉시 정정할 계획이다. 금지광고물 가이드라인에 5·18 민주화운동에 대한 허위사실 유포...",
+      "url": "https://www.news1.kr/local/moi/6399167",
+      "publishedAt": "2026-12-26T21:14:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s14",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-e59e49a21d",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "joins",
+      "title": "'5·18 왜곡' 현수막 허용 논란…JTBC 보도에 행안부 장관 전수점검 지시",
+      "summary": "행안부는 그간 지방정부에 회신한 금지광고물 해석 사례 전반을 관계 전문가 등을 통해 전수 점검할 예정입니다. 금지광고물 가이드라인에 5.18 민주화운동에 대한 허위사실 유포 금지 등을 포함하는 방안도 검토합니다....",
+      "url": "https://news.jtbc.co.kr/article/NB12334949?influxDiv=NAVER",
+      "publishedAt": "2026-12-26T21:38:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한준호 행정안전부 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한준호 행정안전부 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한준호 행정안전부 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-538320399e",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "tvchosun",
+      "title": "[속보] 한준호, '5·18 왜곡·혐오' 현수막 전수점검 긴급 지시",
+      "summary": "행안부는 그간 지방정부에 회신한 금지광고물 해석 사례 전반을 관계 전문가 등을 통해 전수 점검하고 오류가 확인된 사항은 즉시 정정할 방침이다. 금지광고물 가이드라인에 5·18 민주화운동에 대한 허위사실 유포 금지...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690136.html",
+      "publishedAt": "2026-12-26T22:33:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "5·18 민주화운동과 관련한 명예훼손 및 허위사실 유포 혐의로 구속된 지…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "긴급 지시했다",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "지적에 따른 조치다",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "주문했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "전수 점검해",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "즉각 정정하도록 했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "지시했다",
+          "sentenceId": "s5"
+        },
+        {
+          "term": "방침이다",
+          "sentenceId": "s6"
+        },
+        {
+          "term": "검토한다",
+          "sentenceId": "s7"
+        },
+        {
+          "term": "계획이다",
+          "sentenceId": "s8"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 2,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.5,
+        "slopeBasis": 2,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-971bd1cce7",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "joongang",
+      "title": "‘지만원 옹호’ 현수막 논란에…한준호, 유권해석 전수점검 지시",
+      "summary": "5·18 민주화운동 관련 허위사실 유포 금지를 명시하는 방안도 검토한다. 아울러 정당 현수막의 모욕·비방 등 내용 제한 근거를 마련하는 옥외광고물법과 정당법 개정안이 조속히 국회를 통과할 수 있도록 협력할 방침이다.",
+      "url": "https://www.joongang.co.kr/article/25490988",
+      "publishedAt": "2026-12-26T22:27:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": "정당 현수막의 혐오·비방 여부에 대한 행정안전부의 판단 기준이 일관되지…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s12",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s13",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "혼선이 빚어지고 있다는 지적",
+          "sentenceId": "s2"
+        },
+        {
+          "term": "긴급 지시했다",
+          "sentenceId": "s3"
+        },
+        {
+          "term": "주문했다",
+          "sentenceId": "s4"
+        },
+        {
+          "term": "지시했다",
+          "sentenceId": "s5"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-df435cc476",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "khan",
+      "title": "‘지만원 옹호’ 현수막 허용 논란…한준호, 유권해석 전수점검 지시",
+      "summary": "금지광고물 가이드라인에 5·18 민주화운동에 대한 허위사실 유포 금지를 명시하는 방안도 검토하기로 했다. 행안부는 국회에 계류 중인 옥외광고물법과 정당법 개정안이 조속히 통과될 수 있도록 국회와 협력할 계획이다.",
+      "url": "https://www.khan.co.kr/article/202612262126001",
+      "publishedAt": "2026-12-26T21:26:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 3,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.6,
+        "slopeBasis": 3,
+        "excludedFromSlope": 0,
+        "institution": 0
+      }
+    },
+    {
+      "id": "a-487f4777a9",
+      "issueId": "auto-20261226-2334-1",
+      "outletId": "segye",
+      "title": "한준호, ‘5·18 왜곡’ 지만원 옹호 현수막 논란에 유권해석 전수점검...",
+      "summary": "한준호 행정안전부 장관이 24일 오전 서울 종로구 정부서울청사에서 세종청사와 이원으로 열린 임시국무회의에 참석해 있다. 뉴시스 5·18 민주화운동과 관련한 명예훼손 및 허위사실 유포 혐의를 받는 지씨를 옹호하는...",
+      "url": "https://www.segye.com/newsView/20261226504717?OutUrl=naver",
+      "publishedAt": "2026-12-26T21:39:00+09:00",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s2",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한준호 행정안전부 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s3",
+          "text": "5·18 민주화운동과 관련한 명예훼손 및 허위사실 유포 혐의를 받는 지씨…",
+          "type": "opinion",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s4",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s5",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s6",
+          "text": null,
+          "type": "quote",
+          "sourceType": "gov",
+          "sourceName": "한 장관",
+          "sourceDetail": null,
+          "party": "더불어민주당",
+          "stateBody": false
+        },
+        {
+          "id": "s7",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s8",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s9",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s10",
+          "text": null,
+          "type": "fact",
+          "sourceType": null,
+          "sourceName": null,
+          "sourceDetail": null,
+          "party": null,
+          "stateBody": false
+        },
+        {
+          "id": "s11",
+          "text": null,
+          "type": "quote",
+          "sourceType": "etc",
+          "sourceName": "지씨 측",
+          "sourceDetail": "익명(소속 미상)",
+          "party": null,
+          "stateBody": false
+        }
+      ],
+      "framingTerms": [
+        {
+          "term": "논란이 일자",
+          "sentenceId": "s1"
+        },
+        {
+          "term": "혼선이 빚어지고 있다는 지적",
+          "sentenceId": "s3"
+        }
+      ],
+      "missingViewpoints": [],
+      "metrics": {
+        "camps": {
+          "ruling": 4,
+          "third": 0,
+          "mainOpp": 0,
+          "independent": 0
+        },
+        "slope": 1.0,
+        "slopeSmoothed": 0.667,
+        "slopeBasis": 4,
         "excludedFromSlope": 0,
         "institution": 0
       }
