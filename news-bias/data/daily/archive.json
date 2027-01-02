@@ -1746,6 +1746,60 @@
    "date": "2027-01-01",
    "origin": "auto",
    "stance": null
+  },
+  {
+   "id": "auto-20270102-2354-1",
+   "title": "민주 \"청해부대, 호르무즈 진출 아냐\"",
+   "summary": "더불어민주당은 진보 진영의 청해부대 파병 철회 요구에 대해 해적 활동 반경 확대에 따른 구역 조정일 뿐 호르무즈 해협 진출은 아니라고 밝혔다.",
+   "category": "정치",
+   "date": "2027-01-02",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-2356-1",
+   "title": "국회 탄핵소추단, 조희대 대법원장 격려금 반박",
+   "summary": "국회 조희대 대법원장 탄핵소추단은 대법관 격려금 지급의 책임이 법원행정처장에 있다는 조 대법원장 측 주장에 대해 대법원장의 지휘를 받으므로 무관할 수 없다고 반박했다.",
+   "category": "정치",
+   "date": "2027-01-01",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-2357-1",
+   "title": "법원, 성범죄 혐의 고교생 학폭법 징계 취소",
+   "summary": "울산지법은 성폭력처벌법에 따른 별도 처벌 규정이 있는 경우 학교폭력예방법을 적용해 퇴학 등 처분을 할 수 없다고 판결했다. 이에 따라 특수강간 혐의로 수사를 받다 징계를 받은 고등학생들이 낸 처분 취소 소송에서 원고 승소 판결이 내려졌다.",
+   "category": "사회",
+   "date": "2027-01-02",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-2358-1",
+   "title": "대통령 가상 탄핵안에 민주당 반발",
+   "summary": "더불어민주당은 한 야권 인사가 이재명 대통령에 대한 가상의 탄핵소추안을 공개하자 탄핵을 희화화하는 부적절한 행동이라고 비판했다.",
+   "category": "정치",
+   "date": "2027-01-02",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-2359-1",
+   "title": "이정현 검찰총장 후보자 지명",
+   "summary": "이재명 정부의 첫 검찰총장 후보자로 지명된 이정현 공소청 차장검사를 두고 정치권과 법조계에서 공소취소 가능성과 조직 과제를 두고 다양한 평가가 이어지고 있다.",
+   "category": "정치",
+   "date": "2027-01-01",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-0001-1",
+   "title": "이 대통령 떡국 영상 자막 수정 논란",
+   "summary": "주진우 국민의힘 의원은 이재명 대통령의 새해 첫날 떡국 식사 영상에서 20대 국정수행 부정평가 자막이 노출된 후 삭제되었다고 주장했다. 야권은 청년들의 의견을 무시하고 영상만 편집했다고 비판했다.",
+   "category": "정치",
+   "date": "2027-01-02",
+   "origin": "auto",
+   "stance": null
   }
  ],
  "articles": [
@@ -183004,6 +183058,5969 @@
      "sentenceId": "s12"
     }
    ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-da1674d275",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "與 \"청해부대, 우리 상선 보호 역할…호르무즈 진출 전혀 아냐\"",
+   "summary": "김준혁 대변인은 이날 국회 소통관에서 브리핑 뒤 기자들과 만나 \"최근 해적들의 반경이 넓어지고 있기 때문에 (활동) 구역을 확대한 것이지 호르무즈 해협 일대까지 진출하는 것이 전혀 아니다\"라면서 이같이 밝혔다. 그는...",
+   "url": "https://www.yna.co.kr/view/AKR20270102046400001?input=1195m",
+   "publishedAt": "2027-01-02T14:06:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-b7efd57b6f",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "與 \"청해부대, 우리 상선 보호 역할…호르무즈 일대 진출 아냐\"",
+   "summary": "김준혁 민주당 대변인은 이날 국회 소통관 브리핑 이후 기자들과 만나 '진보당에서 (미국의) 이란 공습 재개 이후 청해부대 우회 파병을 철회하라고 주장하고 있다'는 물음에, \"청해부대 파병 관련해 오해의 소지가 명확히...",
+   "url": "https://www.newsis.com/view/NISX20270102_0003932688",
+   "publishedAt": "2027-01-02T14:49:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 민주당 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-3c4d199493",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "민주당 \"청해부대 호르무즈 진출 아냐…우회파병은 오해\"",
+   "summary": "김준혁 민주당 대변인은 이날 국회에서 브리핑 후 기자들과 만나 진보당이 이란 공습 재개 후 청해부대 우회파병 철회를 주장한 것에 대한 입장을 묻는 말에 \"청해부대 파병과 관련해서 오해의 소지가 명확히 있다\"고...",
+   "url": "https://www.news1.kr/politics/assembly/6405666",
+   "publishedAt": "2027-01-02T15:33:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 민주당 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박병언 조국혁신당 선임대변인",
+     "sourceDetail": null,
+     "party": "조국혁신당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박 선임대변인",
+     "sourceDetail": null,
+     "party": "조국혁신당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-36f061aa95",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "민주당 “청해부대, 우리 상선 보호 역할…호르무즈 일대 진출 아냐”",
+   "summary": "더불어민주당이 미국의 이란 공습 재개 이후 진보 성향 야당들이 청해부대 ‘우회 파병’을 중단하라고 촉구한 것과 관련해 청해부대의 역할은 “우리의 상선을 보호하는 것”이라고 일축했습니다. 민주당 김준혁...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754458&ref=A",
+   "publishedAt": "2027-01-02T14:29:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-bba2acb24d",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "민주 \"청해부대, 우리 상선 보호...호르무즈 진출 아냐\"",
+   "summary": "김준혁 대변인은 오늘(2일) 국회에서 기자들과 만나 최근 해적들의 반경이 넓어지고 있어 활동 구역을 확대한 것이지 호르무즈 해협 일대까지 진출하는 것이 전혀 아니라며 이같이 말했습니다. 그러면서 진보당에서 기뢰...",
+   "url": "https://www.ytn.co.kr/_ln/0101_202701021437507704",
+   "publishedAt": "2027-01-02T14:37:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강조했습니다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "말했습니다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "설명했습니다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "덧붙였습니다",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-1c6f05e113",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "與 “청해부대는 우리 상선 보호 역할… 호르무즈 진출 아냐”",
+   "summary": "김준혁 대변인은 이날 오후 국회 소통관에서 기자들과 만나 “최근 해적들의 (활동) 반경이 넓어지고 있기 때문에 (청해부대가 임무) 구역을 확대한 것이지, 호르무즈 해협 일대까지 진출하는 것이 전혀 아니다”라고...",
+   "url": "https://www.chosun.com/politics/assembly/2027/01/02/P4PSKWVPOBFA3JIUCWSKW4EWBE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2027-01-02T15:03:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e4fd10d605",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "donga",
+   "outletName": "동아일보",
+   "title": "청해부대 파병 철회 요구에…與 “우리 상선 보호하는 역할”",
+   "summary": "김준혁 민주당 대변인은 이날 국회 소통관 브리핑 직후 기자들과 만나 ‘진보당이 이란 공습 재개 이후 청해부대 우회 파병 철회를 요구하고 있다’는 질문에 “청해부대 파병과 관련해 오해의 소지가 명확히 있다”며...",
+   "url": "https://www.donga.com/news/Politics/article/all/20270102/135305318/1",
+   "publishedAt": "2027-01-02T15:58:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박병언 선임대변인",
+     "sourceDetail": null,
+     "party": "조국혁신당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박병언 선임대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "기만적",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "꼼수",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-99ecc216bf",
+   "issueId": "auto-20270102-2354-1",
+   "outletId": "khan",
+   "outletName": "경향신문",
+   "title": "민주 “청해부대, 호르무즈 진출 안해···우회 파병 아니야”",
+   "summary": "김준혁 대변인은 이날 국회 소통관에서 브리핑 뒤 기자들과 만나 “최근 해적들의 반경이 넓어지고 잇기... 이 대변인은 지난달 말 국회 본회의를 통과한 ‘청해부대 파견연장 수정 동의안’을 두고 “꼼수·우회 파병”...",
+   "url": "https://weekly.khan.co.kr/article/202701021414001",
+   "publishedAt": "2027-01-02T14:14:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": "도널드 트럼프 미국 대통령의 이란 공습 재개를 계기로 진보당 등 진보 진…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-ebecc0a0ef",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "탄핵소추단 \"법원행정처장은 대법원장 지휘받아…격려금 무관 주장은 궤...",
+   "summary": "국회 조희대 대법원장 탄핵소추단은 1일 '대법관 격려금' 지급 관련 의혹에 대한 조 대법원장 측 해명에 대해 \"법원행정처장이 예산 집행의 책임자이므로 조 대법원장이 격려금 지급과 무관하다는 주장은 이 사건의 본질에...",
+   "url": "https://www.news1.kr/politics/assembly/6405308",
+   "publishedAt": "2027-01-01T13:41:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 조희대 대법원장 탄핵소추단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반박했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "말했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "공개하는 등",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "주장하며",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "반박했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "재반박했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "꼬집었다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "비꼬았다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "말했다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e62800b855",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "국회 탄핵소추단 “격려금 지급, 대법원장과 무관하다는 주장은 궤변”",
+   "summary": "국회 조희대 대법원장 탄핵소추단은 ‘대법관 격려금 지급은 대법원장과 무관하다’는 조 대법원장 측 주장은 ‘궤변’이라고 반박했습니다. 국회 탄핵소추단 소속 더불어민주당 김기표 의원은 오늘(1일) 국회...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754061&ref=A",
+   "publishedAt": "2027-01-01T15:05:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "노경필 법원행정처장",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "왜곡한다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-07c27c182b",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "sbs",
+   "outletName": "SBS",
+   "title": "국회 탄핵소추단 \"조희대 측 '격려금 무관' 주장은 궤변\"",
+   "summary": "▲ 더불어민주당 김기표 의원 국회 조희대 대법원장 탄핵소추위원단이 탄핵소추 사유 중 하나인 '대법관... 탄핵소추위원단 소속 김기표 민주당 의원은 오늘(1일) 국회에서 기자회견을 열고 \"국가재정법 어디에도...",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919675&plink=ORI&cooper=NAVER",
+   "publishedAt": "2027-01-01T17:36:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "국회 조희대 대법원장 탄핵소추위원단",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "탄핵소추단",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했습니다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "반박했습니다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "비판했습니다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "덧붙였습니다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-dc93632eb1",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "\"격려금 무관 주장 궤변\" vs \"지급 주체 될 수 없어\"",
+   "summary": "새해에도 조희대 대법원장의 탄핵소추 사유를 둘러싸고 국회 소추단과 조 대법원장 측 사이 장외 공방이 계속됐습니다. 초유의 대법원장 탄핵 국면에서의 헌재와 사법부 신년사도 눈길을 끌었습니다. 배민혁 기자가...",
+   "url": "https://www.ytn.co.kr/_ln/0103_202701012213323110",
+   "publishedAt": "2027-01-01T22:13:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "국회 탄핵소추단",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대리인단 관계자",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대리인단 관계자",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": "4일 열릴 새해 첫 헌법재판소 전체 재판관회의를 앞두고, 직무정지 효력을…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "김상환",
+     "sourceDetail": "헌법재판소",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "천대엽 대법원장 권한대행",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "천대엽 대법원장 권한대행",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "규정하며",
+     "sentenceId": "s13"
+    },
+    {
+     "term": "요구했습니다",
+     "sentenceId": "s13"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5476fb2ea3",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "donga",
+   "outletName": "동아일보",
+   "title": "“격려금과 무관” 曺측 주장에…탄핵소추단 “법원행정처가 누구 지휘...",
+   "summary": "국회 조희대 대법원장 탄핵소추단이 1일 ‘대법관 격려금’ 지급 관련 의혹에 대한 조 대법원장 측 해명에 대해 “법원행정처장이 예산 집행의 책임자이므로 조 대법원장이 격려금 지급과 무관하다는 주장은 이 사건의...",
+   "url": "https://www.donga.com/news/Politics/article/all/20270101/135302659/1",
+   "publishedAt": "2027-01-01T15:33:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 조희대 대법원장 탄핵소추단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "주장하며",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "반박했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "꼬집었다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-e2cea3d3ff",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "khan",
+   "outletName": "경향신문",
+   "title": "민주당 “조희대 측, 국가재정법을 방탄막으로…법원행정처장 뒤에 숨지...",
+   "summary": "더불어민주당은 2일 대법관 격려금 지급 주체가 법원행정처장이라는 조희대 대법원장 측 주장에 대해 “나랏돈을 바르게 쓰라고 만든 법을 ‘조희대 방탄법’으로 둔갑시킨 궤변”이라고 비판했다. 이용우 민주당...",
+   "url": "https://www.khan.co.kr/article/202701020853001",
+   "publishedAt": "2027-01-02T08:53:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이용우 민주당 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측 대리인단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "궤변",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "비겁함",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "황당한",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "비겁한",
+     "sentenceId": "s13"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6d4380dd50",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "조희대 탄핵소추단 “曺측 ‘격려금 무관’ 주장은 궤변”",
+   "summary": "더불어민주당 주도로 구성된 국회 조희대 대법원장 탄핵소추위원단(탄핵소추단)은 1일 탄핵 소추사유 중... 탄핵소추단 법률대변인을 맡은 김기표 민주당 의원은 이날 국회에서 기자회견을 열고 “국가재정법 어디에도...",
+   "url": "https://www.munhwa.com/article/11642805?ref=naver",
+   "publishedAt": "2027-01-02T21:30:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "국회 조희대 대법원장 탄핵소추위원단",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "탄핵소추단",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-0ca34620c9",
+   "issueId": "auto-20270102-2356-1",
+   "outletId": "mk",
+   "outletName": "매일경제",
+   "title": "탄핵소추단 “대법원장 지휘받는 법원행정처장…격려금 무관 주장은 궤...",
+   "summary": "국회 조희대 대법원장 탄핵소추단은 1일 ‘대법관 격려금’ 지급 관련 의혹에 대한 조 대법원장 측 해명에 대해 “법원행정처장이 예산 집행의 책임자이므로 조 대법원장이 격려금 지급과 무관하다는 주장은 이 사건의...",
+   "url": "https://www.mk.co.kr/article/12247694",
+   "publishedAt": "2027-01-01T14:02:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "국회 조희대 대법원장 탄핵소추단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김기표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "궤변",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "주장해 왔다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "반박했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "재반박했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "꼬집었다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "비꼬았다",
+     "sentenceId": "s10"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-28fd534270",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "성범죄 혐의 고교생 퇴학시켰더니…법원 \"징계 위법\" 판결 논란",
+   "summary": "성폭력 범죄를 저질러 수사를 받고 있는 고등학생들에게 학교폭력예방법에 따른 퇴학 등의 처분을 할 수 없다는 법원 판결이 나왔다. 2일 법조계에 따르면 최근 울산지법 행정1부(부장판사 송재윤)는 특수강간 혐의 등으로...",
+   "url": "https://www.newsis.com/view/NISX20270102_0003932717",
+   "publishedAt": "2027-01-02T15:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "학생들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": "그러나 이번 판결과 관련해 법조계 일각에서는 형사처벌 절차와 학교폭력대책…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "지적이 나오고 있다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-d5e0d746f3",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "특수강간 혐의 고교생 퇴학시켰는데…법원 \"처분 위법\"",
+   "summary": "특수강간 등 성폭력처벌법 위반 혐의로 수사를 받고 있는 학생에게 학교폭력예방법에 따른 퇴학 등 처분을 일절 할 수 없다는 판결이 나왔다. 재판부가 \"학교폭력예방법상 성폭력은 다른 법률의 규정이 있는 경우...",
+   "url": "https://www.news1.kr/local/ulsan/6405566",
+   "publishedAt": "2027-01-02T11:02:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "법조계 일각",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "학교폭력 사건 전문 변호사들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "학교폭력 사건 전문 변호사들",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-f3fb04da72",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "ichannela",
+   "outletName": "채널A",
+   "title": "특수강간 혐의인데 ‘퇴학 취소’…고교생 승소한 까닭은?",
+   "summary": "관할 교육지원청을 상대로 낸 처분 취소 소송에서 학생 측의 손을 들어줬습니다. 재판부는 학교폭력예방법의... 위한 교육적·선도적 조치를 전혀 할 수 없다고 지적했습니다. 이들은 교육청이 상급심에서 1심 판결을...",
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567160",
+   "publishedAt": "2027-01-02T14:37:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "학교폭력 전문 변호사들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "주장했습니다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-0420c3b39e",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "특수강간 혐의 고교생 퇴학 처분에... 법원은 ‘위법’ 판결",
+   "summary": "없다는 법원 판결이 나왔다. 울산지법 행정1부(재판장 송재윤)는 특수강간 혐의 등으로 퇴학 처분을 받은 고교생 A군과 같은 혐의로 출석 정지 5일 등 처분을 받은 고교생 B군이 관할 교육지원청을 상대로 낸 처분 취소...",
+   "url": "https://www.chosun.com/national/incident/2027/01/02/XWALPZ2ERNFOZN2IHXIMBV3YKU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2027-01-02T18:04:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "학생 측",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-7464435b83",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "joongang",
+   "outletName": "중앙일보",
+   "title": "‘특수 강간’ 고교생 퇴학시켰는데…법원 “처분 위법” 퇴학 취소",
+   "summary": "특수강간 혐의로 수사를 받고 있는 학생에게 학교폭력예방법에 따른 퇴학 등 처분을 할 수 없다는 법원 판결이 나왔다. 2일 법조계에 따르면 울산지법 행정1부는 최근 특수강간 혐의 등으로 수사를 받아 퇴학 처분을 받은...",
+   "url": "https://www.joongang.co.kr/article/25492827",
+   "publishedAt": "2027-01-02T13:12:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "학생들",
+     "sourceDetail": "학생·단체",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": "이번 판결과 관련해 법조계 일각에서는 형사처벌 절차와 학교폭력대책심의위원…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "학교폭력 사건 전문 변호사들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "주장했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "지적이 나온다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-968c8285ea",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "donga",
+   "outletName": "동아일보",
+   "title": "‘특수강간’ 고교생 퇴학시켰더니…법원이 ‘퇴학 취소’ 판결",
+   "summary": "퇴학시키자 법원이 이를 취소시켰다. 성폭력은 형사처벌이나 소년보호처분을 정한 법이 따로 있기 때문에 학교폭력예방법으로는 징계할 수 없다는 것이다. 법리적으로는 법원의 논리가 맞을 수 있지만, 이 학생을 그대로...",
+   "url": "https://www.donga.com/news/Society/article/all/20270102/135305108/1",
+   "publishedAt": "2027-01-02T11:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "법원",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "법리적으로는 법원의 논리가 맞을 수 있지만, 이 학생을 그대로 학교에 두…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "학생 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": "하지만 법조계에선 우려 목소리가 나온다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "법조계",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "주장했다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "판시했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "지적이 나온다",
+     "sentenceId": "s14"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-79c1574392",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "특수강간 고교생, 퇴학 처분에 “취소” 소송 승소…법원 “학폭법 적용...",
+   "summary": "법원이 성폭력처벌법에 따른 별도 처벌 규정이 존재한다면 학교폭력예방법을 적용할 수 없다는 학생 측 주장을 받아들인 것이다. 2일 법조계에 따르면 울산지법 행정1부(부장 송재윤)는 최근 특수강간 등 혐의로 수사를...",
+   "url": "https://www.seoul.co.kr/news/society/law/2027/01/02/20270102500012?wlog_tag3=naver",
+   "publishedAt": "2027-01-02T12:15:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "학생들",
+     "sourceDetail": "학생·단체",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "학생들 측",
+     "sourceDetail": "학생·단체",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "학교폭력 전문 변호사들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "이들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "quote",
+     "sourceType": "expert",
+     "sourceName": "이들은",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": "\"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\"",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": "Q.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": "기사를 끝까지 읽으셨나요?",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": "이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s23",
+     "text": "법원이 학생들의 징계 처분을 취소한 핵심 근거는?",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "주장했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "항변했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s16"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s18"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-62ecd542ce",
+   "issueId": "auto-20270102-2357-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "특수강간 혐의로 퇴학→법원이 처분 취소 판결..이유는?",
+   "summary": "성폭력 범죄를 저질러 수사를 받고 있는 고등학생들에게 학교폭력예방법에 따른 퇴학 등의 처분을 할 수 없다는 법원 판결이 나왔다. 게티이미지코리아. 2일 법조계에 따르면 최근 울산지법 행정1부(부장판사 송재윤)는...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01462886648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2027-01-02T16:26:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "재판부",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-3eef3990f8",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "與, 보수野 '가상 李대통령 탄핵안'에 \"매우 부적절\" 비판",
+   "summary": "더불어민주당은 2일 한 보수 야권 인사가 이재명 대통령 탄핵소추안을 가상으로 작성·공개하자 \"탄핵은 희화화의 대상이 아니다\"라며 맹비난했다. 김준혁 대변인은 이날 논평을 통해 개혁신당을 탈당한 김정철 변호사가...",
+   "url": "https://www.yna.co.kr/view/AKR20270102068100001?input=1195m",
+   "publishedAt": "2027-01-02T19:50:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 변호사",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "맹비난했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "경고했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s8"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-937491c200",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "與, '李대통령 가상 탄핵소추안'에 \"매우 부적절, 엄중 경고\"",
+   "summary": "하자, 국회 출석 요구 불응 및 증인 선서·증언 거부, 대법관 격려금 및 업무추진비 위법 집행 등 여섯 가지 소추사유가 담겨 있다\"고 했다. 그러면서 \"이에 대한 반박이 있다면 각각의 사실 관계와 증거, 법리를 가지고...",
+   "url": "https://www.newsis.com/view/NISX20270102_0003932707",
+   "publishedAt": "2027-01-02T15:34:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-45eb6eb890",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "민주, '가상 대통령 탄핵안'에 발끈…\"탄핵은 희화화 대상 아냐\"",
+   "summary": "탄핵 사유로는 '대통령실 특수활동비를 이용한 위로금 및 격려금 지급'을 들었다. 그는 개혁신당 법률자문위원장, 최고위원을 지냈고 지난해 지방선거에서 서울시장에 출마하는 등 개혁신당의 핵심 인물이었으나 지난해...",
+   "url": "https://www.news1.kr/politics/assembly/6405673",
+   "publishedAt": "2027-01-02T15:52:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "반발했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "경고했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "말했다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s8"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-7f30e2226c",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "민주당, 이 대통령 ‘가상 탄핵소추안’ 공개에 “탄핵은 희화화 대상 ...",
+   "summary": "더불어민주당은 한 보수 야권 인사가 이재명 대통령에 대한 가상의 탄핵소추안을 작성해 공개하자 “탄핵은 희화화의 대상이 아니다”라며 강하게 비판했습니다. 민주당 김준혁 대변인은 오늘(2일) 논평을 통해 개혁신당을...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754532&ref=A",
+   "publishedAt": "2027-01-02T20:13:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 전 최고위원",
+     "sourceDetail": null,
+     "party": "개혁신당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "매우 부적절한 행동",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "강력히 경고한다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-046042c2b7",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "민주, '대통령 가상 탄핵소추안'에 \"매우 부적절·엄중 경고\"",
+   "summary": "더불어민주당은 김정철 전 개혁신당 최고위원이 가상의 탄핵소추안까지 공개하며, 대통령 탄핵을 거론하자, 탄핵은 희화화의 대상이 아니라며 강하게 반발했습니다. 김준혁 대변인은 오늘(2일) 서면 논평에서 대통령...",
+   "url": "https://www.ytn.co.kr/_ln/0101_202701021630218169",
+   "publishedAt": "2027-01-02T16:30:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강하게 반발했습니다",
+     "sentenceId": "s1"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-564c6082b1",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "李대통령 '가상 탄핵소추'에 與 발끈…\"탄핵 희화화\" 경고",
+   "summary": "앞서 김 전 최고위원은 오늘 SNS에 '조 대법원장 탄핵소추안의 판단 기준을 적용한 (이 대통령의) 가상 소추안'을 공개했다. 탄핵 사유로는 '대통령실 특수활동비를 이용한 위로금 및 격려금 지급'을 들었다.",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290089.html",
+   "publishedAt": "2027-01-02T17:23:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-74503de779",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "donga",
+   "outletName": "동아일보",
+   "title": "‘李 가상 탄핵안’에 與 발칵…“최후 수단인데 대통령을 희화화”",
+   "summary": "게시글을 보면 민주당의 탄핵소추안 중 조희대 대법원장 격려금·업무추진비 위법 진행 사안을 끌어와 ‘대통령실 특수활동비가 본래 목적을 벗어난 것이라면 국가재정법 제 45조에 위반되는 예산 집행’이라는 취지로...",
+   "url": "https://www.donga.com/news/Politics/article/all/20270102/135305403/1",
+   "publishedAt": "2027-01-02T18:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "더불어민주당",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 전 최고위원",
+     "sourceDetail": null,
+     "party": "개혁신당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 전 최고위원",
+     "sourceDetail": null,
+     "party": "개혁신당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-ffc88392ea",
+   "issueId": "auto-20270102-2358-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "與, ‘가상 대통령 탄핵안’에 “엄중 경고…탄핵은 희화화 대상 아냐”",
+   "summary": "구체적으로는 대통령실이 특수활동비를 이용해 위로금과 격려금을 지급한 사안을 탄핵 사유로 제시했다. 대통령실이 2025년 6월부터 12월까지 위로와 격려 명목으로 집행한 특수활동비 2억 6727만원을 문제 삼은 것이다. 김...",
+   "url": "https://www.seoul.co.kr/news/politics/2027/01/02/20270102500024?wlog_tag3=naver",
+   "publishedAt": "2027-01-02T18:25:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김준혁 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전은수 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "전 원내대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김정철 전 최고위원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "김 전 최고위원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강하게 반발했다",
+     "sentenceId": "s1"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-a4c5244534",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "현직 검사 “이정현, 공소취소 의사 있어도 못할 것”",
+   "summary": "현직 검사가 공소청 초대 검찰총장 후보자로 지명된 이정현 검찰총장 직무대행에 대해 이재명 대통령 관련 형사사건의 공소취소 의사는 있지만 하지 못할 것이라는 글을 남겼다. 공봉숙 서울광역공소청 검사는 지난달...",
+   "url": "https://www.chosun.com/national/court_law/2027/01/01/DRSUTHXLLZCKPE7R2SWWNTUSFI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2027-01-01T13:31:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공봉숙 서울광역공소청 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "논란을 불렀다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "회의적으로",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-627496a143",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "joongang",
+   "outletName": "중앙일보",
+   "title": "역대급 업무량에 조직 사기 최악…새 검찰총장 앞에 놓인 과제",
+   "summary": "이재명 정부의 첫 검찰총장 후보자로 지명된 이정현(58·사법연수원 27기) 검찰총장 직무대행 겸 공소청 차장검사 눈앞에 현안 과제가 산더미다. 이 대통령은 검사의 직접수사권이 사라진 2026년 12월 30일 이 차장검사를...",
+   "url": "https://www.joongang.co.kr/article/25492789",
+   "publishedAt": "2027-01-02T07:00:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": "새 검찰총장이 맞닥뜨릴 첫 현안은 공소청 조직 안정이다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "현직 공소청 부장검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": "인력이 줄어들면서 각 구성원이 짊어지는 업무 부담은 더 커졌다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": "인력 이탈로 처리해야 할 사건이 쌓이면서 사기가 저하되는 악순환이 나타나…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "서정민 법무부 차관",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": "개정 형사소송법 시행 이후 벌어진 형사절차 혼란도 신임 검찰총장이 해결해…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공소청 관계자",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": "중대범죄수사청 등 다른 기관과 입장 차이에 따른 혼란도 이어지고 있다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "공정거래 사건 관계자",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": "정치권에서 제기하는 이 대통령 형사사건에 대한 공소 취소 의구심은 신임…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정점식 원내대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 후보자",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "저하되는",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-23e8bec2a5",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "segye",
+   "outletName": "세계일보",
+   "title": "“권력에 ‘NO’ 할 강직함 필요”… 이정현 검찰총장 후보 지명에 잇단...",
+   "summary": "이재명정부 첫 검찰총장이자 초대 공소청 수장으로 지명된 이정현 검찰총장 후보자(검찰총장 직무대행)의 인사청문회를 앞두고 조직 내부에서 반발하는 목소리가 잇따라 터져나오고 있다. 이재명 대통령 관련 사건의...",
+   "url": "https://www.segye.com/newsView/20270101506309?OutUrl=naver",
+   "publishedAt": "2027-01-01T21:02:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "이재명 대통령 관련 사건의 공소취소 가능성을 둘러싼 논란이 끊이지 않는…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "강백신",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "강백신",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "강백신",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "장진영",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "장진영",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "장진영",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공봉숙",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이정현",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이정현",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": "국회 인사청문회는 이달 초·중순 열릴 것으로 전망된다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "우려하는",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "꼬집었다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "밝혔다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "일갈했다",
+     "sentenceId": "s12"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-135f9a527a",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "kmib",
+   "outletName": "국민일보",
+   "title": "현직 검사 “이정현 총장 후보자, 공소취소 의사 있지만…”",
+   "summary": "현직 검사가 이재명정부 첫 검찰총장 후보자로 지명된 이정현(58·사법연수원 27기) 검찰총장 직무대행에 대해 “이재명 대통령 사건에 대한 공소취소를 할 주관적인 의사와 능력은 있지만, 객관적 여건이 갖춰지지 않아 할...",
+   "url": "https://www.kmib.co.kr/article/20270101500214",
+   "publishedAt": "2027-01-01T14:23:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "현직 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "조응천 전 의원",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "강수를 뒀다",
+     "sentenceId": "s13"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5c314bf7d5",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "현직 검사 “이정현 후보자, 공소취소 의지 있어도 실행 못할 것”",
+   "summary": "이정현 검찰총장 후보자가 이재명 대통령 관련 사건의 공소를 취소할 의사가 있더라도 실제 실행에 옮기기는 어려울 것이라는 현직 검사의 주장이 나왔다. 공소 취소의 명분을 확보하기 어려운 데다 일선 검사들의 반발과...",
+   "url": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500103?wlog_tag3=naver",
+   "publishedAt": "2027-01-01T14:07:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "현직 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": "공소 취소의 명분을 확보하기 어려운 데다 일선 검사들의 반발과 정치적 부…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공봉숙 서울고검 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-98af01d894",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "hankyung",
+   "outletName": "한국경제",
+   "title": "현직검사, 이정현 검찰총장 지명에 \"공소취소 여건 안 돼…걱정 안 해\"",
+   "summary": "이정현 검찰총장 후보자의 공소취소 여부보다 개별 사건의 처리 방향과 상소 여부에 정치적 고려가 작용할... 이재명 대통령이 이 후보자를 공소청의 첫 검찰총장 후보자로 지명한 다음 날이다. 야권은 이 후보자가 이...",
+   "url": "https://www.hankyung.com/article/2027010153017",
+   "publishedAt": "2027-01-01T17:57:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "현직 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "이 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공봉숙 서울광역공소청 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "야권",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 후보자",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "공 검사",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s23",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 후보자",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s24",
+     "text": "이 후보자에 대한 국회 인사청문회는 이달 초중순 열릴 것으로 전망된다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s25",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2ca5ce1b3a",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "nocutnews",
+   "outletName": "노컷뉴스",
+   "title": "현직 검사 \"이정현, 하고 싶어도 공소취소 못할 것…여건 안돼\"",
+   "summary": "이재명 정부 초대 검찰총장 후보자로 지명된 이정현 공소청 차장검사를 둘러싸고 '이 대통령의 형사 사건의... 그랬던 그가 검찰총장 후보자로 지명되자 이 대통령 사건 공소 취소를 위한 인사 아니냐는 우려가 크게 일고...",
+   "url": "https://www.nocutnews.co.kr/news/6630098?utm_source=naver&utm_medium=article&utm_campaign=20270101150152",
+   "publishedAt": "2027-01-01T15:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "현직 검사",
+     "sourceDetail": "검찰",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "그랬던 그가 검찰총장 후보자로 지명되자 이 대통령 사건 공소 취소를 위한…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공봉숙 검사",
+     "sourceDetail": "검찰",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공 검사",
+     "sourceDetail": "검찰",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "공 검사",
+     "sourceDetail": "검찰",
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "그",
+     "sourceDetail": "검찰",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "크게 비판해왔다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "우려가 크게 일고 있다",
+     "sentenceId": "s3"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5bb78c6db5",
+   "issueId": "auto-20270102-2359-1",
+   "outletId": "yonhapnewstv",
+   "outletName": "연합뉴스TV",
+   "title": "수사권 없는 첫 검찰총장…'공소취소·조직안정' 과제 산적",
+   "summary": "이재명 정부 첫 검찰총장 후보자로 지명된 이정현 검찰총장 직무대행이 인사청문회 준비에 돌입했습니다. 수사권 없는 검찰의 첫 수장으로, 공소청의 안정적인 정착 등 풀어야 할 과제가 적지 않습니다. 한채희 기자가...",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20270102143019yFy",
+   "publishedAt": "2027-01-02T14:31:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "수사권 없는 검찰의 첫 수장으로, 공소청의 안정적인 정착 등 풀어야 할…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": "이정현 검찰총장 후보자가 인사청문회를 거쳐 최종적으로 임명된다면 풀어야…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": "인력 재배치를 통해 업무 부담을 해소하는 것은 물론, 달라진 조직의 역할…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": "중대범죄수사청, 경찰과의 협력도 핵심 과제입니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": "공소청이 직접 보완수사를 할 수 없는 상황에서 수사기관의 보완수사 이행과…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": "이 후보자가 과거 검찰의 수사 방식을 공개적으로 비판해 온 만큼, 기존…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이정현 검찰총장 후보자",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이정현 검찰총장 후보자",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": "일각에서는 이번 인선의 정치적 배경을 의심하는 목소리가 나오는 만큼, 이…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-8af9cc3fd7",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "'떡국 조찬' 李 대통령 뒤편 TV에 \"국정수행 잘못\" 자막…주진우 \"영상 ...",
+   "summary": "주진우 국민의힘 의원이 새해 첫날 올라온 이재명 대통령 영상이 일부 편집됐다고 2일 주장했다. 주 의원은 이날 페이스북을 통해 유튜브 '이재명tv'에 올라온 영상 캡처 2개를 올렸다. 주 의원은 \"이재명 대통령이...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290066.html",
+   "publishedAt": "2027-01-02T15:01:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 국민의힘 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-1c2fdb41b3",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "떡국 먹는 李대통령 뒤로 '20대 부정평가 85.4%'…다시 보니 어디 갔지?",
+   "summary": "주진우 국민의힘 의원은 \"영상만 편집하면 다인가\"라며 국정 운영 기조의 전환을 촉구했다. 이 대통령의 공식 유튜브 채널에는 지난 1일 '새해 첫날 떡만둣국'이라는 제목의 영상이 올라왔다. 영상에는 이 대통령이...",
+   "url": "https://weekly.chosun.com/news/articleView.html?idxno=61324",
+   "publishedAt": "2027-01-02T22:26:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": "영상 댓글창에도 “지지율 자막 왜 삭제했나” “티비 자르고 재업” 등 편…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "논란이 일고 있다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s9"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s10"
+    },
+    {
+     "term": "지적했다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-a319a59446",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재...",
+   "summary": "주진우 국민의힘 의원은 2일 페이스북에 ‘이재명, 20대 85.4% 국정수행 잘못 알고도 모른 척, 청년 무시하는 것’이라는 제목의 글을 올려 이 대통령의 유튜브 영상 수정 전후 화면을 공개했다. 앞서 이 대통령의 공식...",
+   "url": "https://www.munhwa.com/article/11642779?ref=naver",
+   "publishedAt": "2027-01-02T14:47:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "대학가를 중심으로 확산하는 조희대 대법원장 탄핵 반대 움직임에 침묵해 온…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "논란이 일고 있다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "비판이 나온다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s8"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s9"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-ccf2a6861d",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "kyeonggi",
+   "outletName": "경기일보",
+   "title": "주진우 “20대 85% 부정평가 노출 뒤 수정”..., 李대통령 ‘떡국 영상’...",
+   "summary": "주진우 국민의힘 의원은 2일 자신의 페이스북에 ‘이재명, 20대 85.4% 국정수행 잘못 알고도 모른 척, 청년 무시하는 것’이라는 제목의 글을 올리고 이 대통령의 유튜브 영상 수정 전후 화면을 공개했다. 앞서 이...",
+   "url": "https://www.kyeonggi.com/article/20270102580101",
+   "publishedAt": "2027-01-02T18:18:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "익명(소속 미상)",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했다",
+     "sentenceId": "s7"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s8"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-dffa7e57d1",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "dailian",
+   "outletName": "데일리안",
+   "title": "주진우 \"떡국 먹는 李 뒤편 TV에 '20대 부정평가 85.4%'\"…영상은 결국 ...",
+   "summary": "주진우 국민의힘 의원은 2일 페이스북을 통해 \"이 대통령이 떡국을 먹는 영상을 올렸는데, 뒤편 TV에는 '20대 청년의 85.4%가 국정 수행 잘못한다'고 답한 여론조사 결과 자막이 나왔다\"며 \"뒤늦게 아차 싶었는지, 떡국...",
+   "url": "https://www.dailian.co.kr/news/view/1734891/?sc=Naver",
+   "publishedAt": "2027-01-02T14:32:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "야당에선 해당 부분이 현재 편집됐다는 주장과 함께, 일방적인 국정 운영의…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 국민의힘 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "일방적인",
+     "sentenceId": "s3"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-306ee6e524",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "jnilbo",
+   "outletName": "전남일보",
+   "title": "이재명 대통령 새해 식사 영상 논란…주진우 \"부정평가 자막 가렸다\"",
+   "summary": "주진우 국민의힘 의원은 2일 이재명 대통령의 공식 유튜브 채널에 게시된 새해 식사 영상이 국정수행 부정평가 관련 TV 자막을 가리는 방식으로 수정됐다고 비판했다. 주 의원은 페이스북에서 편집 전후 화면을...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102636",
+   "publishedAt": "2027-01-02T18:25:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 국민의힘 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "요구했다",
+     "sentenceId": "s7"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-9acb0c0823",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "newdaily",
+   "outletName": "뉴데일리",
+   "title": "李 떡국 영상서 '20대 85.4% 부정평가' 자막 삭제 후 재게시 논란",
+   "summary": "주진우 국민의힘 의원은 2일 페이스북에 '이재명, 20대 85.4% 국정수행 잘못 알고도 모른 척, 청년 무시하는 것... 이 대통령은 대선 후보 시절인 2021년 12월 29일 채널A에 출연해 국민의힘이 공개한 김 전 처장과의 해외 출장...",
+   "url": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250043.html",
+   "publishedAt": "2027-01-02T16:12:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "이를 두고 이 대통령에게 불리한 여론을 감추려한 것 아니냐는 의혹이 제기…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": "이번 영상 역시 화면 확대로 여론조사 결과가 담긴 부분이 잘렸다는 점에서…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이재명",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s14",
+     "text": "이 대통령이 대학가와 청년층을 중심으로 거세지는 조희대 대법원장 탄핵 반…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "논란에 휩싸였다",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "의혹이 제기됐다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "지적이다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "비판도 일고 있다",
+     "sentenceId": "s14"
+    },
+    {
+     "term": "질타하고",
+     "sentenceId": "s15"
+    },
+    {
+     "term": "무시하고",
+     "sentenceId": "s15"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s15"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-18dad08f52",
+   "issueId": "auto-20270102-0001-1",
+   "outletId": "wikitree",
+   "outletName": "위키트리",
+   "title": "이 대통령 '떡국 영상' 빈축…'20대 85.4% 국정수행 잘못' 뉴스 자막 삭...",
+   "summary": "4%에 달한다는 여론조사 결과 자막이 노출되자 해당 부분을 삭제한 영상이 다시 게시됐다고 주진우 국민의... 그러면서 이 대통령의 유튜브 채널인 '이재명tv'의 영상 수정 전후 캡처 이미지를 공개했다.주진우 국민의힘...",
+   "url": "https://www.wikitree.co.kr/articles/1188441",
+   "publishedAt": "2027-01-02T16:20:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대통령",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "이 대통령",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s23",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s24",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s25",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s27",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "주진우 의원",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [],
    "analyzedBy": "gemini-3.5-flash-lite"
   }
  ]
