@@ -1678,6 +1678,74 @@
    "date": "2027-01-01",
    "origin": "auto",
    "stance": null
+  },
+  {
+   "id": "auto-20270102-1159-1",
+   "title": "진보당, 미국의 이란 공습 규탄 및 청해부대 파병 중단 촉구",
+   "summary": "진보당은 2일 미국과 이스라엘의 이란 공습을 규탄하며 정부에 청해부대 확대 배치 중단과 파병 계획 전면 재검토를 촉구했다.",
+   "category": "정치",
+   "date": "2027-01-02",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-1200-1",
+   "title": "공소청, '디넷' 운영 종료하고 엔디파스로 이관",
+   "summary": "공소청이 별건 수사 우려 등이 제기돼 온 디지털증거관리시스템(디넷) 운영을 종료하고, 신규 증거 관리를 엔디파스로 이관했다.",
+   "category": "사회",
+   "date": "2027-01-01",
+   "origin": "auto",
+   "stance": {
+    "common": "두 진영 모두 공소청의 디넷 운영 종료 사실을 언급한다.",
+    "diff": null,
+    "sources": [
+     "연합뉴스",
+     "뉴시스",
+     "뉴스1",
+     "YTN",
+     "조선일보",
+     "경향신문",
+     "한국일보",
+     "서울신문"
+    ],
+    "by": "ai"
+   }
+  },
+  {
+   "id": "auto-20270102-1202-1",
+   "title": "더불어민주당 김민석 대표, 초과세수 국민배당 추진",
+   "summary": "김민석 더불어민주당 대표가 새해 첫날 반도체 호황에 따른 초과세수 일부를 국민에게 돌려주는 '국민배당'과 'K-보너스' 구상을 지속해서 추진하겠다고 밝혔다. 그러나 여론조사에서는 해당 정책에 대한 반대 의견이 우세한 것으로 나타났다.",
+   "category": "정치",
+   "date": "2027-01-01",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-1203-1",
+   "title": "여야 지도부, 신년 인사회 개최",
+   "summary": "더불어민주당 김민석 대표가 새해 첫날 신년 인사회에서 대법원장 탄핵을 통한 민주주의 정립을 강조했다.",
+   "category": "정치",
+   "date": "2027-01-01",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-1204-1",
+   "title": "박지원 의원, 조희대 대법원장 탄핵 인용 촉구",
+   "summary": "박지원 더불어민주당 의원은 소셜미디어를 통해 조희대 대법원장 탄핵 인용에 당력이 매진해야 한다고 밝혔다. 이어 이재명 정부의 성공과 정권 재창출을 강조하며 당내 결속을 당부했다.",
+   "category": "정치",
+   "date": "2027-01-02",
+   "origin": "auto",
+   "stance": null
+  },
+  {
+   "id": "auto-20270102-1205-1",
+   "title": "행안부 홈페이지 한준호 장관 학력 오류 사과",
+   "summary": "행정안전부가 공식 홈페이지에 한준호 장관의 학력을 전임자 이력으로 잘못 기재한 것에 대해 사과했다. 한 장관은 과거 정치인 경선 및 공모 과정에서도 학력 기재 오류로 논란이 된 바 있다.",
+   "category": "정치",
+   "date": "2027-01-01",
+   "origin": "auto",
+   "stance": null
   }
  ],
  "articles": [
@@ -178486,6 +178554,4456 @@
     }
    ],
    "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-7d1de4d3e6",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "진보당, 美 '이란 공습'에 \"정부, 청해부대 우회파병 중단해야\"",
+   "summary": "진보당은 2일 미국의 이란 공습 재개를 규탄하며 정부에 청해부대 확대 배치 중단 및 파병 계획 전면 재검토를 촉구했다. 이미선 대변인은 이날 논평에서 미국의 공습에 대해 \"국제법과 인류의 양심을 짓밟은 야만적인...",
+   "url": "https://www.yna.co.kr/view/AKR20270102032700001?input=1195m",
+   "publishedAt": "2027-01-02T10:46:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "규탄하며",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "촉구했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "주장한",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "요구했다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6f682dc014",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "진보당 \"美 이란 공습 규탄…정부, 청해부대 우회 파병 중단하라\"",
+   "summary": "진보당은 2일 미국의 이란 공습 재개와 관련해 \"새해부터 트럼프의 이란 공습 규탄한다\"며 \"정부는 청해부대... 이 대변인은 \"중동을 또다시 참혹한 전쟁의 불바다로 몰아넣은 트럼프 행정부의 폭거에 깊은 분노를 금할 수...",
+   "url": "https://www.newsis.com/view/NISX20270102_0003932624",
+   "publishedAt": "2027-01-02T11:22:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "기만적인",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-f489ed74ab",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "진보당 \"트럼프 이란 공습 규탄…우회 파병 즉각 중단하라\"",
+   "summary": "진보당은 2일 미국과 이스라엘이 이란을 전격 공습한 것을 규탄하며 정부를 향해 \"청해부대 '우회 파병' 즉각... 행정부의 폭거에 깊은 분노를 금할 수 없다. 강력히 규탄한다\"고 했다. 그는 \"트럼프 행정부의 일방적인 전쟁...",
+   "url": "https://www.news1.kr/politics/assembly/6405579",
+   "publishedAt": "2027-01-02T11:25:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "industry",
+     "sourceName": "미국 언론",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "트럼프 대통령",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-105040efa3",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "진보당 “미국 이란 공습에 깊은 분노…청해부대 ‘우회파병’ 중단해...",
+   "summary": "규탄하며 정부를 향해 청해부대 ‘우회 파병’을 즉각 중단하라고 촉구했습니다. 진보당 이미선 대변인은 오늘(2일) 논평을 내고 “중동을 또다시 참혹한 전쟁의 불바다로 몰아넣은 트럼프 행정부의 폭거에 깊은 분노를...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754429&ref=A",
+   "publishedAt": "2027-01-02T11:06:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-95e3b8f86b",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "美 이란 공습하자 진보당 \"청해부대 우회 파병 중단하라\"",
+   "summary": "진보당은 2일 미국의 이란 공습 재개를 규탄하며 정부에 청해부대 확대 배치를 중단하고 파병 계획을 전면 재검토하라고 요구했다. 이미선 진보당 대변인은 이날 논평을 내고 미국의 이란 공습에 대해 “국제법과 인류의...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290037.html",
+   "publishedAt": "2027-01-02T11:03:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "도널드 트럼프 미국 대통령",
+     "sourceDetail": "외국 정부",
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이란군",
+     "sourceDetail": "외국 정부",
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6d3c0903e5",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "hankookilbo",
+   "outletName": "한국일보",
+   "title": "진보당, 美 이란 공습 재개에 \"청해부대 확대 배치 중단하라\"",
+   "summary": "진보당은 2일 미국과 이스라엘의 이란 공습을 규탄하며 이재명 정부에 청해부대의 확대 배치 중단과 파병... 행정부의 폭거에 깊은 분노를 금할 수 없다\"고 밝혔다. 이어 국제유가 급등과 호르무즈 해협 봉쇄 가능성을...",
+   "url": "https://www.hankookilbo.com/news/article/A2027010210500005824?did=NA",
+   "publishedAt": "2027-01-02T11:05:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-77c37d58fe",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "진보당, 美 ‘이란 공습’에 “정부, 청해부대 우회파병 중단촉구”",
+   "summary": "규탄하며 정부에 청해부대 확대 배치 중단 및 파병 계획 전면 재검토를 촉구했다. 지난달 29일 청해부대 파견 연장안이 국회 본회의를 통과한 가운데 중동 지역의 군사적 긴장 고조로 정부의 파병 정책을 둘러싼 반발이...",
+   "url": "https://www.munhwa.com/article/11642759?ref=naver",
+   "publishedAt": "2027-01-02T11:16:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s2",
+     "text": "지난달 29일 청해부대 파견 연장안이 국회 본회의를 통과한 가운데 중동…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "주장했다",
+     "sentenceId": "s4"
+    },
+    {
+     "term": "강조했다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "요구했다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-30dc582c1a",
+   "issueId": "auto-20270102-1159-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "[美이란재공습] 진보당 \"트럼프 이란 공습 규탄...청해부대 ‘우회 파병...",
+   "summary": "행정부의 폭거에 깊은 분노를 금할 수 없다. 강력히 규탄한다”고 말했다. 이 대변인은 “이번 공습은 전쟁... 그러면서 “트럼프 행정부의 일방적인 전쟁 폭주로 국제유가 100달러 돌파 경고와 호르무즈 해협 봉쇄 우려가...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01282486648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2027-01-02T10:35:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "진보당",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이미선 진보당 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "이 대변인",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "진보당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "진보당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "기만적인",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "꼼수·우회 파병",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-a4e499d2d0",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "'별건수사 캐비닛 논란' 공소청 전자증거 관리서버 폐쇄",
+   "summary": "여권에서는 검찰(현 공소청)이 범죄 혐의와 무관한 전자정보를 통째로 복제해 장기간 보관하거나 별건... 엔디파스는 2023년 검찰이 구축한 클라우드 기반 전자 증거 관리·분석 시스템으로 중대범죄수사청(중수청)과...",
+   "url": "https://www.yna.co.kr/view/AKR20270101051900004?input=1195m",
+   "publishedAt": "2027-01-01T16:31:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "여권",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판해왔다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-b0e930e06e",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "공소청, 檢캐비닛 비판 '디넷' 접속 중단…신규 증거 '엔디파스'로",
+   "summary": "그간 검찰이 영장 범위를 벗어난 개인 전자정보를 디넷에 불법적으로 보관, 별건 수사에 활용했다고 주장했다. 디넷 접속 중단에 따라 신규 증거들은 엔디파스에 등록된다. 엔디파스는 대검찰청(현 공소청)...",
+   "url": "https://www.newsis.com/view/NISX20270101_0003932326",
+   "publishedAt": "2027-01-01T14:28:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정치권",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "불법적으로",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-5b3736b068",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "'별건 수사 우려' 디넷 종료…공소청, 엔디파스로 기능 이관",
+   "summary": "디넷은 검찰(현 공소청)이 수사 과정에서 확보한 스마트폰, PC, 서버 등 디지털 증거를 등록·보관하기 위해 구축한 시스템이다. 다만 디넷은 그동안 이른바 '검찰 캐비닛'이라는 비판을 받았다. 디넷 서비스 종료에 따라...",
+   "url": "https://www.news1.kr/society/court-prosecution/6405344",
+   "publishedAt": "2027-01-01T14:56:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정치권 일각",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공소청",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "다만 디넷은 그동안 이른바 '검찰 캐비닛'이라는 비판을 받았다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-900825a4db",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "ytn",
+   "outletName": "YTN",
+   "title": "공소청, '별건 수사 캐비닛 논란' 디넷 폐쇄",
+   "summary": "확보한 전자정보와 디지털 포렌식 결과를 중앙 서버에 등록하고 보관하는 시스템입니다. 정치권 일각에선 과거 검찰이 범죄 혐의와 무관한 전자정보까지 디넷에 보관하며 벌건 수사에 활용한다고 비판해왔습니다.",
+   "url": "https://www.ytn.co.kr/_ln/0103_202701011721107373",
+   "publishedAt": "2027-01-01T17:21:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공소청",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공소청",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "정치권 일각",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판해왔습니다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-8b769e371d",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "검사 수사권 폐지 이어… 공소청, 디지털 증거 관리 시스템도 종료",
+   "summary": "공소청(옛 검찰)이 수사 과정에서 확보한 디지털 증거를 보관·관리해 온 통합디지털증거관리시스템(D-NET·디넷)의 운영이 1일 종료됐다. 디넷은 과거 검찰이 압수수색과 디지털 포렌식 등을 통해 스마트폰·PC·서버 등에서...",
+   "url": "https://www.chosun.com/national/court_law/2027/01/01/ATATQ2AWVNEKJPHBO3YMXYPCYM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2027-01-01T16:32:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "정치권에서는 디넷에 저장된 정보 중 수사 대상 혐의와 무관한 정보까지 별…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-264db0203f",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "khan",
+   "outletName": "경향신문",
+   "title": "공소청, ‘검찰 캐비닛’ 논란 디넷 폐쇄···신규 증거 등록 중단",
+   "summary": "디넷은 검찰(현 공소청)이 압수수색 등 수사 과정에서 확보한 스마트폰·컴퓨터 등의 전자정보와 디지털 포렌식 결과를 관리하는 시스템이다. 앞서 정치권에서는 검찰이 압수수색 영장에 기재된 범죄 혐의와 무관한...",
+   "url": "https://www.khan.co.kr/article/202701011816001",
+   "publishedAt": "2027-01-01T18:16:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "대법원",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판을 받아온",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "비판해왔다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-32635a8bf9",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "hankookilbo",
+   "outletName": "한국일보",
+   "title": "'검찰 캐비닛' 비판 디넷 문 닫는다… 엔디파스로 증거 관리 이관",
+   "summary": "검찰이 압수수색 등으로 확보한 디지털 증거를 보관해 온 통합디지털증거관리시스템(디넷)이 운영을 멈춘다.... 디넷은 검찰(현 공소청)이 수사 과정에서 스마트폰과 PC, 서버 등에서 확보한 디지털 증거를 등록·보관하기...",
+   "url": "https://www.hankookilbo.com/news/article/A2027010115090001926?did=NA",
+   "publishedAt": "2027-01-01T15:31:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "법조계",
+     "sourceDetail": "법원",
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "정치권 일각",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-10fea47425",
+   "issueId": "auto-20270102-1200-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "별건수사 논란 일었던 공소청 ‘디넷’ 서버 최종 폐쇄…기능 이관",
+   "summary": "엔디파스는 2023년 검찰이 구축한 클라우드 기반 전자 증거 관리·분석 시스템이다. 현재 중대범죄수사청과 고위공직자범죄수사처 등 28개 기관이 이용 중이다. 경찰은 별도의 자체 시스템을 운영하고 있다.",
+   "url": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500154?wlog_tag3=naver",
+   "publishedAt": "2027-01-01T17:35:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "여권",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "공소청",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "논란이 불거졌던",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "비판해왔다",
+     "sentenceId": "s5"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-89ddef0155",
+   "issueId": "auto-20270102-1202-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "내년 총선서 '與 지지' 39% '野 지지' 50%…'K 보너스' 반대 66%",
+   "summary": "김민석 / 더불어민주당 대표 (지난 28일) \"반도체 초과 세수를 가지고 보다 더 직접적인 정책 수단을 고민해야 되는 것이 아니냐...\" K 보너스에 찬성한다는 답은 27%, 반대한다는 답 66%로 반대가 더 많았습니다. 차기...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190191.html",
+   "publishedAt": "2027-01-01T21:41:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "올초부터 총선에 시동을 걸어야하는 민주당 입장에선 적신호가 켜진 셈입니다…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "정부와 여당을 향한 새해 민심은 우호적이지 않았습니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "익명(소속 미상)",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "차가웠습니다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-d641ac067a",
+   "issueId": "auto-20270102-1202-1",
+   "outletId": "kmib",
+   "outletName": "국민일보",
+   "title": "‘K보너스’ 꺼내든 金, 오·한 날세운 張… 여야 ‘반쪽 신년회’",
+   "summary": "친청(친정청래)계 불참 속 김민석 더불어민주당 대표는 이른바 ‘K보너스’ 국민배당제 구상을 재차 꺼내들었다. 장동혁 국민의힘 대표는 해마다 열어 온 신년인사회를 생략한 채 진영 내 경쟁자인 오세훈 서울시장과...",
+   "url": "https://www.kmib.co.kr/article/20270101500436",
+   "publishedAt": "2027-01-01T23:22:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": "친청계 최민희 전 최고위원에 대한 당원권 정지 2년 중징계로 폭발한 계파…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "오 시장",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "‘반쪽짜리 신년회’",
+     "sentenceId": "s1"
+    },
+    {
+     "term": "공세를 펼쳤다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "폭발한",
+     "sentenceId": "s6"
+    },
+    {
+     "term": "날 선 반응을 보였다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "반발한",
+     "sentenceId": "s16"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-c716c597ed",
+   "issueId": "auto-20270102-1202-1",
+   "outletId": "mk",
+   "outletName": "매일경제",
+   "title": "민심은 아니라는데 … 與 새해에도 '국민배당·曺탄핵' 마이웨이",
+   "summary": "김민석 더불어민주당 대표가 새해 첫날 반도체 호황에 따른 추가 세수를 국민에게 돌려주는 이른바 '국민배당'과 조희대 대법원장 탄핵을 당의 신년 첫 과제로 제시했다. 그러나 같은 날 공개된 여론조사에서 '국민배당...",
+   "url": "https://www.mk.co.kr/article/12247830",
+   "publishedAt": "2027-01-01T17:33:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "한병도 원내대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": "반도체 호황의 과실이 가계에까지 충분히 돌아가지 않는다는 이유에서다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박홍근 기획예산처 장관",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": "국민 여론 역시 물음표다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s16",
+     "text": "연말 정국을 뒤흔든 대학생들의 시국선언에 대해 \"대화하겠다\"고 했지만 결…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "전국 대학 총학생회 공동행동",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "나민석 공동행동 사무처장",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s21",
+     "text": "여기에는 이미 국회를 통과한 탄핵소추를 되돌릴 수 없다는 판단이 깔려 있…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s23",
+     "text": "지지층의 요구도 무시하기 어렵다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s24",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s25",
+     "text": "당 밖 기류는 완전히 다르다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s27",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s28",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s29",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s30",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s31",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "야권",
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "단합을 강조했다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판했다",
+     "sentenceId": "s31"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-4e9e9f1bf5",
+   "issueId": "auto-20270102-1202-1",
+   "outletId": "hankyung",
+   "outletName": "한국경제",
+   "title": "김민석 \"초과세수 환원 계속 추진\"…여론조사선 'K-보너스' 반대 66%",
+   "summary": "김민석 더불어민주당 대표가 반도체 호황으로 늘어난 세수 일부를 국민에게 돌려주는 'K-보너스' 구상을 새해에도 이어갈 뜻을 내비쳤다. 하지만 최근 여론조사에서 반대 응답이 66%로 나온 데다 당내에서도 현금 배당에...",
+   "url": "https://www.hankyung.com/article/2027010153677",
+   "publishedAt": "2027-01-01T19:44:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": "하지만 최근 여론조사에서 반대 응답이 66%로 나온 데다 당내에서도 현금…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "권칠승",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": "여론은 반대가 우세하다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": "민주당에서도 현금 배당을 걱정하는 목소리가 나왔다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김남국",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김남국 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s19",
+     "text": "야권은 비판하고 있다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s21",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "조국",
+     "sourceDetail": null,
+     "party": "조국혁신당"
+    },
+    {
+     "id": "s22",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s23",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s24",
+     "text": "구상을 정책으로 만들려면 재원을 얼마나 쓸지, 어떻게 지원할지, 경제적…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s25",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s26",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "과제로 꼽힌다",
+     "sentenceId": "s2"
+    },
+    {
+     "term": "비판하고 있다",
+     "sentenceId": "s19"
+    },
+    {
+     "term": "지적이 나온다",
+     "sentenceId": "s24"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-4e3a9dbeb5",
+   "issueId": "auto-20270102-1202-1",
+   "outletId": "fnnews",
+   "outletName": "파이낸셜뉴스",
+   "title": "김민석, 새해 첫날 다시 꺼낸 'K보너스'...\"정부와 적극 협의할 것\"",
+   "summary": "있도록 정부와 적극 협의해 가겠다\"고 말했다. 김 대표는 이날 '국민배당'이나 'K보너스'라는 표현을 쓰지 않았지만, 초과세수 일부를 국민에게 돌려주겠다는 기존 구상을 재확인했다. 김 대표는 지난해 11월 30일 엑스(X...",
+   "url": "https://www.fnnews.com/news/202701011945590657",
+   "publishedAt": "2027-01-01T20:14:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "다만 야권의 반발에 이어 여당 내부에서도 신중론이 제기된 데다 반대 여론…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": "야권은 K보너스 구상에 비판적인 입장이다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": "민주당 내부에서도 신중론이 나왔다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김남국 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s14",
+     "text": "여론 설득도 넘어야 할 산이다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s20",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "진통이 예상된다",
+     "sentenceId": "s3"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-83aaa21f20",
+   "issueId": "auto-20270102-1203-1",
+   "outletId": "yna",
+   "outletName": "연합뉴스",
+   "title": "金, 새해 첫날 \"曺탄핵으로 민주주의 세울 것\"…국민배당도 강조",
+   "summary": "김 대표는 이날 여의도 중앙당사에서 열린 신년 인사회에서 \"탄핵 심리에 성실하게 임하고, 헌재의 신속하고 공정한 판단을 구하는 동시에 더 많은 국민이 탄핵에 뜻을 함께하도록 청년을 비롯한 국민과 적극적으로...",
+   "url": "https://www.yna.co.kr/view/AKR20270101019700001?input=1195m",
+   "publishedAt": "2027-01-01T08:21:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": "전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": "전날 열린 의원총회에서 \"탄핵에 모든 것을 다 걸자\"고 한 데 이어 다시…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "장영달 상임고문",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "풀이된다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "노출되기도 했다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-ff6abd1eb7",
+   "issueId": "auto-20270102-1203-1",
+   "outletId": "kbs",
+   "outletName": "KBS",
+   "title": "새해부터 전쟁 예고…김민석 “대법원장 탄핵” VS 장동혁 “이재명 정...",
+   "summary": "대법원장 탄핵과 민생 정치, 당 쇄신을 완수하겠다고 밝혔습니다. 김 대표는 오늘(1일) 오전 서울 여의도 중앙당사에서 열린 신년 인사회에서 '새해 다짐'이라며 이같이 말했습니다. 김 대표는 \"조희대 대법원장 탄핵으로...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754053&ref=A",
+   "publishedAt": "2027-01-01T14:12:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장동혁 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "장 대표",
+     "sourceDetail": null,
+     "party": "국민의힘"
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-7ab51b91dc",
+   "issueId": "auto-20270102-1203-1",
+   "outletId": "tvchosun",
+   "outletName": "TV조선",
+   "title": "평산 간 김민석 \"탄핵으로 헌정질서 세울 것\"…文 \"학생들 선동됐다 규...",
+   "summary": "김민석 / 더불어민주당 대표 \"조희대 대법원장 탄핵으로 민주주의와 헌정질서를 바로 세우겠습니다.\" 이어 김 대표와 당 지도부는 국립현충원을 찾아 김대중 전 대통령 묘역을 참배하고, 친노와 친문의 본산인 경남으로...",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190155.html",
+   "publishedAt": "2027-01-01T21:04:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "김민석 대표는 당내 일각과 이른바 '26세대'의 경고에도 대법원장 탄핵을…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "경남으로 내려가 문재인 전 대통령의 지지를 도모했는데, 기대했던 말을 듣…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": "문 전 대통령은 여권의 탄핵 추진에 힘을 실어주기보단 청년층의 탄핵 반대…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "문 전 대통령",
+     "sourceDetail": "전 문재인 대통령",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": "문 전 대통령이 현 지도부의 탄핵 추진과 거리를 둔 게 아니냐는 해석도…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "지적했습니다",
+     "sentenceId": "s11"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-eaced812f6",
+   "issueId": "auto-20270102-1203-1",
+   "outletId": "joongang",
+   "outletName": "중앙일보",
+   "title": "김민석 “탄핵으로 헌정 바로 세울 것”…친청계, 신년회 불참",
+   "summary": "━ 여당 대표의 마이웨이 김민석 더불어민주당 대표는 1일 민주당 출신 전직 대통령들을 챙겼다. 그는 이날 당사에서 열린 신년회에서 “조희대 대법원장 탄핵으로 민주주의와 헌정 질서를 바로 세우겠다”며 “확실한...",
+   "url": "https://www.joongang.co.kr/article/25492752",
+   "publishedAt": "2027-01-02T01:14:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "권양숙",
+     "sourceDetail": "전직 대통령 배우자",
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박성준 수석대변인",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "문재인 전 대통령",
+     "sourceDetail": "전직 대통령(문재인)",
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "문재인 전 대통령",
+     "sourceDetail": "전직 대통령(문재인)",
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-25df2e71bd",
+   "issueId": "auto-20270102-1203-1",
+   "outletId": "yonhapnewstv",
+   "outletName": "연합뉴스TV",
+   "title": "김민석 \"새해 민생 최우선 정치…조희대 탄핵으로 민주주의 세울 것\"",
+   "summary": "더불어민주당 김민석 대표가 새해 첫날인 오늘(1일) \"조희대 대법원장 탄핵으로 민주주의와 헌정 질서를 바로 세우겠다\"고 말했습니다. 김 대표는 이날 여의도 중앙당사에서 열린 신년 인사회에서 \"탄핵 심리에 성실하게...",
+   "url": "http://www.yonhapnewstv.co.kr/news/AKR20270101092119O9D",
+   "publishedAt": "2027-01-01T09:22:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김민석 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": "전날 열린 의원총회에서 \"탄핵에 모든 것을 다 걸자\"고 한 데 이어 다시…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "김 대표",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": "당신이 담은 순간이 뉴스입니다!",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "풀이됩니다",
+     "sentenceId": "s4"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-b18b86a221",
+   "issueId": "auto-20270102-1204-1",
+   "outletId": "newsis",
+   "outletName": "뉴시스",
+   "title": "박지원 \"우선 조희대 탄핵 인용에 매진해야\"",
+   "summary": "이재명정부 성공, 정권재창출이 최대의 개혁, 저의 정치활동의 나침반\"이라고 했다. 아울러 박 의원은... 이재명정부 성공, 정권재창출! 손잡고 조희대 탄핵의 산을 최선을 다해 슬기롭게 넘으면 가능하다\"며 \"지금은 탄핵...",
+   "url": "https://www.newsis.com/view/NISX20270102_0003932582",
+   "publishedAt": "2027-01-02T10:09:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "opp",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-489fd183e0",
+   "issueId": "auto-20270102-1204-1",
+   "outletId": "news1",
+   "outletName": "뉴스1",
+   "title": "박지원 \"우선 조희대 탄핵 인용에 매진해야\"…당내 결속 강조",
+   "summary": "이어 \"지금은 어떤 경우에도 이재명 정부 성공, 정권 재창출이 최대의 개혁, 저의 정치활동의 나침반\"이라며 \"우선 조희대 탄핵 인용에 매진해야 한다\"고 강조했다. 박 의원은 \"헌재의 탄핵 심판이 개시되고 12·3 내란의 밤...",
+   "url": "https://www.news1.kr/politics/assembly/6405559",
+   "publishedAt": "2027-01-02T10:36:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-99ba2046c4",
+   "issueId": "auto-20270102-1204-1",
+   "outletId": "chosun",
+   "outletName": "조선일보",
+   "title": "박지원 “내란 세력에 밀리면 5·18 뚫려… 조희대 탄핵 인용 매진해야...",
+   "summary": "그는 “양극화 극복, 민생 회복, 균형 발전, 이재명 정부 성공, 정권 재창출은 조희대 탄핵의 산을 최선을 다해 슬기롭게 넘으면 가능하다”며 “지금은 탄핵 인용에 모든 노력을 해야 한다”고 강조했다.",
+   "url": "https://www.chosun.com/politics/assembly/2027/01/02/EP4PXWKZGRGDPJXTE5J3RC4XI4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2027-01-02T09:59:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이낙연 전 국무총리",
+     "sourceDetail": "전직 국무총리",
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": "이재명 대통령이 민주당 한준호 의원을 행정안전부 장관에 임명하고 법무부가…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 총리",
+     "sourceDetail": "전직 국무총리",
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "이 전 총리",
+     "sourceDetail": "전직 국무총리",
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "지적",
+     "sentenceId": "s2"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-6e0144d491",
+   "issueId": "auto-20270102-1204-1",
+   "outletId": "segye",
+   "outletName": "세계일보",
+   "title": "[속보] 박지원 “조희대 탄핵 인용에 힘 모아야”",
+   "summary": "이어 “지금은 어떤 경우에도 이재명 정부 성공, 정권 재창출이 최대의 개혁, 저의 정치활동의 나침반”이라고 했다. 박 의원은 당의 우선 과제로 탄핵 인용을 꼽았다. 조 대법원장 탄핵소추안은 지난달 10일 국회를...",
+   "url": "https://www.segye.com/newsView/20270102502527?OutUrl=naver",
+   "publishedAt": "2027-01-02T09:28:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "소추단",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": null,
+     "type": "quote",
+     "sourceType": "etc",
+     "sourceName": "조 대법원장 측",
+     "sourceDetail": "익명(소속 미상)",
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s19",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-0af46ba585",
+   "issueId": "auto-20270102-1204-1",
+   "outletId": "pressian",
+   "outletName": "프레시안",
+   "title": "[속보] 박지원 \"우선 조희대 탄핵 매진…당내 갈등으로 국회와 정권 넘...",
+   "summary": "그는 \"12.3 계엄내란 동조 방관 세력에게 밀리면 4.19도 5.18도 뚫리고, 지역균형발전도 한반도평화, 민주주의도 수출 1조 달러도 요원해진다\"며 \"지금은 어떤 경우에도 이재명 정부 성공, 정권재창출이 최대의 개혁, 저의...",
+   "url": "https://www.pressian.com/pages/articles/2027010209083749363?utm_source=naver&utm_medium=search",
+   "publishedAt": "2027-01-02T09:08:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박지원 더불어민주당 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "박 의원",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "그",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    }
+   ],
+   "framingTerms": [],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2c74cedb2f",
+   "issueId": "auto-20270102-1205-1",
+   "outletId": "seoul",
+   "outletName": "서울신문",
+   "title": "한준호 이번엔 “서울대 철학과 학사”?…행안부 홈피 황당 실수",
+   "summary": "또한 더불어민주당 지역위원장 공모 신청서와 경기도지사 경선 후보자 소개 홈페이지에 자신을 연세대 서울캠퍼스 수학과를 졸업했다고 밝혀 연세대 미래캠퍼스 편입 사실을 숨겼다는 비판을 받았다. 연세대 미래캠퍼스...",
+   "url": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500160?wlog_tag3=naver",
+   "publishedAt": "2027-01-01T18:59:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": "또한 더불어민주당 지역위원장 공모 신청서와 경기도지사 경선 후보자 소개…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "연세대 미래캠퍼스 학생들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": "\"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\"",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": "Q.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s17",
+     "text": "기사를 끝까지 읽으셨나요?",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s18",
+     "text": "이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s19",
+     "text": "행안부 영문 홈페이지에 한준호 장관의 학력이 잘못 표기된 원인은?",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "비판을 받았다",
+     "sentenceId": "s12"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-03789251db",
+   "issueId": "auto-20270102-1205-1",
+   "outletId": "munhwa",
+   "outletName": "문화일보",
+   "title": "한준호 장관이 서울대 철학과? 행안부 “전임 장관 프로필”",
+   "summary": "더불어민주당 지역위원장 공모 신청서와 경기도지사 경선 후보자 소개 홈페이지에는 자신이 연세대 서울캠퍼스 수학과를 졸업했다고 기재해 연세대 미래캠퍼스 편입 사실을 숨긴 것 아니냐는 비판도 받았다. 이에 연세대...",
+   "url": "https://www.munhwa.com/article/11642708?ref=naver",
+   "publishedAt": "2027-01-01T20:06:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": "한편 한 장관은 과거 학력 기재를 둘러싸고도 논란이 일었다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s14",
+     "text": "더불어민주당 지역위원장 공모 신청서와 경기도지사 경선 후보자 소개 홈페이…",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s15",
+     "text": null,
+     "type": "quote",
+     "sourceType": "citizen",
+     "sourceName": "연세대 미래캠퍼스 학생들",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s16",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "논란이 일었다",
+     "sentenceId": "s12"
+    },
+    {
+     "term": "비판도 받았다",
+     "sentenceId": "s14"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-2761540bca",
+   "issueId": "auto-20270102-1205-1",
+   "outletId": "edaily",
+   "outletName": "이데일리",
+   "title": "한준호가 서울대 철학과?…행안부 “전임 장관 이력” 사과",
+   "summary": "더불어민주당 지역위원장 공모 신청서에는 연세대 수학과 소재지를 서울로 적었고, 경기도지사 경선 후보자 소개 홈페이지에도 ‘연세대학교(서울) 수학 졸업’이라고 기재해 학력 부풀리기 논란에 휩싸였다. 한 장관은...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02246806648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "publishedAt": "2027-01-01T17:30:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "불거졌다",
+     "sentenceId": "s5"
+    },
+    {
+     "term": "논란이 일었다",
+     "sentenceId": "s6"
+    }
+   ],
+   "analyzedBy": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "a-27a149e88b",
+   "issueId": "auto-20270102-1205-1",
+   "outletId": "nocutnews",
+   "outletName": "노컷뉴스",
+   "title": "한준호 장관이 서울대 철학과?…행안부 \"전임자 학력\" 사과",
+   "summary": "더불어민주당 경기지사 경선 때 연세대 원주캠퍼스 수학 전공을 서울캠퍼스로 적어 낸 점도 논란이 됐는데, 한 장관은 청문회 검증 과정에서 \"실무자의 착오\"였다고 해명했다. 이후 취임식이 열린 지난달 17일 행안부 국문...",
+   "url": "https://www.nocutnews.co.kr/news/6630138?utm_source=naver&utm_medium=article&utm_campaign=20270101172154",
+   "publishedAt": "2027-01-01T17:22:00+09:00",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s2",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s3",
+     "text": "전임 장관의 이력이 교체되지 않았을 가능성도 함께 제기했다.",
+     "type": "opinion",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s4",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s5",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s6",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s7",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s8",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s9",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s10",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "행안부",
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s11",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    },
+    {
+     "id": "s12",
+     "text": null,
+     "type": "quote",
+     "sourceType": "gov",
+     "sourceName": "한 장관",
+     "sourceDetail": null,
+     "party": "더불어민주당"
+    },
+    {
+     "id": "s13",
+     "text": null,
+     "type": "fact",
+     "sourceType": null,
+     "sourceName": null,
+     "sourceDetail": null,
+     "party": null
+    }
+   ],
+   "framingTerms": [
+    {
+     "term": "제기했다",
+     "sentenceId": "s3"
+    },
+    {
+     "term": "논란이",
+     "sentenceId": "s12"
+    }
+   ],
    "analyzedBy": "gemini-3.5-flash-lite"
   }
  ]
